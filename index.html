@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wystawy w muzeach i galeriach w Polsce</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 1.25rem 1rem 3rem; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 1rem; line-height: 1.45; color: #111; background: #fff; }
+    main { max-width: 52rem; margin: 0 auto; }
+    h1 { margin: 0 0 0.35rem; font-size: 1.6rem; font-weight: 600; }
+    .meta { margin: 0 0 1.1rem; color: #444; }
+    .tablist { display: flex; flex-wrap: wrap; gap: 0.15rem 0; border-bottom: 1px solid #ddd; margin: 0 0 0.75rem; }
+    .tablist button { cursor: pointer; padding: 0.45rem 0.7rem 0.5rem; color: #444; background: transparent; border: 0; border-bottom: 2px solid transparent; margin-bottom: -1px; font: inherit; }
+    .tablist button[aria-selected="true"] { color: #111; border-bottom-color: #111; font-weight: 600; }
+    .n { color: #666; font-weight: 400; }
+    .filters { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 1rem; align-items: center; }
+    .filters button { cursor: pointer; font: inherit; font-size: 0.92rem; padding: 0.25rem 0.65rem; border: 1px solid #bbb; border-radius: 999px; background: #fff; color: #333; }
+    .filters button[aria-pressed="true"] { background: #111; border-color: #111; color: #fff; }
+    .filters button[aria-pressed="true"] .n { color: #ddd; }
+    .filters button:disabled { opacity: 0.45; cursor: default; }
+    h2 { margin: 1.75rem 0 0.6rem; font-size: 1.15rem; font-weight: 600; }
+    .note, .city-meta { margin: 0 0 0.75rem; color: #444; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { text-align: left; vertical-align: top; padding: 0.55rem 0.6rem 0.55rem 0; border-bottom: 1px solid #ddd; }
+    th { font-weight: 600; border-bottom: 1px solid #111; }
+    td.date { white-space: nowrap; }
+    .type, .badge, .free { display: inline-block; margin-left: 0.35rem; font-size: 0.78rem; color: #555; border: 1px solid #ccc; border-radius: 4px; padding: 0 0.3rem; vertical-align: 1px; font-weight: 400; }
+    .badge-soon { color: #7a3b00; border-color: #e0a86a; background: #fff6ea; }
+    .free { color: #1a5a1a; border-color: #9cc89c; }
+    a { color: #0645ad; }
+    a:visited { color: #5a2d7a; }
+    footer { margin-top: 2.5rem; color: #444; font-size: 0.9rem; }
+    footer p { margin: 0.4rem 0 0; }
+    .promo { margin-top: 1.1rem; font-size: 0.82rem; color: #666; }
+    .promo + .promo { margin-top: 0.25rem; }
+    @media (max-width: 640px) {
+      thead { display: none; }
+      table, tbody, tr, td { display: block; width: 100%; }
+      tr { padding: 0.85rem 0; border-bottom: 1px solid #ddd; }
+      td { padding: 0.1rem 0; border: 0; }
+      td.title { font-weight: 600; margin-top: 0.15rem; }
+      td.date { white-space: normal; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Wystawy w muzeach i galeriach w Polsce</h1>
+    <p class="meta" id="meta">Wczytuję wystawy…</p>
+    <div id="app"></div>
+    <footer>
+      <p>Dane z publicznych stron: <a href="https://bywa.my/">bywa.my</a> (Warszawa), <a href="https://kultour.pl/kalendarz/">kultour.pl</a> oraz stron muzeów i galerii, m.in. Muzeum Narodowego w Warszawie, Muzeum Narodowego w Krakowie, Zachęty, CSW Zamek Ujazdowski, BWA Wrocław, BWA Katowice i Zamku Książąt Pomorskich w Szczecinie. Lista odświeża się automatycznie co 3 dni.</p>
+      <p>Daty i godziny otwarcia mogą się zmienić — sprawdź stronę wystawy przed wyjściem. „Katowice i okolice” obejmują miasta GZM (np. Chorzów, Bytom, Gliwice, Sosnowiec, Zabrze). Trójmiasto to Gdańsk, Gdynia i Sopot.</p>
+      <p class="promo">Strona stworzona przez <a href="https://linktr.ee/czas" target="_blank" rel="noopener">WolandIT</a> • <a href="https://po1.pl" target="_blank" rel="noopener">po1.pl</a> • strony internetowe i branding</p>
+      <p class="promo">Aplikacja Sagitta – oficjalna aplikacja klubu KMF Sagitta: kalendarz fantasy, książka dnia i spotkania → <a href="https://play.google.com/store/apps/details?id=pl.kmfsagitta.sagitta_fandom_new" target="_blank" rel="noopener">Google Play</a></p>
+    </footer>
+  </main>
+  <script>
+    const MONTH_PL = ["stycznia","lutego","marca","kwietnia","maja","czerwca","lipca","sierpnia","września","października","listopada","grudnia"];
+    const DAY_PL = ["nd","pn","wt","śr","czw","pt","sb"];
+    let DATA = null;
+    const state = { city: null, showPermanent: false, onlyFree: false };
+
+    function esc(v) {
+      return String(v ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+    }
+    function todayISO() {
+      const d = new Date();
+      return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+    }
+    function daysBetween(fromISO, toISO) {
+      const [y1, m1, d1] = fromISO.split("-").map(Number);
+      const [y2, m2, d2] = toISO.split("-").map(Number);
+      return Math.round((Date.UTC(y2, m2 - 1, d2) - Date.UTC(y1, m1 - 1, d1)) / 86400000);
+    }
+    function pluralWystaw(n) {
+      if (n === 1) return "1 wystawa";
+      const m10 = n % 10, m100 = n % 100;
+      return n + (m10 >= 2 && m10 <= 4 && !(m100 >= 12 && m100 <= 14) ? " wystawy" : " wystaw");
+    }
+    function fmtDay(iso) {
+      const [y, m, d] = iso.split("-").map(Number);
+      return d + " " + MONTH_PL[m - 1] + " " + y;
+    }
+    function fmtRange(start, end) {
+      if (start && end) {
+        const [y1, m1, d1] = start.split("-").map(Number);
+        const [y2, m2, d2] = end.split("-").map(Number);
+        if (start === end) return fmtDay(start);
+        if (y1 === y2 && m1 === m2) return d1 + "–" + d2 + " " + MONTH_PL[m2 - 1] + " " + y2;
+        if (y1 === y2) return d1 + " " + MONTH_PL[m1 - 1] + " – " + d2 + " " + MONTH_PL[m2 - 1] + " " + y2;
+        return fmtDay(start) + " – " + fmtDay(end);
+      }
+      if (start && !end) return "od " + fmtDay(start);
+      if (!start && end) return "do " + fmtDay(end);
+      return "";
+    }
+    function linkLabel(url) {
+      try { return new URL(url).hostname.replace(/^www\./, ""); } catch (e) { return "link"; }
+    }
+    function venueText(e, cityName) {
+      let v = e.venue || "";
+      if (e.city && cityName.indexOf(e.city) === -1 && v.toLowerCase().indexOf(e.city.toLowerCase()) === -1) v += ", " + e.city;
+      return v;
+    }
+    function cityEvents(cityId) {
+      const today = todayISO();
+      return DATA.events.filter((e) => {
+        if (e.city_id !== cityId) return false;
+        if (!state.showPermanent && e.type === "stala") return false;
+        if (state.onlyFree && e.free !== true) return false;
+        return true;
+      });
+    }
+    function splitEvents(events) {
+      const today = todayISO();
+      const now = [], soon = [];
+      for (const e of events) {
+        if (e.date_start && e.date_start > today) soon.push(e);
+        else now.push(e);
+      }
+      now.sort((a, b) => (a.date_end || "9999") < (b.date_end || "9999") ? -1 : (a.date_end || "9999") > (b.date_end || "9999") ? 1 : (a.title || "").localeCompare(b.title || "", "pl"));
+      soon.sort((a, b) => (a.date_start || "9999") < (b.date_start || "9999") ? -1 : (a.date_start || "9999") > (b.date_start || "9999") ? 1 : (a.title || "").localeCompare(b.title || "", "pl"));
+      return { now, soon };
+    }
+    function row(e, cityName) {
+      const today = todayISO();
+      let badges = "";
+      if (e.date_end && e.date_end >= today) {
+        const left = daysBetween(today, e.date_end);
+        if (left >= 0 && left < 14) badges += "<span class=\\\"badge badge-soon\\\">kończy się wkrótce</span>";
+      }
+      if (e.type === "stala") badges += "<span class=\\\"type\\\">stała</span>";
+      if (e.free === true) badges += "<span class=\\\"free\\\">wstęp wolny</span>";
+      return "<tr><td class=\\\"date\\\">" + esc(fmtRange(e.date_start, e.date_end)) + "</td>" +
+        "<td class=\\\"title\\\">" + esc(e.title) + badges + "</td>" +
+        "<td>" + esc(venueText(e, cityName)) + "</td>" +
+        "<td>" + (e.url ? "<a href=\\\"" + esc(e.url) + "\\\" target=\\\"_blank\\\" rel=\\\"noopener\\\">" + esc(linkLabel(e.url)) + "</a>" : "") + "</td></tr>";
+    }
+    function table(events, cityName) {
+      if (!events.length) return "";
+      let html = "<table><thead><tr><th>Termin</th><th>Wystawa</th><th>Muzeum / galeria</th><th>Link</th></tr></thead><tbody>";
+      for (const e of events) html += row(e, cityName);
+      html += "</tbody></table>";
+      return html;
+    }
+
+    function renderPanel() {
+      const city = DATA.cities.find((c) => c.id === state.city);
+      const events = cityEvents(city.id);
+      const allInCity = DATA.events.filter((e) => e.city_id === city.id);
+      const permanent = allInCity.filter((e) => e.type === "stala").length;
+      const freeN = allInCity.filter((e) => e.free === true && (state.showPermanent || e.type !== "stala")).length;
+      const { now, soon } = splitEvents(events);
+
+      let html = "<div class=\\\"filters\\\" role=\\\"group\\\" aria-label=\\\"Filtry\\\">";
+      html += "<button type=\\\"button\\\" data-filter=\\\"temp\\\" aria-pressed=\\\"" + (!state.showPermanent) + "\\\">Tylko czasowe</button>";
+      html += "<button type=\\\"button\\\" data-filter=\\\"perm\\\" aria-pressed=\\\"" + state.showPermanent + "\\\"" + (permanent ? "" : " disabled") + ">Pokaż też stałe <span class=\\\"n\\\">" + permanent + "</span></button>";
+      html += "<button type=\\\"button\\\" data-filter=\\\"free\\\" aria-pressed=\\\"" + state.onlyFree + "\\\"" + (freeN ? "" : " disabled") + ">Bezpłatne <span class=\\\"n\\\">" + freeN + "</span></button>";
+      html += "</div>";
+      if (DATA.stale_sources && DATA.stale_sources.length) {
+        html += "<p class=\\\"note\\\">Część danych pochodzi z poprzedniej aktualizacji — tym razem nie udało się pobrać wszystkich źródeł.</p>";
+      }
+      if (!events.length) {
+        html += "<p>Brak wystaw w wybranym widoku.</p>";
+      } else {
+        html += "<p class=\\\"city-meta\\\">" + esc(pluralWystaw(events.length)) + " · trwa " + now.length + ", wkrótce " + soon.length + "</p>";
+        if (now.length) {
+          html += "<h2>Trwają teraz</h2>" + table(now, city.name);
+        }
+        if (soon.length) {
+          html += "<h2>Wkrótce</h2>" + table(soon, city.name);
+        }
+      }
+      document.querySelectorAll(".tablist button").forEach((b) => {
+        const n = DATA.events.filter((e) => e.city_id === b.dataset.city && (state.showPermanent || e.type !== "stala")).length;
+        const label = DATA.cities.find((c) => c.id === b.dataset.city);
+        b.innerHTML = esc(label.name) + " <span class=\"n\">" + n + "</span>";
+      });
+      const panel = document.getElementById("panel");
+      panel.innerHTML = html;
+      panel.querySelectorAll(".filters button").forEach((b) => b.addEventListener("click", () => {
+        const f = b.dataset.filter;
+        if (f === "temp") state.showPermanent = false;
+        if (f === "perm") state.showPermanent = true;
+        if (f === "free") state.onlyFree = !state.onlyFree;
+        renderPanel();
+      }));
+    }
+
+    function activate(cityId) {
+      state.city = cityId;
+      const events = cityEvents(cityId);
+      document.querySelectorAll(".tablist button").forEach((b) => b.setAttribute("aria-selected", b.dataset.city === cityId ? "true" : "false"));
+      if (history.replaceState) history.replaceState(null, "", "#" + cityId);
+      renderPanel();
+    }
+
+    function countForTab(cityId) {
+      const savedFree = state.onlyFree;
+      const savedPerm = state.showPermanent;
+      // liczby na zakładkach: po filtrze stałych, bez „tylko bezpłatne”
+      state.onlyFree = false;
+      const n = cityEvents(cityId).length;
+      state.onlyFree = savedFree;
+      state.showPermanent = savedPerm;
+      return n;
+    }
+
+    function render(data) {
+      DATA = data;
+      const upd = (data.updated_at || "").slice(0, 10);
+      document.getElementById("meta").textContent =
+        "Ostatnia aktualizacja: " + (upd ? fmtDay(upd) : "nieznana") + " · " + pluralWystaw(data.events.length) +
+        " w " + data.cities.length + " miastach";
+      let tabs = "<div class=\\\"tablist\\\" role=\\\"tablist\\\">";
+      for (const c of data.cities) {
+        const n = data.events.filter((e) => e.city_id === c.id && (state.showPermanent || e.type !== "stala")).length;
+        tabs += "<button type=\\\"button\\\" role=\\\"tab\\\" data-city=\\\"" + c.id + "\\\">" + esc(c.name) + " <span class=\\\"n\\\">" + n + "</span></button>";
+      }
+      tabs += "</div><section id=\\\"panel\\\" role=\\\"tabpanel\\\"></section>";
+      const app = document.getElementById("app");
+      app.innerHTML = tabs;
+      app.querySelectorAll(".tablist button").forEach((b) => b.addEventListener("click", () => activate(b.dataset.city)));
+      const want = (location.hash || "").slice(1);
+      activate(data.cities.some((c) => c.id === want) ? want : data.cities[0].id);
+    }
+
+    fetch("data/exhibitions.json", { cache: "no-store" })
+      .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(render)
+      .catch((err) => {
+        document.getElementById("meta").textContent = "Nie udało się wczytać wystaw.";
+        document.getElementById("app").innerHTML = "<p>Spróbuj odświeżyć stronę. (" + esc(err.message) + ")</p>";
+      });
+  </script>
+</body>
+</html>
