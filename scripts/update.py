@@ -17,6 +17,7 @@ from __future__ import annotations
 import csv
 import html
 import json
+from difflib import SequenceMatcher
 import os
 import re
 import sys
@@ -1103,6 +1104,11 @@ def source_zamek_szczecin(start: date, end: date) -> list[dict[str, Any]]:
 # Scalanie i zapis
 # ---------------------------------------------------------------------------
 
+TITLE_STOP = {
+    "wystawa", "wystawy", "wystawe", "czasowa", "czasowe", "czasowy",
+    "galeria", "muzeum", "pokaz", "zapowiedz", "kolekcja", "odslona",
+}
+
 def similar(left: str, right: str) -> bool:
     a, b = fold(left), fold(right)
     if not a or not b:
@@ -1111,11 +1117,43 @@ def similar(left: str, right: str) -> bool:
         return True
     if a in b or b in a:
         return abs(len(a) - len(b)) <= 24 or min(len(a), len(b)) >= 16
+    if SequenceMatcher(None, a, b).ratio() >= 0.8:
+        return True
     wa, wb = set(a.split()), set(b.split())
     if not wa or not wb:
         return False
     inter = len(wa & wb)
     return inter >= 3 and inter / min(len(wa), len(wb)) >= 0.7
+
+
+def distinctive_tokens(title: str) -> set[str]:
+    return {t for t in fold(title).split() if len(t) >= 4 and t not in TITLE_STOP}
+
+
+def same_dates(a: dict[str, Any], b: dict[str, Any]) -> bool:
+    # puste daty (np. dwie różne wystawy stałe) nie liczą się jako „ten sam termin”
+    ds_a, de_a = a.get("date_start") or "", a.get("date_end") or ""
+    ds_b, de_b = b.get("date_start") or "", b.get("date_end") or ""
+    if not ds_a or not ds_b:
+        return False
+    return ds_a == ds_b and de_a == de_b
+
+
+def compact(value: str) -> str:
+    """fold bez spacji, żeby „U-jazdowski” i „Ujazdowski” się zgadzały."""
+    return fold(value).replace(" ", "")
+
+
+def venue_close(left: str, right: str) -> bool:
+    va, vb = fold(left), fold(right)
+    if not va or not vb or va in vb or vb in va or similar(left, right):
+        return True
+    ca, cb = compact(left), compact(right)
+    if not ca or not cb:
+        return True
+    if ca == cb or (len(ca) >= 8 and ca in cb) or (len(cb) >= 8 and cb in ca):
+        return True
+    return False
 
 
 def dates_overlap(a: dict[str, Any], b: dict[str, Any]) -> bool:
@@ -1132,12 +1170,38 @@ def dates_overlap(a: dict[str, Any], b: dict[str, Any]) -> bool:
 def is_duplicate(a: dict[str, Any], b: dict[str, Any]) -> bool:
     if a.get("city_id") != b.get("city_id"):
         return False
-    if not similar(a.get("title") or "", b.get("title") or ""):
+    title_a, title_b = a.get("title") or "", b.get("title") or ""
+    if similar(title_a, title_b):
+        title_ok = True
+    elif same_dates(a, b) and len(distinctive_tokens(title_a) & distinctive_tokens(title_b)) >= 2:
+        title_ok = True
+    else:
+        title_ok = False
+    if not title_ok:
         return False
-    # to samo miejsce albo jedno puste / zawarte
-    va, vb = fold(a.get("venue") or ""), fold(b.get("venue") or "")
-    venue_close = (not va or not vb or va in vb or vb in va or similar(a.get("venue") or "", b.get("venue") or ""))
-    return venue_close and dates_overlap(a, b)
+    return venue_close(a.get("venue") or "", b.get("venue") or "") and dates_overlap(a, b)
+
+
+def url_quality(url: str, venue: str = "") -> int:
+    """Wyżej ocenia stronę wystawy w instytucji, niżej ogólny kalendarz albo artykuł."""
+    url = (url or "").strip()
+    if not url:
+        return 0
+    parsed = urllib.parse.urlparse(url)
+    host = (parsed.netloc or "").lower().removeprefix("www.")
+    path = (parsed.path or "").lower()
+    full = (host + path)
+    score = 1
+    if any(s in full for s in ("/news/", "/kalendarz", "/events", "gazeta.pl/")):
+        score -= 3
+    if path.rstrip("/") in ("", "/wystawy", "/wystawy/home", "/pl/pl-wystawy"):
+        score -= 1
+    if any(s in path for s in ("/wystaw", "/program/", "/wydarzenie/", "/wydarzenia/")):
+        score += 2
+    ven, ho = compact(venue), compact(host.split(".")[0] if host else "")
+    if ho and len(ho) >= 5 and ven and (ho in ven or ven[:8] in ho or ven in compact(host)):
+        score += 3
+    return score
 
 
 def better(a: dict[str, Any], b: dict[str, Any]) -> dict[str, Any]:
@@ -1146,9 +1210,16 @@ def better(a: dict[str, Any], b: dict[str, Any]) -> dict[str, Any]:
     winner, loser = (a, b) if ra >= rb else (b, a)
     # uzupełnij braki z drugiego rekordu
     out = dict(winner)
-    for key in ("url", "venue", "date_start", "date_end"):
+    for key in ("venue", "date_start", "date_end"):
         if not out.get(key) and loser.get(key):
             out[key] = loser[key]
+    # dłuższy opis miejsca (z adresem) jest przydatniejszy
+    if len(loser.get("venue") or "") > len(out.get("venue") or "") + 8:
+        out["venue"] = loser["venue"]
+    qa, qb = url_quality(out.get("url") or "", out.get("venue") or ""), url_quality(loser.get("url") or "", out.get("venue") or "")
+    if not out.get("url") or qb > qa:
+        if loser.get("url"):
+            out["url"] = loser["url"]
     if out.get("free") is None and loser.get("free") is not None:
         out["free"] = loser["free"]
     if len(loser.get("title") or "") > len(out.get("title") or "") + 8:

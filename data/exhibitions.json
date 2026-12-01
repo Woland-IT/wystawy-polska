@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T15:13:55+01:00",
+  "updated_at": "2026-12-01T16:05:59+01:00",
   "date_from": "2026-12-01",
   "date_to": "2028-06-30",
   "cities": [
@@ -711,25 +711,13 @@
     },
     {
       "title": "Prawie wszystko",
-      "venue": "U-jazdowski",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-10-09",
-      "date_end": "2027-02-07",
-      "type": "czasowa",
-      "free": false,
-      "url": "https://u-jazdowski.pl/program/wystawy/prawie-wszystko",
-      "source": "bywa.my"
-    },
-    {
-      "title": "Prawie wszystko",
       "venue": "CSW Zamek Ujazdowski",
       "city": "Warszawa",
       "city_id": "warszawa",
       "date_start": "2026-10-09",
       "date_end": "2027-02-07",
       "type": "czasowa",
-      "free": null,
+      "free": false,
       "url": "https://u-jazdowski.pl/program/wystawy/prawie-wszystko",
       "source": "CSW Zamek Ujazdowski"
     },
@@ -879,49 +867,25 @@
     },
     {
       "title": "Czy można zaufać czerwieni",
-      "venue": "U-jazdowski",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-10-23",
-      "date_end": "2027-02-28",
-      "type": "czasowa",
-      "free": false,
-      "url": "https://u-jazdowski.pl/program/wystawy/czy-mozna-zaufac-czerwieni",
-      "source": "bywa.my"
-    },
-    {
-      "title": "Czy można zaufać czerwieni",
       "venue": "CSW Zamek Ujazdowski",
       "city": "Warszawa",
       "city_id": "warszawa",
       "date_start": "2026-10-23",
       "date_end": "2027-02-28",
       "type": "czasowa",
-      "free": null,
+      "free": false,
       "url": "https://u-jazdowski.pl/program/wystawy/czy-mozna-zaufac-czerwieni",
       "source": "CSW Zamek Ujazdowski"
     },
     {
       "title": "HEM",
-      "venue": "U-jazdowski",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-10-23",
-      "date_end": "2027-02-28",
-      "type": "czasowa",
-      "free": false,
-      "url": "https://u-jazdowski.pl/edukacja/-oprowadzanie-w-dzialaniu-/hem",
-      "source": "bywa.my"
-    },
-    {
-      "title": "HEM",
       "venue": "CSW Zamek Ujazdowski",
       "city": "Warszawa",
       "city_id": "warszawa",
       "date_start": "2026-10-23",
       "date_end": "2027-02-28",
       "type": "czasowa",
-      "free": null,
+      "free": false,
       "url": "https://u-jazdowski.pl/program/wystawy/hem",
       "source": "CSW Zamek Ujazdowski"
     },
@@ -1142,20 +1106,8 @@
       "source": "kultour.pl"
     },
     {
-      "title": "Kocham Cię Życie (Agnieszka Chojnacka)",
-      "venue": "BWA Wrocław Główny, galeria G3, ul. Piłsudskiego 105",
-      "city": "Wrocław",
-      "city_id": "wroclaw",
-      "date_start": "2026-11-06",
-      "date_end": "2027-01-31",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://bwa.wroc.pl/wydarzenie/kocham-cie-zycie/",
-      "source": "kultour.pl"
-    },
-    {
       "title": "Kocham Cię Życie – wystawa Agnieszki Chojnackiej",
-      "venue": "BWA Wrocław",
+      "venue": "BWA Wrocław Główny, galeria G3, ul. Piłsudskiego 105",
       "city": "Wrocław",
       "city_id": "wroclaw",
       "date_start": "2026-11-06",
@@ -1215,25 +1167,13 @@
     },
     {
       "title": "Oratorium na konstytucję Ziemi",
-      "venue": "U-jazdowski",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-13",
-      "date_end": "2027-03-28",
-      "type": "czasowa",
-      "free": false,
-      "url": "https://u-jazdowski.pl/program/wystawy/oratorium-na-konstytucje-ziemi",
-      "source": "bywa.my"
-    },
-    {
-      "title": "Oratorium na konstytucję Ziemi",
       "venue": "CSW Zamek Ujazdowski",
       "city": "Warszawa",
       "city_id": "warszawa",
       "date_start": "2026-11-13",
       "date_end": "2027-03-28",
       "type": "czasowa",
-      "free": null,
+      "free": false,
       "url": "https://u-jazdowski.pl/program/wystawy/oratorium-na-konstytucje-ziemi",
       "source": "CSW Zamek Ujazdowski"
     },
@@ -1395,7 +1335,7 @@
     },
     {
       "title": "Honza Zamojski | Early Greys. Selected Drawing Works 16–26",
-      "venue": "Galeria Foksal",
+      "venue": "Galeria Foksal, ul. Foksal 1/4",
       "city": "Warszawa",
       "city_id": "warszawa",
       "date_start": "2026-11-20",
@@ -1403,18 +1343,6 @@
       "type": "czasowa",
       "free": true,
       "url": "https://www.galeriafoksal.pl/wystawy/home/",
-      "source": "bywa.my"
-    },
-    {
-      "title": "Honza Zamojski – rysunki 2016–2026",
-      "venue": "Galeria Foksal, ul. Foksal 1/4",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-20",
-      "date_end": "2027-01-23",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://kupsobieteatr.pl/news/warszawska-galeria-ma-juz-60-lat-sprawdz-najwazniejsze-wydarzenia-jubileuszu",
       "source": "kultour.pl"
     },
     {

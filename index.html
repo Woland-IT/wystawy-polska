@@ -80,13 +80,16 @@
       return n + (m10 >= 2 && m10 <= 4 && !(m100 >= 12 && m100 <= 14) ? " wystawy" : " wystaw");
     }
     function fmtDay(iso) {
+      if (!iso) return "";
       const [y, m, d] = iso.split("-").map(Number);
+      if (!y || !m || !d || !MONTH_PL[m - 1]) return iso;
       return d + " " + MONTH_PL[m - 1] + " " + y;
     }
     function fmtRange(start, end) {
       if (start && end) {
         const [y1, m1, d1] = start.split("-").map(Number);
         const [y2, m2, d2] = end.split("-").map(Number);
+        if (!MONTH_PL[m1 - 1] || !MONTH_PL[m2 - 1]) return [start, end].filter(Boolean).join(" – ");
         if (start === end) return fmtDay(start);
         if (y1 === y2 && m1 === m2) return d1 + "–" + d2 + " " + MONTH_PL[m2 - 1] + " " + y2;
         if (y1 === y2) return d1 + " " + MONTH_PL[m1 - 1] + " – " + d2 + " " + MONTH_PL[m2 - 1] + " " + y2;
@@ -104,8 +107,11 @@
       if (e.city && cityName.indexOf(e.city) === -1 && v.toLowerCase().indexOf(e.city.toLowerCase()) === -1) v += ", " + e.city;
       return v;
     }
+    function hashCity() {
+      try { return decodeURIComponent((location.hash || "").slice(1)).trim(); }
+      catch (e) { return (location.hash || "").slice(1); }
+    }
     function cityEvents(cityId) {
-      const today = todayISO();
       return DATA.events.filter((e) => {
         if (e.city_id !== cityId) return false;
         if (!state.showPermanent && e.type === "stala") return false;
@@ -129,14 +135,14 @@
       let badges = "";
       if (e.date_end && e.date_end >= today) {
         const left = daysBetween(today, e.date_end);
-        if (left >= 0 && left < 14) badges += "<span class=\\\"badge badge-soon\\\">kończy się wkrótce</span>";
+        if (left >= 0 && left < 14) badges += '<span class="badge badge-soon">kończy się wkrótce</span>';
       }
-      if (e.type === "stala") badges += "<span class=\\\"type\\\">stała</span>";
-      if (e.free === true) badges += "<span class=\\\"free\\\">wstęp wolny</span>";
-      return "<tr><td class=\\\"date\\\">" + esc(fmtRange(e.date_start, e.date_end)) + "</td>" +
-        "<td class=\\\"title\\\">" + esc(e.title) + badges + "</td>" +
+      if (e.type === "stala") badges += '<span class="type">stała</span>';
+      if (e.free === true) badges += '<span class="free">wstęp wolny</span>';
+      return '<tr><td class="date">' + esc(fmtRange(e.date_start, e.date_end)) + "</td>" +
+        '<td class="title">' + esc(e.title) + badges + "</td>" +
         "<td>" + esc(venueText(e, cityName)) + "</td>" +
-        "<td>" + (e.url ? "<a href=\\\"" + esc(e.url) + "\\\" target=\\\"_blank\\\" rel=\\\"noopener\\\">" + esc(linkLabel(e.url)) + "</a>" : "") + "</td></tr>";
+        "<td>" + (e.url ? '<a href="' + esc(e.url) + '" target="_blank" rel="noopener">' + esc(linkLabel(e.url)) + "</a>" : "") + "</td></tr>";
     }
     function table(events, cityName) {
       if (!events.length) return "";
@@ -146,26 +152,36 @@
       return html;
     }
 
+    function countForTab(cityId) {
+      const savedFree = state.onlyFree;
+      state.onlyFree = false;
+      const n = cityEvents(cityId).length;
+      state.onlyFree = savedFree;
+      return n;
+    }
+
     function renderPanel() {
       const city = DATA.cities.find((c) => c.id === state.city);
+      const panel = document.getElementById("panel");
+      if (!city || !panel) return;
       const events = cityEvents(city.id);
       const allInCity = DATA.events.filter((e) => e.city_id === city.id);
       const permanent = allInCity.filter((e) => e.type === "stala").length;
       const freeN = allInCity.filter((e) => e.free === true && (state.showPermanent || e.type !== "stala")).length;
       const { now, soon } = splitEvents(events);
 
-      let html = "<div class=\\\"filters\\\" role=\\\"group\\\" aria-label=\\\"Filtry\\\">";
-      html += "<button type=\\\"button\\\" data-filter=\\\"temp\\\" aria-pressed=\\\"" + (!state.showPermanent) + "\\\">Tylko czasowe</button>";
-      html += "<button type=\\\"button\\\" data-filter=\\\"perm\\\" aria-pressed=\\\"" + state.showPermanent + "\\\"" + (permanent ? "" : " disabled") + ">Pokaż też stałe <span class=\\\"n\\\">" + permanent + "</span></button>";
-      html += "<button type=\\\"button\\\" data-filter=\\\"free\\\" aria-pressed=\\\"" + state.onlyFree + "\\\"" + (freeN ? "" : " disabled") + ">Bezpłatne <span class=\\\"n\\\">" + freeN + "</span></button>";
+      let html = '<div class="filters" role="group" aria-label="Filtry">';
+      html += '<button type="button" data-filter="temp" aria-pressed="' + (!state.showPermanent) + '">Tylko czasowe</button>';
+      html += '<button type="button" data-filter="perm" aria-pressed="' + state.showPermanent + '"' + (permanent ? "" : " disabled") + '>Pokaż też stałe <span class="n">' + permanent + "</span></button>";
+      html += '<button type="button" data-filter="free" aria-pressed="' + state.onlyFree + '"' + (freeN ? "" : " disabled") + '>Bezpłatne <span class="n">' + freeN + "</span></button>";
       html += "</div>";
       if (DATA.stale_sources && DATA.stale_sources.length) {
-        html += "<p class=\\\"note\\\">Część danych pochodzi z poprzedniej aktualizacji — tym razem nie udało się pobrać wszystkich źródeł.</p>";
+        html += '<p class="note">Część danych pochodzi z poprzedniej aktualizacji — tym razem nie udało się pobrać wszystkich źródeł.</p>';
       }
       if (!events.length) {
         html += "<p>Brak wystaw w wybranym widoku.</p>";
       } else {
-        html += "<p class=\\\"city-meta\\\">" + esc(pluralWystaw(events.length)) + " · trwa " + now.length + ", wkrótce " + soon.length + "</p>";
+        html += '<p class="city-meta">' + esc(pluralWystaw(events.length)) + " · trwa " + now.length + ", wkrótce " + soon.length + "</p>";
         if (now.length) {
           html += "<h2>Trwają teraz</h2>" + table(now, city.name);
         }
@@ -174,11 +190,11 @@
         }
       }
       document.querySelectorAll(".tablist button").forEach((b) => {
-        const n = DATA.events.filter((e) => e.city_id === b.dataset.city && (state.showPermanent || e.type !== "stala")).length;
         const label = DATA.cities.find((c) => c.id === b.dataset.city);
-        b.innerHTML = esc(label.name) + " <span class=\"n\">" + n + "</span>";
+        if (!label) return;
+        b.innerHTML = esc(label.name) + ' <span class="n">' + countForTab(b.dataset.city) + "</span>";
+        b.setAttribute("aria-selected", b.dataset.city === state.city ? "true" : "false");
       });
-      const panel = document.getElementById("panel");
       panel.innerHTML = html;
       panel.querySelectorAll(".filters button").forEach((b) => b.addEventListener("click", () => {
         const f = b.dataset.filter;
@@ -190,22 +206,16 @@
     }
 
     function activate(cityId) {
+      if (!DATA || !DATA.cities.some((c) => c.id === cityId)) return;
       state.city = cityId;
-      const events = cityEvents(cityId);
-      document.querySelectorAll(".tablist button").forEach((b) => b.setAttribute("aria-selected", b.dataset.city === cityId ? "true" : "false"));
       if (history.replaceState) history.replaceState(null, "", "#" + cityId);
+      else location.hash = cityId;
       renderPanel();
     }
 
-    function countForTab(cityId) {
-      const savedFree = state.onlyFree;
-      const savedPerm = state.showPermanent;
-      // liczby na zakładkach: po filtrze stałych, bez „tylko bezpłatne”
-      state.onlyFree = false;
-      const n = cityEvents(cityId).length;
-      state.onlyFree = savedFree;
-      state.showPermanent = savedPerm;
-      return n;
+    function cityFromHash() {
+      const want = hashCity();
+      return DATA.cities.some((c) => c.id === want) ? want : DATA.cities[0].id;
     }
 
     function render(data) {
@@ -214,18 +224,23 @@
       document.getElementById("meta").textContent =
         "Ostatnia aktualizacja: " + (upd ? fmtDay(upd) : "nieznana") + " · " + pluralWystaw(data.events.length) +
         " w " + data.cities.length + " miastach";
-      let tabs = "<div class=\\\"tablist\\\" role=\\\"tablist\\\">";
+      let tabs = '<div class="tablist" role="tablist">';
       for (const c of data.cities) {
-        const n = data.events.filter((e) => e.city_id === c.id && (state.showPermanent || e.type !== "stala")).length;
-        tabs += "<button type=\\\"button\\\" role=\\\"tab\\\" data-city=\\\"" + c.id + "\\\">" + esc(c.name) + " <span class=\\\"n\\\">" + n + "</span></button>";
+        const n = countForTab(c.id);
+        tabs += '<button type="button" role="tab" data-city="' + esc(c.id) + '">' + esc(c.name) + ' <span class="n">' + n + "</span></button>";
       }
-      tabs += "</div><section id=\\\"panel\\\" role=\\\"tabpanel\\\"></section>";
+      tabs += '</div><section id="panel" role="tabpanel"></section>';
       const app = document.getElementById("app");
       app.innerHTML = tabs;
       app.querySelectorAll(".tablist button").forEach((b) => b.addEventListener("click", () => activate(b.dataset.city)));
-      const want = (location.hash || "").slice(1);
-      activate(data.cities.some((c) => c.id === want) ? want : data.cities[0].id);
+      activate(cityFromHash());
     }
+
+    window.addEventListener("hashchange", () => {
+      if (!DATA) return;
+      const id = cityFromHash();
+      if (state.city !== id) activate(id);
+    });
 
     fetch("data/exhibitions.json", { cache: "no-store" })
       .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
