@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T16:05:59+01:00",
-  "date_from": "2026-12-01",
+  "updated_at": "2026-12-04T07:08:42+01:00",
+  "date_from": "2026-12-04",
   "date_to": "2028-06-30",
   "cities": [
     {
@@ -55,7 +55,7 @@
       "city": "Gdańsk",
       "city_id": "trojmiasto",
       "date_start": "2022-07-15",
-      "date_end": "2026-12-01",
+      "date_end": "2026-12-04",
       "type": "czasowa",
       "free": null,
       "url": "https://ecs.gda.pl/wystawy-czasowe/stocznia/",
@@ -99,7 +99,7 @@
     },
     {
       "title": "Vincent Van Gogh: „Wiejskie chaty pośród drzew”",
-      "venue": "Muzeum Narodowe w Krakowie – Gmach Główny",
+      "venue": "Muzeum Narodowe w Krakowie, Gmach Główny, al. 3 Maja 1",
       "city": "Kraków",
       "city_id": "krakow",
       "date_start": "2026-01-29",
@@ -219,7 +219,7 @@
     },
     {
       "title": "Satyra i komiks u Jana Matejki",
-      "venue": "Muzeum Narodowe w Krakowie – Matejko",
+      "venue": "Dom Jana Matejki (Muzeum Narodowe w Krakowie), ul. Floriańska 41",
       "city": "Kraków",
       "city_id": "krakow",
       "date_start": "2026-05-15",
@@ -279,7 +279,7 @@
     },
     {
       "title": "Moda Polska w kolekcji Muzeum Narodowego w Krakowie",
-      "venue": "Muzeum Narodowe w Krakowie – Szołayscy",
+      "venue": "Muzeum Narodowe w Krakowie, Kamienica Szołayskich, pl. Szczepański 9",
       "city": "Kraków",
       "city_id": "krakow",
       "date_start": "2026-06-19",
@@ -303,7 +303,7 @@
     },
     {
       "title": "W paryskim atelier Stanisława Wyspiańskiego i Józefa Mehoffera",
-      "venue": "Muzeum Narodowe w Krakowie – Wyspiański",
+      "venue": "Muzeum Narodowe w Krakowie, oddział Wyspiański, pl. Sikorskiego 6",
       "city": "Kraków",
       "city_id": "krakow",
       "date_start": "2026-06-26",
@@ -322,7 +322,7 @@
       "date_end": "2027-01-10",
       "type": "czasowa",
       "free": false,
-      "url": "https://muzea.waw.pl/wystawy/",
+      "url": "https://artmuseum.pl/wystawy/drogi-czarnych-wkraczaja-w-bialy-lad",
       "source": "kultour.pl"
     },
     {
@@ -382,7 +382,7 @@
       "date_end": "2027-02-28",
       "type": "czasowa",
       "free": false,
-      "url": "https://dwurnik.pl/edward-dwurnik-w-muzeum-sztuki-nowoczesnej-w-warszawie/",
+      "url": "https://artmuseum.pl/wystawy/edward-dwurnik-duma-i-wstyd",
       "source": "kultour.pl"
     },
     {
@@ -411,7 +411,7 @@
     },
     {
       "title": "Pod żaglami i gwiazdami – morza, porty i żeglarze",
-      "venue": "Muzeum Narodowe w Krakowie – Czapscy",
+      "venue": "Muzeum Narodowe w Krakowie, Czapscy, ul. Piłsudskiego 12",
       "city": "Kraków",
       "city_id": "krakow",
       "date_start": "2026-09-08",
@@ -423,7 +423,7 @@
     },
     {
       "title": "Adolph Menzel (1815–1905). Niestrudzony obserwator",
-      "venue": "Muzeum Narodowe w Warszawie",
+      "venue": "Muzeum Narodowe w Warszawie, Gmach Główny, Aleje Jerozolimskie 3",
       "city": "Warszawa",
       "city_id": "warszawa",
       "date_start": "2026-09-11",
@@ -447,7 +447,7 @@
     },
     {
       "title": "Picasso i pikasiaki. Nowoczesna ceramika",
-      "venue": "Muzeum Narodowe w Krakowie – Szołayscy",
+      "venue": "Muzeum Narodowe w Krakowie, Kamienica Szołayskich, pl. Szczepański 9",
       "city": "Kraków",
       "city_id": "krakow",
       "date_start": "2026-09-11",
@@ -466,12 +466,12 @@
       "date_end": "2027-01-10",
       "type": "czasowa",
       "free": true,
-      "url": "https://muzea.waw.pl/wystawy/",
+      "url": "https://artmuseum.pl/wystawy/adam-kozicki-wojna-wszystkich-ze-wszystkimi",
       "source": "kultour.pl"
     },
     {
       "title": "XVII odsłona Gabinetu Fotografii / Józef Czechowicz (1818–1888) – fotograf Wilna",
-      "venue": "Muzeum Narodowe w Warszawie",
+      "venue": "Muzeum Narodowe w Warszawie, Gabinet Fotografii",
       "city": "Warszawa",
       "city_id": "warszawa",
       "date_start": "2026-09-15",
@@ -519,7 +519,7 @@
     },
     {
       "title": "Oblicza Czapskiego",
-      "venue": "Muzeum Narodowe w Krakowie – Gmach Główny",
+      "venue": "Muzeum Narodowe w Krakowie, Gmach Główny, al. 3 Maja 1",
       "city": "Kraków",
       "city_id": "krakow",
       "date_start": "2026-09-18",
@@ -723,7 +723,7 @@
     },
     {
       "title": "Obywatelka Cepelia",
-      "venue": "Muzeum Narodowe w Krakowie – Gmach Główny",
+      "venue": "Muzeum Narodowe w Krakowie, Gmach Główny, al. 3 Maja 1",
       "city": "Kraków",
       "city_id": "krakow",
       "date_start": "2026-10-09",
@@ -735,7 +735,7 @@
     },
     {
       "title": "Pałac Kryształowy",
-      "venue": "BWA Wrocław",
+      "venue": "BWA Wrocław Główny (ul. Piłsudskiego 105) i SIC! BWA Wrocław (pl. Kościuszki 9–10)",
       "city": "Wrocław",
       "city_id": "wroclaw",
       "date_start": "2026-10-09",
@@ -766,7 +766,7 @@
       "date_end": "2027-01-10",
       "type": "czasowa",
       "free": false,
-      "url": "https://mnw.pl/wystawy-czasowe",
+      "url": "https://muzeumplakatu.mnw.pl/pl/wystawy-czasowe/plakat-polski-kolekcja-odslona-3/",
       "source": "kultour.pl"
     },
     {
@@ -778,7 +778,7 @@
       "date_end": "2027-02-28",
       "type": "czasowa",
       "free": false,
-      "url": "https://www.pap.pl/aktualnosci/nowa-wystawa-w-warszawskim-muzeum-sztuki-nowoczesnej-wideo",
+      "url": "https://artmuseum.pl/wystawy/rzezba-po-stabilnosci",
       "source": "kultour.pl"
     },
     {
@@ -807,7 +807,7 @@
     },
     {
       "title": "Karolina Grzywnowicz. Odwrażliwianie",
-      "venue": "Zachęta – Narodowa Galeria Sztuki",
+      "venue": "Zachęta – Narodowa Galeria Sztuki, pl. Małachowskiego 3",
       "city": "Warszawa",
       "city_id": "warszawa",
       "date_start": "2026-10-16",
@@ -819,7 +819,7 @@
     },
     {
       "title": "Alina Szapocznikow / Nairy Baghramian",
-      "venue": "Zachęta – Narodowa Galeria Sztuki",
+      "venue": "Zachęta – Narodowa Galeria Sztuki, pl. Małachowskiego 3",
       "city": "Warszawa",
       "city_id": "warszawa",
       "date_start": "2026-10-16",
@@ -891,7 +891,7 @@
     },
     {
       "title": "Rewolucja, postęp, imperializm… Pieniądz papierowy XIX wieku",
-      "venue": "Muzeum Narodowe w Krakowie – Czapscy",
+      "venue": "Muzeum Narodowe w Krakowie, Czapscy, ul. Piłsudskiego 12",
       "city": "Kraków",
       "city_id": "krakow",
       "date_start": "2026-10-23",
@@ -958,7 +958,7 @@
       "date_end": "2027-02-21",
       "type": "czasowa",
       "free": null,
-      "url": "https://mnwr.pl/maestro-i-uczniowie-cirillo-dell-antonio/",
+      "url": "https://mnwr.pl/category/wystawy/",
       "source": "Muzeum Narodowe we Wrocławiu"
     },
     {
@@ -999,7 +999,7 @@
     },
     {
       "title": "Susan Hiller. Zgubione, znalezione",
-      "venue": "Zachęta – Narodowa Galeria Sztuki",
+      "venue": "Zachęta – Narodowa Galeria Sztuki, pl. Małachowskiego 3",
       "city": "Warszawa",
       "city_id": "warszawa",
       "date_start": "2026-10-30",
@@ -1238,18 +1238,6 @@
       "source": "bywa.my"
     },
     {
-      "title": "Sztuka Współczesna. Klasycy Awangardy po 1945",
-      "venue": "DESA Unicum",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-19",
-      "date_end": "2026-12-03",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://desa.pl/pl/aukcje-dziel-sztuki/sztuka-wspolczesna-klasycy-awangardy-po-1945-27e4/",
-      "source": "bywa.my"
-    },
-    {
       "title": "Barbara Jonscher MALARKA",
       "venue": "Muzeum Archidiecezji Warszawskiej",
       "city": "Warszawa",
@@ -1371,7 +1359,7 @@
     },
     {
       "title": "Bestiariusz",
-      "venue": "Muzeum Narodowe w Warszawie",
+      "venue": "Muzeum Narodowe w Warszawie, Gmach Główny, Aleje Jerozolimskie 3",
       "city": "Warszawa",
       "city_id": "warszawa",
       "date_start": "2026-11-20",
@@ -1502,18 +1490,6 @@
       "source": "bywa.my"
     },
     {
-      "title": "Sztuka Współczesna. Op-art i Abstrakcja Geometryczna",
-      "venue": "DESA Unicum",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-25",
-      "date_end": "2026-12-01",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://desa.pl/pl/aukcje-dziel-sztuki/sztuka-wspolczesna-op-art-i-abstrakcja-geometryczna-ml9o/",
-      "source": "bywa.my"
-    },
-    {
       "title": "Znane a nieznane – polskie prawosławie. Fotografie Tomasza Mościckiego i artefakty ze zbiorów Muzeum Niepodległości",
       "venue": "Muzeum Niepodległości",
       "city": "Warszawa",
@@ -1571,6 +1547,18 @@
       "type": "czasowa",
       "free": true,
       "url": "https://www.facebook.com/events/1517803297121085",
+      "source": "bywa.my"
+    },
+    {
+      "title": "Sztuka Dawna. XIX wiek, Modernizm, Międzywojnie • Sesja I",
+      "venue": "DESA Unicum",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-11-27",
+      "date_end": "2026-12-10",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://desa.pl/pl/aukcje-dziel-sztuki/sztuka-dawna-xix-wiek-modernizm-miedzywojnie-sesja-i/",
       "source": "bywa.my"
     },
     {
@@ -1671,7 +1659,7 @@
     },
     {
       "title": "W lustrze Dantego. Kuszenie i ostrzeżenie",
-      "venue": "Muzeum Narodowe w Krakowie – Gmach Główny",
+      "venue": "Muzeum Narodowe w Krakowie, Gmach Główny, al. 3 Maja 1",
       "city": "Kraków",
       "city_id": "krakow",
       "date_start": "2026-11-27",
@@ -1706,43 +1694,31 @@
       "source": "bywa.my"
     },
     {
-      "title": "Dzieje Księstwa Pomorskiego",
-      "venue": "Zamek Książąt Pomorskich w Szczecinie",
-      "city": "Szczecin",
-      "city_id": "szczecin",
-      "date_start": "2026-12-01",
-      "date_end": "2026-12-13",
+      "title": "Tadeusz Kantor. Szkice scenograficzne do \"Alkada z Zalamei\"",
+      "venue": "DESA Unicum",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-11-30",
+      "date_end": "2026-12-15",
       "type": "czasowa",
-      "free": null,
-      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/dzieje-ksiestwa-pomorskiego/",
-      "source": "Zamek Książąt Pomorskich"
+      "free": true,
+      "url": "https://desa.pl/pl/aukcje-dziel-sztuki/tadeusz-kantor-szkice-scenograficzne-do-alkada-z-zalamei/",
+      "source": "bywa.my"
     },
     {
-      "title": "26. Festiwal Polskiego Malarstwa Współczesnego – Szczecin 2026",
-      "venue": "Zamek Książąt Pomorskich w Szczecinie",
-      "city": "Szczecin",
-      "city_id": "szczecin",
+      "title": "10 lat W Kratkę",
+      "venue": "Komuna Warszawa",
+      "city": "Warszawa",
+      "city_id": "warszawa",
       "date_start": "2026-12-01",
-      "date_end": "2026-12-27",
+      "date_end": "2026-12-14",
       "type": "czasowa",
-      "free": null,
-      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/26-festiwal-polskiego-malarstwa-wspolczesnego-szczecin-2026/",
-      "source": "Zamek Książąt Pomorskich"
+      "free": false,
+      "url": "https://komuna.warszawa.pl/wydarzenia/10-lat-w-kratke/",
+      "source": "bywa.my"
     },
     {
-      "title": "Krople radości – rzeźby Małgorzaty Chodakowskiej",
-      "venue": "Zamek Książąt Pomorskich w Szczecinie",
-      "city": "Szczecin",
-      "city_id": "szczecin",
-      "date_start": "2026-12-01",
-      "date_end": "2026-12-31",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/wystawa-plenerowa-krople-radosci-rzezby-malgorzaty-chodakowskiej/",
-      "source": "Zamek Książąt Pomorskich"
-    },
-    {
-      "title": "Gabinet Numizmatyczny",
+      "title": "Gabinet Numizmatyczny. Kolekcje niepoznane.",
       "venue": "Zamek Królewski",
       "city": "Warszawa",
       "city_id": "warszawa",
@@ -1750,7 +1726,19 @@
       "date_end": "2027-01-10",
       "type": "czasowa",
       "free": false,
-      "url": "https://www.zamek-krolewski.pl/aktualnosc/2953-gabinet-numizmatyczny",
+      "url": "https://www.zamek-krolewski.pl/aktualnosc/2953-gabinet-numizmatyczny-kolekcje-niepoznane",
+      "source": "bywa.my"
+    },
+    {
+      "title": "RE:DESIGN. Aleksandra Pogassi-Kudlička",
+      "venue": "DESA Unicum",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-01",
+      "date_end": "2027-01-14",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://desa.pl/pl/wystawy-dziel-sztuki/redesign-aleksandra-pogassi-kudlicka/",
       "source": "bywa.my"
     },
     {
@@ -1764,42 +1752,6 @@
       "free": null,
       "url": "https://mnk.pl/wystawy/bog-sie-rodzi-w-starych-drukach-biblioteki-ksiazat-czartoryskich/",
       "source": "Muzeum Narodowe w Krakowie"
-    },
-    {
-      "title": "„Kadry, które zostały” – wystawa malarstwa Elizy Różowicz",
-      "venue": "Centrum Kultury Wilanów",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-12-02",
-      "date_end": "2026-12-02",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://kulturawilanow.pl/events/kadry-ktore-zostaly-wystawa-malarstwa-elizy-rozowicz/",
-      "source": "bywa.my"
-    },
-    {
-      "title": "SIEKIERKI 60+: Wystawa „Adolph Menzel (1815-1905). Niestrudzony obserwator”",
-      "venue": "Dorożkarnia",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-12-02",
-      "date_end": "2026-12-02",
-      "type": "czasowa",
-      "free": false,
-      "url": "https://www.dorozkarnia.pl/events_list/siekierki-60-wystawa-adolph-menzel-1815-1905-niestrudzony-obserwator/",
-      "source": "bywa.my"
-    },
-    {
-      "title": "Sztuka Dzisiaj",
-      "venue": "DESA Unicum",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-12-02",
-      "date_end": "2026-12-07",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://desa.pl/pl/aukcje-dziel-sztuki/sztuka-dzisiaj-xiw7/",
-      "source": "bywa.my"
     },
     {
       "title": "Gdy rozum śpi, budzą się demony",
@@ -1882,8 +1834,56 @@
       "date_end": "2026-12-06",
       "type": "czasowa",
       "free": false,
-      "url": "https://muzeumkarykatury.pl/pl/pl-wystawy?view=article&amp;id=903:wystawa-nie-tylko-zart&amp;catid=41",
+      "url": "https://muzeumkarykatury.pl/pl/?view=article&id=875:jesienny-rozklad-w-lengrenowce&catid=40",
       "source": "bywa.my"
+    },
+    {
+      "title": "Sztuka Dzisiaj",
+      "venue": "DESA Unicum",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-04",
+      "date_end": "2026-12-07",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://desa.pl/pl/aukcje-dziel-sztuki/sztuka-dzisiaj-xiw7/",
+      "source": "bywa.my"
+    },
+    {
+      "title": "Dzieje Księstwa Pomorskiego",
+      "venue": "Zamek Książąt Pomorskich w Szczecinie",
+      "city": "Szczecin",
+      "city_id": "szczecin",
+      "date_start": "2026-12-04",
+      "date_end": "2026-12-13",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/dzieje-ksiestwa-pomorskiego/",
+      "source": "Zamek Książąt Pomorskich"
+    },
+    {
+      "title": "26. Festiwal Polskiego Malarstwa Współczesnego – Szczecin 2026",
+      "venue": "Zamek Książąt Pomorskich w Szczecinie",
+      "city": "Szczecin",
+      "city_id": "szczecin",
+      "date_start": "2026-12-04",
+      "date_end": "2026-12-27",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/26-festiwal-polskiego-malarstwa-wspolczesnego-szczecin-2026/",
+      "source": "Zamek Książąt Pomorskich"
+    },
+    {
+      "title": "Krople radości – rzeźby Małgorzaty Chodakowskiej",
+      "venue": "Zamek Książąt Pomorskich w Szczecinie",
+      "city": "Szczecin",
+      "city_id": "szczecin",
+      "date_start": "2026-12-04",
+      "date_end": "2026-12-31",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/wystawa-plenerowa-krople-radosci-rzezby-malgorzaty-chodakowskiej/",
+      "source": "Zamek Książąt Pomorskich"
     },
     {
       "title": "Ciechanowiecki. Kolekcja dla Zamku.",
@@ -1918,7 +1918,7 @@
       "date_end": "2027-02-14",
       "type": "czasowa",
       "free": false,
-      "url": "https://muzeumkarykatury.pl/pl/pl-wystawy?view=article&amp;id=899:31-scenek-z-zycia-czyli-tomasz-broda&amp;catid=41",
+      "url": "https://muzeumkarykatury.pl/pl/pl-wystawy?view=article&id=899:31-scenek-z-zycia-czyli-tomasz-broda&catid=41",
       "source": "bywa.my"
     },
     {
@@ -1930,7 +1930,7 @@
       "date_end": "2027-02-14",
       "type": "czasowa",
       "free": false,
-      "url": "https://muzeumkarykatury.pl/pl/pl-wystawy?view=article&amp;id=900:satyrykon-szkic-ma-moc-2026&amp;catid=41",
+      "url": "https://muzeumkarykatury.pl/pl/pl-wystawy?view=article&id=900:satyrykon-szkic-ma-moc-2026&catid=41",
       "source": "bywa.my"
     },
     {
@@ -2018,6 +2018,18 @@
       "source": "bywa.my"
     },
     {
+      "title": "„Koło” – wystawa ilustracji Katarzyny Walentynowicz",
+      "venue": "Biblioteka Publiczna Włochy",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-07",
+      "date_end": "2026-12-07",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://bpwlochy.waw.pl/wydarzenie/kolo-wystawa-ilustracji-katarzyny-walentynowicz/",
+      "source": "bywa.my"
+    },
+    {
       "title": "Sztuka Fantastyczna. Surrealizm i Realizm Magiczny",
       "venue": "DESA Unicum",
       "city": "Warszawa",
@@ -2066,8 +2078,44 @@
       "source": "bywa.my"
     },
     {
+      "title": "Janek Simon POWRÓT CZERWONEGO ROBOTA",
+      "venue": "Raster",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-12",
+      "date_end": "2027-02-13",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://rastergallery.com/wystawy/janek-simon-powrot-czerwonego-robota/",
+      "source": "bywa.my"
+    },
+    {
+      "title": "Literatura od kuchni – wystawa",
+      "venue": "Biblioteka Publiczna Włochy",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-15",
+      "date_end": "2026-12-15",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://bpwlochy.waw.pl/wydarzenie/literatura-od-kuchni-wystawa/",
+      "source": "bywa.my"
+    },
+    {
+      "title": "stART! Sztuka Dawna",
+      "venue": "DESA Unicum",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-16",
+      "date_end": "2026-12-21",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://desa.pl/pl/aukcje-dziel-sztuki/start-sztuka-dawna-4ugv/",
+      "source": "bywa.my"
+    },
+    {
       "title": "XVIII odsłona Gabinetu Fotografii / Konrad Brandel. Wizjoner i dokumentalista",
-      "venue": "Muzeum Narodowe w Warszawie",
+      "venue": "Muzeum Narodowe w Warszawie, Gabinet Fotografii",
       "city": "Warszawa",
       "city_id": "warszawa",
       "date_start": "2026-12-16",
