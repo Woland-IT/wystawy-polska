@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T07:08:42+01:00",
-  "date_from": "2026-12-04",
+  "updated_at": "2026-12-07T07:11:11+01:00",
+  "date_from": "2026-12-07",
   "date_to": "2028-06-30",
   "cities": [
     {
@@ -55,7 +55,7 @@
       "city": "Gdańsk",
       "city_id": "trojmiasto",
       "date_start": "2022-07-15",
-      "date_end": "2026-12-04",
+      "date_end": "2026-12-07",
       "type": "czasowa",
       "free": null,
       "url": "https://ecs.gda.pl/wystawy-czasowe/stocznia/",
@@ -398,18 +398,6 @@
       "source": "bywa.my"
     },
     {
-      "title": "ZA CZYM KOLEJKA TA STOI? PRL w muzycznym zwierciadle",
-      "venue": "Muzeum Historii Polski",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-09-03",
-      "date_end": "2026-12-06",
-      "type": "czasowa",
-      "free": false,
-      "url": "https://muzhp.pl/wystawy/za-czym-kolejka-ta-stoi-prl-w-muzycznym-zwierciadle",
-      "source": "bywa.my"
-    },
-    {
       "title": "Pod żaglami i gwiazdami – morza, porty i żeglarze",
       "venue": "Muzeum Narodowe w Krakowie, Czapscy, ul. Piłsudskiego 12",
       "city": "Kraków",
@@ -626,18 +614,6 @@
       "source": "kultour.pl"
     },
     {
-      "title": "Żyjnia: wystawa-sytuacja. Sezon jesienny / Otulina",
-      "venue": "BWA Wrocław",
-      "city": "Wrocław",
-      "city_id": "wroclaw",
-      "date_start": "2026-09-26",
-      "date_end": "2026-12-04",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://bwa.wroc.pl/wydarzenie/zyjnia-wystawa-sytuacja-sezon-jesienny-otulina/",
-      "source": "BWA Wrocław"
-    },
-    {
       "title": "Nowożytne złotnictwo śląskich kościołów pokoju [wystawa czasowa]",
       "venue": "Muzeum Narodowe we Wrocławiu",
       "city": "Wrocław",
@@ -842,18 +818,6 @@
       "source": "bywa.my"
     },
     {
-      "title": "Julia Szymczykowska - Dziś są moje urodziny",
-      "venue": "Nocny Art Patrol",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-10-23",
-      "date_end": "2026-12-05",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://nocnyartpatrol.com/pl/wystawy/11643-julia-szymczykowska-dzis-sa-moje-urodziny",
-      "source": "bywa.my"
-    },
-    {
       "title": "Relacje 5: Praktyki postrelacyjne?",
       "venue": "Galeria XX1",
       "city": "Warszawa",
@@ -936,18 +900,6 @@
       "free": true,
       "url": "https://zacheta.art.pl/pl/wystawy/anna-orbaczewska-i-luze-ruksne-czasorozmycie-rozwazania-nad",
       "source": "Zachęta"
-    },
-    {
-      "title": "Klucz w Zamku – DreamWear",
-      "venue": "Zamek Królewski",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-10-27",
-      "date_end": "2026-12-06",
-      "type": "czasowa",
-      "free": false,
-      "url": "https://www.zamek-krolewski.pl/aktualnosc/2910-klucz-w-zamku-dreamwear",
-      "source": "bywa.my"
     },
     {
       "title": "Maestro i uczniowie [wystawa czasowa]",
@@ -1046,18 +998,6 @@
       "source": "bywa.my"
     },
     {
-      "title": "Krystyna Kofta. Obrazy i rysunki z lat 1970–2026",
-      "venue": "Galeria Sztuki Katarzyny Napiórkowskiej",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-05",
-      "date_end": "2026-12-04",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://napiorkowska.pl/krystyna-kofta-malarstwo-i-rysunek/",
-      "source": "bywa.my"
-    },
-    {
       "title": "Wiktoria Staszak Tension is a presence",
       "venue": "Spectra Art Space",
       "city": "Warszawa",
@@ -1152,18 +1092,6 @@
       "free": null,
       "url": "https://manggha.pl/wystawa/eiko-ishioka-kim-jestem",
       "source": "kultour.pl"
-    },
-    {
-      "title": "To ma być to wielkie, obiecane jutro?! Warszawa na fotografiach z lat 90.",
-      "venue": "Fotoplastikon Warszawski",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-13",
-      "date_end": "2026-12-05",
-      "type": "czasowa",
-      "free": false,
-      "url": "https://www.1944.pl/artykul/xxi-festiwal-warszawski-niewinni-czarodzieje,5848.html#wystawa-fotoplastikon",
-      "source": "bywa.my"
     },
     {
       "title": "Oratorium na konstytucję Ziemi",
@@ -1380,18 +1308,6 @@
       "free": null,
       "url": "https://bwa.katowice.pl/wystawy/jasny-dom/",
       "source": "BWA Katowice"
-    },
-    {
-      "title": "Zbigniew Warpechowski Nagrobek",
-      "venue": "Galeria Monopol",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-21",
-      "date_end": "2026-12-05",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://galeriamonopol.pl/pl/zbigniew-warpechowski-nagrobek/",
-      "source": "bywa.my"
     },
     {
       "title": "Wystawa zbiorowa „STED. ŻYCIE TO NIE TEATR” / Towarzystwo Historyczne im. Szembeków",
@@ -1802,6 +1718,18 @@
       "source": "bywa.my"
     },
     {
+      "title": "Haiti - królestwo malarstwa naiwnego",
+      "venue": "Galeria Stalowa",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-03",
+      "date_end": "2027-01-09",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://galeriastalowa.pl/pl/308__haiti-krolestwo-malarstwa-naiwnego",
+      "source": "bywa.my"
+    },
+    {
       "title": "4 x Fangor – 4 x kolekcja Muzeum ASP w Warszawie",
       "venue": "Salon Akademii ASP",
       "city": "Warszawa",
@@ -1811,30 +1739,6 @@
       "type": "czasowa",
       "free": true,
       "url": "https://asp.waw.pl/4-x-fangor-4-x-kolekcja-muzeum-asp-w-warszawie/",
-      "source": "bywa.my"
-    },
-    {
-      "title": "„Ana Sahraoui” („Jestem Saharyjczykiem”) – wystawa fotografii",
-      "venue": "Dzielnica Ursus",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-12-04",
-      "date_end": "2026-12-04",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://ursus.um.warszawa.pl/-/-ana-sahraoui-jestem-saharyjczykiem-wystawa-fotografii",
-      "source": "bywa.my"
-    },
-    {
-      "title": "NIE TYLKO ŻART wystawa pokonkursowa",
-      "venue": "Muzeum Karykatury",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-12-04",
-      "date_end": "2026-12-06",
-      "type": "czasowa",
-      "free": false,
-      "url": "https://muzeumkarykatury.pl/pl/?view=article&id=875:jesienny-rozklad-w-lengrenowce&catid=40",
       "source": "bywa.my"
     },
     {
@@ -1850,40 +1754,28 @@
       "source": "bywa.my"
     },
     {
-      "title": "Dzieje Księstwa Pomorskiego",
-      "venue": "Zamek Książąt Pomorskich w Szczecinie",
-      "city": "Szczecin",
-      "city_id": "szczecin",
+      "title": "Glina, woda i las Doroty Grześkiewicz",
+      "venue": "Dom Artysty Plastyka (ZPAP)",
+      "city": "Warszawa",
+      "city_id": "warszawa",
       "date_start": "2026-12-04",
-      "date_end": "2026-12-13",
+      "date_end": "2027-01-03",
       "type": "czasowa",
-      "free": null,
-      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/dzieje-ksiestwa-pomorskiego/",
-      "source": "Zamek Książąt Pomorskich"
+      "free": true,
+      "url": "https://owzpap.pl/wystawy/glina-woda-i-las-doroty-grzeskiewicz/",
+      "source": "bywa.my"
     },
     {
-      "title": "26. Festiwal Polskiego Malarstwa Współczesnego – Szczecin 2026",
-      "venue": "Zamek Książąt Pomorskich w Szczecinie",
-      "city": "Szczecin",
-      "city_id": "szczecin",
+      "title": "Grafiteka 2026",
+      "venue": "Dom Artysty Plastyka (ZPAP)",
+      "city": "Warszawa",
+      "city_id": "warszawa",
       "date_start": "2026-12-04",
-      "date_end": "2026-12-27",
+      "date_end": "2027-01-03",
       "type": "czasowa",
-      "free": null,
-      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/26-festiwal-polskiego-malarstwa-wspolczesnego-szczecin-2026/",
-      "source": "Zamek Książąt Pomorskich"
-    },
-    {
-      "title": "Krople radości – rzeźby Małgorzaty Chodakowskiej",
-      "venue": "Zamek Książąt Pomorskich w Szczecinie",
-      "city": "Szczecin",
-      "city_id": "szczecin",
-      "date_start": "2026-12-04",
-      "date_end": "2026-12-31",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/wystawa-plenerowa-krople-radosci-rzezby-malgorzaty-chodakowskiej/",
-      "source": "Zamek Książąt Pomorskich"
+      "free": true,
+      "url": "https://owzpap.pl/wystawy/grafiteka-2026/",
+      "source": "bywa.my"
     },
     {
       "title": "Ciechanowiecki. Kolekcja dla Zamku.",
@@ -1958,18 +1850,6 @@
       "source": "kultour.pl"
     },
     {
-      "title": "Wystawa przedśmiertna: Światy i kosmosy Karola Su/ki. Obrazy z lat 1988–2026",
-      "venue": "Pawilon Bliska 12",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-12-05",
-      "date_end": "2026-12-06",
-      "type": "czasowa",
-      "free": false,
-      "url": "https://facebook.com/events/s/wystawa-przedsmiertna-swiaty-i/993973617101784/",
-      "source": "bywa.my"
-    },
-    {
       "title": "Wystawa MiniTextileArt: Zapis obecności",
       "venue": "Centrum Promocji Kultury",
       "city": "Warszawa",
@@ -2006,18 +1886,6 @@
       "source": "BWA Wrocław"
     },
     {
-      "title": "Praskie desenie – warsztaty graficzne w przestrzeni wystawy czasowej | Praskie wnętrza",
-      "venue": "Muzeum Warszawskiej Pragi",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-12-06",
-      "date_end": "2026-12-06",
-      "type": "czasowa",
-      "free": false,
-      "url": "https://muzeumpragi.pl/wydarzenia/praskie-desenie-warsztaty/",
-      "source": "bywa.my"
-    },
-    {
       "title": "„Koło” – wystawa ilustracji Katarzyny Walentynowicz",
       "venue": "Biblioteka Publiczna Włochy",
       "city": "Warszawa",
@@ -2028,6 +1896,42 @@
       "free": true,
       "url": "https://bpwlochy.waw.pl/wydarzenie/kolo-wystawa-ilustracji-katarzyny-walentynowicz/",
       "source": "bywa.my"
+    },
+    {
+      "title": "Dzieje Księstwa Pomorskiego",
+      "venue": "Zamek Książąt Pomorskich w Szczecinie",
+      "city": "Szczecin",
+      "city_id": "szczecin",
+      "date_start": "2026-12-07",
+      "date_end": "2026-12-13",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/dzieje-ksiestwa-pomorskiego/",
+      "source": "Zamek Książąt Pomorskich"
+    },
+    {
+      "title": "26. Festiwal Polskiego Malarstwa Współczesnego – Szczecin 2026",
+      "venue": "Zamek Książąt Pomorskich w Szczecinie",
+      "city": "Szczecin",
+      "city_id": "szczecin",
+      "date_start": "2026-12-07",
+      "date_end": "2026-12-27",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/26-festiwal-polskiego-malarstwa-wspolczesnego-szczecin-2026/",
+      "source": "Zamek Książąt Pomorskich"
+    },
+    {
+      "title": "Krople radości – rzeźby Małgorzaty Chodakowskiej",
+      "venue": "Zamek Książąt Pomorskich w Szczecinie",
+      "city": "Szczecin",
+      "city_id": "szczecin",
+      "date_start": "2026-12-07",
+      "date_end": "2026-12-31",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/wystawa-plenerowa-krople-radosci-rzezby-malgorzaty-chodakowskiej/",
+      "source": "Zamek Książąt Pomorskich"
     },
     {
       "title": "Sztuka Fantastyczna. Surrealizm i Realizm Magiczny",
@@ -2174,6 +2078,18 @@
       "source": "bywa.my"
     },
     {
+      "title": "Zuza Golińska, Paweł Olszewski, Iwo Panasiewicz, Piotr Skiba, Jan Eustachy Wolski: Nie zbaczaj z drogi",
+      "venue": "Piktogram",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2027-02-06",
+      "date_end": "2027-03-20",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://piktogram.org/pl/wystawy/12180-zuza-golinska-pawel-olszewski-iwo-panasiewicz-piotr-skiba-jan-eustachy-wolski-nie-zbaczaj-z-drogi",
+      "source": "bywa.my"
+    },
+    {
       "title": "\"Barnett Newman. Od zera\"",
       "venue": "POLIN",
       "city": "Warszawa",
@@ -2183,6 +2099,18 @@
       "type": "czasowa",
       "free": false,
       "url": "https://polin.pl/pl/wystawa-barnett-newman",
+      "source": "bywa.my"
+    },
+    {
+      "title": "WYBÓR. ŻYDOWSKA AWANGARDA XX WIEKU. Gina i Marek Szwarcowie, Jankiel Adler, Henryk Gotlib",
+      "venue": "Żydowski Instytut Historyczny",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2027-04-02",
+      "date_end": "2027-08-22",
+      "type": "czasowa",
+      "free": false,
+      "url": "https://www.jhi.pl/wystawy/wybor-zydowska-awangarda-xx-wieku-gina-i-marek-szwarcowie-jankiel-adler-henryk-gotlib,701",
       "source": "bywa.my"
     },
     {
