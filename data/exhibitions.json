@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T07:11:11+01:00",
-  "date_from": "2026-12-07",
+  "updated_at": "2026-12-10T07:10:27+01:00",
+  "date_from": "2026-12-10",
   "date_to": "2028-06-30",
   "cities": [
     {
@@ -55,7 +55,7 @@
       "city": "Gdańsk",
       "city_id": "trojmiasto",
       "date_start": "2022-07-15",
-      "date_end": "2026-12-07",
+      "date_end": "2026-12-10",
       "type": "czasowa",
       "free": null,
       "url": "https://ecs.gda.pl/wystawy-czasowe/stocznia/",
@@ -362,6 +362,18 @@
       "source": "Muzeum Narodowe we Wrocławiu"
     },
     {
+      "title": "Stulecie. W rocznicę wielkiej wystawy śląskiej sztuki średniowiecznej",
+      "venue": "Pawilon Czterech Kopuł, ul. Wystawowa 1",
+      "city": "Wrocław",
+      "city_id": "wroclaw",
+      "date_start": "2026-07-31",
+      "date_end": "2026-12-30",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://www.rp.pl/kultura/art45557821-wystawy-2027-od-picassa-do-niki-de-saint-phalle",
+      "source": "kultour.pl"
+    },
+    {
       "title": "Stulecie [wystawa czasowa]",
       "venue": "Muzeum Narodowe we Wrocławiu",
       "city": "Wrocław",
@@ -379,15 +391,15 @@
       "city": "Warszawa",
       "city_id": "warszawa",
       "date_start": "2026-07-31",
-      "date_end": "2027-02-28",
+      "date_end": "2027-03-14",
       "type": "czasowa",
       "free": false,
       "url": "https://artmuseum.pl/wystawy/edward-dwurnik-duma-i-wstyd",
       "source": "kultour.pl"
     },
     {
-      "title": "PATRYK RÓŻYCKI. TRANSFORMACJA",
-      "venue": "Muzeum Sztuki Nowoczesnej",
+      "title": "Patryk Różycki. Transformacja",
+      "venue": "Muzeum Sztuki Nowoczesnej w Warszawie, ul. Marszałkowska 103",
       "city": "Warszawa",
       "city_id": "warszawa",
       "date_start": "2026-07-31",
@@ -395,7 +407,7 @@
       "type": "czasowa",
       "free": false,
       "url": "https://artmuseum.pl/wystawy/patryk-rozycki-transformacja",
-      "source": "bywa.my"
+      "source": "kultour.pl"
     },
     {
       "title": "Pod żaglami i gwiazdami – morza, porty i żeglarze",
@@ -470,8 +482,8 @@
       "source": "Muzeum Narodowe w Warszawie"
     },
     {
-      "title": "Szyk i konwenanse. Kostiumy z filmu \"Lalka\"",
-      "venue": "Łazienki Królewskie",
+      "title": "Szyk i konwenanse. Kostiumy z filmu „Lalka”",
+      "venue": "Muzeum Łazienki Królewskie: Pałac na Wyspie, Pałac Myślewicki, Stara Oranżeria",
       "city": "Warszawa",
       "city_id": "warszawa",
       "date_start": "2026-09-16",
@@ -479,7 +491,7 @@
       "type": "czasowa",
       "free": false,
       "url": "https://www.lazienki-krolewskie.pl/pl/wydarzenia/szyk-i-konwenanse-kostiumy-z-filmu-lalka",
-      "source": "bywa.my"
+      "source": "kultour.pl"
     },
     {
       "title": "Praskie wnętrza",
@@ -518,16 +530,16 @@
       "source": "Muzeum Narodowe w Krakowie"
     },
     {
-      "title": "VALIE EXPORT. SOBOWTÓRKA",
-      "venue": "Muzeum Sztuki Nowoczesnej",
+      "title": "Sobowtórka (Valie Export): rzeźba przed MSN",
+      "venue": "Plac Centralny przed Muzeum Sztuki Nowoczesnej, ul. Marszałkowska 103",
       "city": "Warszawa",
       "city_id": "warszawa",
       "date_start": "2026-09-18",
       "date_end": "2027-03-16",
       "type": "czasowa",
       "free": true,
-      "url": "https://artmuseum.pl/wystawy/valie-export-sobowtorka",
-      "source": "bywa.my"
+      "url": "https://artmuseum.pl/pl/wystawy/valie-export-sobowtorka",
+      "source": "kultour.pl"
     },
     {
       "title": "Próba Kwiatu / Study Of A Flower",
@@ -542,6 +554,18 @@
       "source": "bywa.my"
     },
     {
+      "title": "Lary i penaty. O budowaniu poczucia bezpieczeństwa w architekturze",
+      "venue": "Zachęta",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-09-24",
+      "date_end": "2027-01-01",
+      "type": "czasowa",
+      "free": false,
+      "url": "https://zacheta.art.pl/pl/wystawy/zamekkrolewskilary-i-penaty-owawel-budowaniu-poczucia-bezpieczen",
+      "source": "bywa.my"
+    },
+    {
       "title": "Przemiany. Dawna i nowa fotografia ze zbiorów Muzeum Azji i Pacyfiku",
       "venue": "Muzeum Azji i Pacyfiku",
       "city": "Warszawa",
@@ -551,18 +575,6 @@
       "type": "czasowa",
       "free": false,
       "url": "https://muzeumazji.pl/wystawy-czasowe/przemiany-dawna-i-nowa-fotografia-ze-zbiorow-muzeum-azji-i-pacyfiku/",
-      "source": "bywa.my"
-    },
-    {
-      "title": "Lary i penaty. O budowaniu poczucia bezpieczeństwa w architekturze",
-      "venue": "Zachęta",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-09-24",
-      "date_end": "2027-04-11",
-      "type": "czasowa",
-      "free": false,
-      "url": "https://zacheta.art.pl/pl/wystawy/w-ramach-wystawy-encounterology-design-for-magical-worlds",
       "source": "bywa.my"
     },
     {
@@ -746,18 +758,6 @@
       "source": "kultour.pl"
     },
     {
-      "title": "Rzeźba po stabilności",
-      "venue": "Muzeum Sztuki Nowoczesnej w Warszawie, ul. Marszałkowska 103",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-10-15",
-      "date_end": "2027-02-28",
-      "type": "czasowa",
-      "free": false,
-      "url": "https://artmuseum.pl/wystawy/rzezba-po-stabilnosci",
-      "source": "kultour.pl"
-    },
-    {
       "title": "Obliczając i skurcze, i różne rzeczy… (Irena Lipska-Zworska, Agata Zworska-Story, Karina Marusińska)",
       "venue": "Galeria Mieszkanie Geppertów, ul. Ofiar Oświęcimskich 1/2",
       "city": "Wrocław",
@@ -806,6 +806,18 @@
       "source": "Zachęta"
     },
     {
+      "title": "Rzeźba po stabilności",
+      "venue": "Muzeum Sztuki Nowoczesnej w Warszawie, ul. Marszałkowska 103",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-10-16",
+      "date_end": "2027-03-14",
+      "type": "czasowa",
+      "free": false,
+      "url": "https://artmuseum.pl/wystawy/rzezba-po-stabilnosci",
+      "source": "kultour.pl"
+    },
+    {
       "title": "Stanisław Baj - Szczelina, dla M...",
       "venue": "Galeria aTAK",
       "city": "Warszawa",
@@ -816,6 +828,18 @@
       "free": true,
       "url": "https://atak.art.pl/pl/",
       "source": "bywa.my"
+    },
+    {
+      "title": "Dziewięć księżyców nad polem bawełny. Łódź i Azja Środkowa",
+      "venue": "Centralne Muzeum Włókiennictwa w Łodzi",
+      "city": "Łódź",
+      "city_id": "lodz",
+      "date_start": "2026-10-22",
+      "date_end": "2027-04-25",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://culture.pl/pl/artykul/10-wystaw-ktore-warto-zobaczyc-przed-koncem-2026-roku",
+      "source": "kultour.pl"
     },
     {
       "title": "Relacje 5: Praktyki postrelacyjne?",
@@ -900,6 +924,18 @@
       "free": true,
       "url": "https://zacheta.art.pl/pl/wystawy/anna-orbaczewska-i-luze-ruksne-czasorozmycie-rozwazania-nad",
       "source": "Zachęta"
+    },
+    {
+      "title": "Spirits (Agata Kus)",
+      "venue": "Bunkier Sztuki w Pałacu, ul. Piłsudskiego 4",
+      "city": "Kraków",
+      "city_id": "krakow",
+      "date_start": "2026-10-24",
+      "date_end": "2027-02-28",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://krakow.pl/aktualnosci/342334,33,komunikat,_spirits__agaty_kus__nowa_przestrzen_wystawiennicza_bunkra_sztuki.html",
+      "source": "kultour.pl"
     },
     {
       "title": "Maestro i uczniowie [wystawa czasowa]",
@@ -1046,6 +1082,18 @@
       "source": "kultour.pl"
     },
     {
+      "title": "Ekstazy. Bernini na Wawelu",
+      "venue": "Zamek Królewski na Wawelu (Zamek, piętro 2.)",
+      "city": "Kraków",
+      "city_id": "krakow",
+      "date_start": "2026-11-06",
+      "date_end": "2027-01-06",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://wawel.krakow.pl/wystawa-czasowa/ekstazy-bernini-na-wawelu",
+      "source": "kultour.pl"
+    },
+    {
       "title": "Kocham Cię Życie – wystawa Agnieszki Chojnackiej",
       "venue": "BWA Wrocław Główny, galeria G3, ul. Piłsudskiego 105",
       "city": "Wrocław",
@@ -1063,7 +1111,7 @@
       "city": "Warszawa",
       "city_id": "warszawa",
       "date_start": "2026-11-06",
-      "date_end": "2027-02-07",
+      "date_end": "2027-02-28",
       "type": "czasowa",
       "free": false,
       "url": "https://www.zamek-krolewski.pl/panstwo-na-zamku",
@@ -1079,6 +1127,18 @@
       "type": "czasowa",
       "free": null,
       "url": "https://www.gdansk.pl/wiadomosci/Bambini-Magdaleny-Abakanowicz-przyjechaly-do-Gdanska,a,322019",
+      "source": "kultour.pl"
+    },
+    {
+      "title": "Horacy Muszyński, Artium Milites. Historia wykuta na nowo",
+      "venue": "Krupa Art Foundation",
+      "city": "Wrocław",
+      "city_id": "wroclaw",
+      "date_start": "2026-11-07",
+      "date_end": "2027-01-31",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://culture.pl/pl/artykul/10-wystaw-ktore-warto-zobaczyc-przed-koncem-2026-roku",
       "source": "kultour.pl"
     },
     {
@@ -1101,7 +1161,7 @@
       "date_start": "2026-11-13",
       "date_end": "2027-03-28",
       "type": "czasowa",
-      "free": false,
+      "free": null,
       "url": "https://u-jazdowski.pl/program/wystawy/oratorium-na-konstytucje-ziemi",
       "source": "CSW Zamek Ujazdowski"
     },
@@ -1164,6 +1224,18 @@
       "free": true,
       "url": "https://galeriawschod.com/exhibitions/herself-gone-throwing/",
       "source": "bywa.my"
+    },
+    {
+      "title": "Oratorium na konstytucję Ziemi",
+      "venue": "Centrum Sztuki Współczesnej Zamek Ujazdowski, ul. Jazdów 2",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-11-14",
+      "date_end": "2027-03-28",
+      "type": "czasowa",
+      "free": false,
+      "url": "https://u-jazdowski.pl/program/wystawy/oratorium-na-konstytucje-ziemi",
+      "source": "kultour.pl"
     },
     {
       "title": "Barbara Jonscher MALARKA",
@@ -1286,6 +1358,30 @@
       "source": "kultour.pl"
     },
     {
+      "title": "Bogate y jedwabne. Pasy kontuszowe w zbiorach Zamku Królewskiego na Wawelu",
+      "venue": "Zamek Królewski na Wawelu",
+      "city": "Kraków",
+      "city_id": "krakow",
+      "date_start": "2026-11-20",
+      "date_end": "2027-02-14",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://wawel.krakow.pl/wystawa-czasowa/bogate-y-jedwabne-pasy-kontuszowe",
+      "source": "kultour.pl"
+    },
+    {
+      "title": "Oświecone. Sztuka światła",
+      "venue": "Zamek Królewski na Wawelu",
+      "city": "Kraków",
+      "city_id": "krakow",
+      "date_start": "2026-11-20",
+      "date_end": "2027-02-14",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://wawel.krakow.pl/wystawa-czasowa/oswiecone-sztuka-swiatla",
+      "source": "kultour.pl"
+    },
+    {
       "title": "Bestiariusz",
       "venue": "Muzeum Narodowe w Warszawie, Gmach Główny, Aleje Jerozolimskie 3",
       "city": "Warszawa",
@@ -1359,7 +1455,7 @@
     },
     {
       "title": "Czyja to ziemia?",
-      "venue": "Muzeum Etnograficzne",
+      "venue": "Państwowe Muzeum Etnograficzne, ul. Kredytowa 1",
       "city": "Warszawa",
       "city_id": "warszawa",
       "date_start": "2026-11-21",
@@ -1367,7 +1463,7 @@
       "type": "czasowa",
       "free": false,
       "url": "https://ethnomuseum.pl/wystawy-lista/czyja-to-ziemia/",
-      "source": "bywa.my"
+      "source": "kultour.pl"
     },
     {
       "title": "Zasoby",
@@ -1550,6 +1646,18 @@
       "source": "kultour.pl"
     },
     {
+      "title": "Katarzyna Górna: Nie musisz już gasić światła",
+      "venue": "TRAFO Trafostacja Sztuki",
+      "city": "Szczecin",
+      "city_id": "szczecin",
+      "date_start": "2026-11-27",
+      "date_end": "2027-02-28",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://culture.pl/pl/artykul/10-wystaw-ktore-warto-zobaczyc-przed-koncem-2026-roku",
+      "source": "kultour.pl"
+    },
+    {
       "title": "Andrzej Trzaska: sztuka w architekturze powojennego Gdańska",
       "venue": "Gdańskie Centrum Sztuki Współczesnej, ul. Powroźnicza 13/15",
       "city": "Gdańsk",
@@ -1608,6 +1716,18 @@
       "free": false,
       "url": "https://muzn.pl/wp-content/uploads/2026/10/Listopadowy-program-wydarzen-w-Muzeum-Niepodleglosci-1.pdf",
       "source": "bywa.my"
+    },
+    {
+      "title": "Szepty deszczu, cisza śniegu. Kawase Hasui",
+      "venue": "Muzeum Sztuki i Techniki Japońskiej Manggha, ul. Konopnickiej 26 (gmach główny)",
+      "city": "Kraków",
+      "city_id": "krakow",
+      "date_start": "2026-11-29",
+      "date_end": "2027-02-28",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://manggha.pl/wystawa/szepty-deszczu-cisza-sniegu-kawase-hasui",
+      "source": "kultour.pl"
     },
     {
       "title": "Tadeusz Kantor. Szkice scenograficzne do \"Alkada z Zalamei\"",
@@ -1670,18 +1790,6 @@
       "source": "Muzeum Narodowe w Krakowie"
     },
     {
-      "title": "Gdy rozum śpi, budzą się demony",
-      "venue": "DESA Unicum",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-12-02",
-      "date_end": "2026-12-08",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://desa.pl/pl/aukcje-dziel-sztuki/sztuka-wspolczesna-gdy-rozum-spi-budza-sie-demony/",
-      "source": "bywa.my"
-    },
-    {
       "title": "Eden",
       "venue": "Instytut Fotografii Fort",
       "city": "Warszawa",
@@ -1739,18 +1847,6 @@
       "type": "czasowa",
       "free": true,
       "url": "https://asp.waw.pl/4-x-fangor-4-x-kolekcja-muzeum-asp-w-warszawie/",
-      "source": "bywa.my"
-    },
-    {
-      "title": "Sztuka Dzisiaj",
-      "venue": "DESA Unicum",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-12-04",
-      "date_end": "2026-12-07",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://desa.pl/pl/aukcje-dziel-sztuki/sztuka-dzisiaj-xiw7/",
       "source": "bywa.my"
     },
     {
@@ -1826,6 +1922,18 @@
       "source": "bywa.my"
     },
     {
+      "title": "Między Ziemią a Niebem. Geografia Bożego Narodzenia",
+      "venue": "Muzeum II Wojny Światowej, sala wystaw czasowych (poziom -3)",
+      "city": "Gdańsk",
+      "city_id": "trojmiasto",
+      "date_start": "2026-12-04",
+      "date_end": "2027-02-28",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://www.muzeum1939.pl/aktualnosci/za-nami-wernisaz-wystawy-czasowej-miedzy-ziemia-a-niebem-geografia-bozego-narodzenia-",
+      "source": "kultour.pl"
+    },
+    {
       "title": "Iwona Buczkowska. Architektura empatyczna",
       "venue": "Pawilon Zodiak",
       "city": "Warszawa",
@@ -1836,18 +1944,6 @@
       "free": true,
       "url": "https://www.pawilonzodiak.pl/wystawy/iwona-buczkowska-architektura-empatyczna/",
       "source": "bywa.my"
-    },
-    {
-      "title": "Eleanor Antin. Retrospektywa",
-      "venue": "MOCAK, ul. Lipowa 4",
-      "city": "Kraków",
-      "city_id": "krakow",
-      "date_start": "2026-12-04",
-      "date_end": "2027-03-21",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://pl.mocak.pl/",
-      "source": "kultour.pl"
     },
     {
       "title": "Wystawa MiniTextileArt: Zapis obecności",
@@ -1874,6 +1970,18 @@
       "source": "bywa.my"
     },
     {
+      "title": "Eleanor Antin. Retrospektywa",
+      "venue": "MOCAK, ul. Lipowa 4",
+      "city": "Kraków",
+      "city_id": "krakow",
+      "date_start": "2026-12-05",
+      "date_end": "2027-03-21",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://www.mocak.pl/wystawy",
+      "source": "kultour.pl"
+    },
+    {
       "title": "Morze pod naszymi stopami. Żyjnia: wystawa sytuacja. Sezon zimowy",
       "venue": "BWA Wrocław",
       "city": "Wrocław",
@@ -1884,54 +1992,6 @@
       "free": null,
       "url": "https://bwa.wroc.pl/wydarzenie/morze-pod-naszymi-stopami-zyjnia-wystawa-sytuacja-sezon-zimowy/",
       "source": "BWA Wrocław"
-    },
-    {
-      "title": "„Koło” – wystawa ilustracji Katarzyny Walentynowicz",
-      "venue": "Biblioteka Publiczna Włochy",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-12-07",
-      "date_end": "2026-12-07",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://bpwlochy.waw.pl/wydarzenie/kolo-wystawa-ilustracji-katarzyny-walentynowicz/",
-      "source": "bywa.my"
-    },
-    {
-      "title": "Dzieje Księstwa Pomorskiego",
-      "venue": "Zamek Książąt Pomorskich w Szczecinie",
-      "city": "Szczecin",
-      "city_id": "szczecin",
-      "date_start": "2026-12-07",
-      "date_end": "2026-12-13",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/dzieje-ksiestwa-pomorskiego/",
-      "source": "Zamek Książąt Pomorskich"
-    },
-    {
-      "title": "26. Festiwal Polskiego Malarstwa Współczesnego – Szczecin 2026",
-      "venue": "Zamek Książąt Pomorskich w Szczecinie",
-      "city": "Szczecin",
-      "city_id": "szczecin",
-      "date_start": "2026-12-07",
-      "date_end": "2026-12-27",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/26-festiwal-polskiego-malarstwa-wspolczesnego-szczecin-2026/",
-      "source": "Zamek Książąt Pomorskich"
-    },
-    {
-      "title": "Krople radości – rzeźby Małgorzaty Chodakowskiej",
-      "venue": "Zamek Książąt Pomorskich w Szczecinie",
-      "city": "Szczecin",
-      "city_id": "szczecin",
-      "date_start": "2026-12-07",
-      "date_end": "2026-12-31",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/wystawa-plenerowa-krople-radosci-rzezby-malgorzaty-chodakowskiej/",
-      "source": "Zamek Książąt Pomorskich"
     },
     {
       "title": "Sztuka Fantastyczna. Surrealizm i Realizm Magiczny",
@@ -1946,6 +2006,66 @@
       "source": "bywa.my"
     },
     {
+      "title": "Dzieje Księstwa Pomorskiego",
+      "venue": "Zamek Książąt Pomorskich w Szczecinie",
+      "city": "Szczecin",
+      "city_id": "szczecin",
+      "date_start": "2026-12-10",
+      "date_end": "2026-12-13",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/dzieje-ksiestwa-pomorskiego/",
+      "source": "Zamek Książąt Pomorskich"
+    },
+    {
+      "title": "Aukcja",
+      "venue": "OLSZEWSKI",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-10",
+      "date_end": "2026-12-16",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://olszewskigallery.com/pl/wystawy-sztuki-w-warszawie-artysci-awangardowi-co-zobaczy/12156-aukcja",
+      "source": "bywa.my"
+    },
+    {
+      "title": "Wystawa stała",
+      "venue": "Europejskie Centrum Solidarności",
+      "city": "Gdańsk",
+      "city_id": "trojmiasto",
+      "date_start": "2026-12-10",
+      "date_end": "2026-12-23",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://ecs.gda.pl/wystawa-stala/",
+      "source": "ECS"
+    },
+    {
+      "title": "26. Festiwal Polskiego Malarstwa Współczesnego – Szczecin 2026",
+      "venue": "Zamek Książąt Pomorskich w Szczecinie",
+      "city": "Szczecin",
+      "city_id": "szczecin",
+      "date_start": "2026-12-10",
+      "date_end": "2026-12-27",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/26-festiwal-polskiego-malarstwa-wspolczesnego-szczecin-2026/",
+      "source": "Zamek Książąt Pomorskich"
+    },
+    {
+      "title": "Krople radości – rzeźby Małgorzaty Chodakowskiej",
+      "venue": "Zamek Książąt Pomorskich w Szczecinie",
+      "city": "Szczecin",
+      "city_id": "szczecin",
+      "date_start": "2026-12-10",
+      "date_end": "2026-12-31",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/wystawa-plenerowa-krople-radosci-rzezby-malgorzaty-chodakowskiej/",
+      "source": "Zamek Książąt Pomorskich"
+    },
+    {
       "title": "Interstellar",
       "venue": "Gunia Nowik Gallery",
       "city": "Warszawa",
@@ -1955,6 +2075,18 @@
       "type": "czasowa",
       "free": true,
       "url": "https://gunianowikgallery.com/shows/interstellar/",
+      "source": "bywa.my"
+    },
+    {
+      "title": "Nona Inescu x Anna Pakosz",
+      "venue": "IMPORT EXPORT",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-10",
+      "date_end": "2027-01-30",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://importexport.art/exhibitions/57-nona-inescu-x-anna-pakosz",
       "source": "bywa.my"
     },
     {
@@ -1982,6 +2114,30 @@
       "source": "bywa.my"
     },
     {
+      "title": "…z cyklu Wspomnienie. W 45. rocznicę pacyfikacji kopalni Wujek",
+      "venue": "Muzeum Górnośląskie w Bytomiu, pl. Jana III Sobieskiego 2",
+      "city": "Bytom",
+      "city_id": "katowice",
+      "date_start": "2026-12-11",
+      "date_end": "2027-03-14",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://www.slazag.pl/45-rocznica-pacyfikacji-kopalni-wujek-wystawy-koncerty-i-centralne-uroczystosci-w-katowicach-tak-slask-odda-hold-gornikom",
+      "source": "kultour.pl"
+    },
+    {
+      "title": "Martyna Kielesińska, Cyryl Polaczek Raz, dwa, trzy, pięć, cztery",
+      "venue": "Galeria Monopol",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-12",
+      "date_end": "2027-02-06",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://galeriamonopol.pl/pl/raz-dwa-trzy-piec-cztery/",
+      "source": "bywa.my"
+    },
+    {
       "title": "Janek Simon POWRÓT CZERWONEGO ROBOTA",
       "venue": "Raster",
       "city": "Warszawa",
@@ -2003,6 +2159,30 @@
       "type": "czasowa",
       "free": true,
       "url": "https://bpwlochy.waw.pl/wydarzenie/literatura-od-kuchni-wystawa/",
+      "source": "bywa.my"
+    },
+    {
+      "title": "POWSTANIE WARSZAWSKIE 1944. SPRAGNIENI WOLNOŚCI | Wystawa w Związku Powstańców Warszawskich",
+      "venue": "Dom Spotkań z Historią",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-15",
+      "date_end": "2027-05-31",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://dsh.waw.pl/program/spragnieni-wolnosci-wystawa-stala-w-zwiazku-powstancow-warszawskich/",
+      "source": "bywa.my"
+    },
+    {
+      "title": "Blisko Natury. Wystawa jubileuszowa Okręgu Mazowieckiego ZPFP",
+      "venue": "Terminal Kultury Gocław",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-16",
+      "date_end": "2026-12-16",
+      "type": "czasowa",
+      "free": false,
+      "url": "https://terminalkultury.pl/wydarzenie/blisko-natury-30-lat-okregu-mazowieckiego-zpfp/",
       "source": "bywa.my"
     },
     {
@@ -2090,8 +2270,8 @@
       "source": "bywa.my"
     },
     {
-      "title": "\"Barnett Newman. Od zera\"",
-      "venue": "POLIN",
+      "title": "Barnett Newman. Od zera",
+      "venue": "Muzeum Historii Żydów Polskich POLIN, ul. Mordechaja Anielewicza 6",
       "city": "Warszawa",
       "city_id": "warszawa",
       "date_start": "2027-02-19",
@@ -2099,7 +2279,31 @@
       "type": "czasowa",
       "free": false,
       "url": "https://polin.pl/pl/wystawa-barnett-newman",
-      "source": "bywa.my"
+      "source": "kultour.pl"
+    },
+    {
+      "title": "O perłach i bliznach. Między kolekcjami",
+      "venue": "Muzeum Sztuki Nowoczesnej w Warszawie, ul. Marszałkowska 103",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2027-02-26",
+      "date_end": "2027-09-05",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://www.rp.pl/kultura/art45557821-wystawy-2027-od-picassa-do-niki-de-saint-phalle",
+      "source": "kultour.pl"
+    },
+    {
+      "title": "Niki de Saint Phalle. Dream Machine",
+      "venue": "Pawilon Czterech Kopuł (Muzeum Sztuki Współczesnej), ul. Wystawowa 1",
+      "city": "Wrocław",
+      "city_id": "wroclaw",
+      "date_start": "2027-03-20",
+      "date_end": "2027-08-09",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://www.rp.pl/kultura/art45557821-wystawy-2027-od-picassa-do-niki-de-saint-phalle",
+      "source": "kultour.pl"
     },
     {
       "title": "WYBÓR. ŻYDOWSKA AWANGARDA XX WIEKU. Gina i Marek Szwarcowie, Jankiel Adler, Henryk Gotlib",
@@ -2118,12 +2322,24 @@
       "venue": "Muzeum Narodowe w Krakowie, Gmach Główny, al. 3 Maja 1",
       "city": "Kraków",
       "city_id": "krakow",
-      "date_start": "2027-05-14",
+      "date_start": "2027-05-21",
       "date_end": "2027-09-19",
       "type": "czasowa",
       "free": null,
       "url": "https://mnk.pl/wszystkie-wystawy/zapowiedzi/",
       "source": "kultour.pl"
+    },
+    {
+      "title": "Józef Czapski (1896 – 1993)",
+      "venue": "Muzeum Narodowe w Warszawie",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2027-09-19",
+      "date_end": "2028-01-15",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://mnw.pl/pl/wystawy-czasowe/jozef-czapski-1896-1993/",
+      "source": "Muzeum Narodowe w Warszawie"
     },
     {
       "title": "XIX edycja konkursu „ArtStacja – przystanek najmłodszej sztuki” [zapowiedź wystawy czasowej]",
