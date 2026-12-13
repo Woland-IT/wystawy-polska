@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T07:10:27+01:00",
-  "date_from": "2026-12-10",
+  "updated_at": "2026-12-13T07:09:49+01:00",
+  "date_from": "2026-12-13",
   "date_to": "2028-06-30",
   "cities": [
     {
@@ -55,7 +55,7 @@
       "city": "Gdańsk",
       "city_id": "trojmiasto",
       "date_start": "2022-07-15",
-      "date_end": "2026-12-10",
+      "date_end": "2026-12-13",
       "type": "czasowa",
       "free": null,
       "url": "https://ecs.gda.pl/wystawy-czasowe/stocznia/",
@@ -542,18 +542,6 @@
       "source": "kultour.pl"
     },
     {
-      "title": "Próba Kwiatu / Study Of A Flower",
-      "venue": "Fundacja Edwarda Dwurnika",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-09-20",
-      "date_end": "2026-12-12",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://dwurnik.pl/proba-kwiatu-study-of-a-flower-nowa-wystawa-w-fundacji-edwarda-dwurnika/",
-      "source": "bywa.my"
-    },
-    {
       "title": "Lary i penaty. O budowaniu poczucia bezpieczeństwa w architekturze",
       "venue": "Zachęta",
       "city": "Warszawa",
@@ -755,18 +743,6 @@
       "type": "czasowa",
       "free": false,
       "url": "https://muzeumplakatu.mnw.pl/pl/wystawy-czasowe/plakat-polski-kolekcja-odslona-3/",
-      "source": "kultour.pl"
-    },
-    {
-      "title": "Obliczając i skurcze, i różne rzeczy… (Irena Lipska-Zworska, Agata Zworska-Story, Karina Marusińska)",
-      "venue": "Galeria Mieszkanie Geppertów, ul. Ofiar Oświęcimskich 1/2",
-      "city": "Wrocław",
-      "city_id": "wroclaw",
-      "date_start": "2026-10-16",
-      "date_end": "2026-12-11",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://arttransparent.org/15-abstrakcji-2026/",
       "source": "kultour.pl"
     },
     {
@@ -1055,18 +1031,6 @@
       "type": "czasowa",
       "free": true,
       "url": "https://www.bn.org.pl/aktualnosci/6289-wernisaz-wystawy-czasowej-zwierzeta-wszystkich-swiatow-w-palacu-rzeczypospolitej.html",
-      "source": "bywa.my"
-    },
-    {
-      "title": "Jakub Czyż",
-      "venue": "Lisowski Gallery",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-06",
-      "date_end": "2026-12-12",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://www.lisowski.gallery/jakub-czyz/",
       "source": "bywa.my"
     },
     {
@@ -1562,18 +1526,6 @@
       "source": "bywa.my"
     },
     {
-      "title": "Sztuka Dawna. XIX wiek, Modernizm, Międzywojnie • Sesja I",
-      "venue": "DESA Unicum",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-27",
-      "date_end": "2026-12-10",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://desa.pl/pl/aukcje-dziel-sztuki/sztuka-dawna-xix-wiek-modernizm-miedzywojnie-sesja-i/",
-      "source": "bywa.my"
-    },
-    {
       "title": "Trolley problem",
       "venue": "Galeria Przeciąg",
       "city": "Warszawa",
@@ -2006,16 +1958,16 @@
       "source": "bywa.my"
     },
     {
-      "title": "Dzieje Księstwa Pomorskiego",
-      "venue": "Zamek Książąt Pomorskich w Szczecinie",
-      "city": "Szczecin",
-      "city_id": "szczecin",
+      "title": "Sztuka Dawna. XIX wiek, Modernizm, Międzywojnie • Sesja II",
+      "venue": "DESA Unicum",
+      "city": "Warszawa",
+      "city_id": "warszawa",
       "date_start": "2026-12-10",
-      "date_end": "2026-12-13",
+      "date_end": "2026-12-15",
       "type": "czasowa",
-      "free": null,
-      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/dzieje-ksiestwa-pomorskiego/",
-      "source": "Zamek Książąt Pomorskich"
+      "free": true,
+      "url": "https://desa.pl/pl/aukcje-dziel-sztuki/sztuka-dawna-xix-wiek-modernizm-miedzywojnie-sesja-ii-f2jj/",
+      "source": "bywa.my"
     },
     {
       "title": "Aukcja",
@@ -2028,42 +1980,6 @@
       "free": true,
       "url": "https://olszewskigallery.com/pl/wystawy-sztuki-w-warszawie-artysci-awangardowi-co-zobaczy/12156-aukcja",
       "source": "bywa.my"
-    },
-    {
-      "title": "Wystawa stała",
-      "venue": "Europejskie Centrum Solidarności",
-      "city": "Gdańsk",
-      "city_id": "trojmiasto",
-      "date_start": "2026-12-10",
-      "date_end": "2026-12-23",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://ecs.gda.pl/wystawa-stala/",
-      "source": "ECS"
-    },
-    {
-      "title": "26. Festiwal Polskiego Malarstwa Współczesnego – Szczecin 2026",
-      "venue": "Zamek Książąt Pomorskich w Szczecinie",
-      "city": "Szczecin",
-      "city_id": "szczecin",
-      "date_start": "2026-12-10",
-      "date_end": "2026-12-27",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/26-festiwal-polskiego-malarstwa-wspolczesnego-szczecin-2026/",
-      "source": "Zamek Książąt Pomorskich"
-    },
-    {
-      "title": "Krople radości – rzeźby Małgorzaty Chodakowskiej",
-      "venue": "Zamek Książąt Pomorskich w Szczecinie",
-      "city": "Szczecin",
-      "city_id": "szczecin",
-      "date_start": "2026-12-10",
-      "date_end": "2026-12-31",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/wystawa-plenerowa-krople-radosci-rzezby-malgorzaty-chodakowskiej/",
-      "source": "Zamek Książąt Pomorskich"
     },
     {
       "title": "Interstellar",
@@ -2087,18 +2003,6 @@
       "type": "czasowa",
       "free": true,
       "url": "https://importexport.art/exhibitions/57-nona-inescu-x-anna-pakosz",
-      "source": "bywa.my"
-    },
-    {
-      "title": "Młoda Sztuka",
-      "venue": "DESA Unicum",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-12-11",
-      "date_end": "2026-12-14",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://desa.pl/pl/aukcje-dziel-sztuki/mloda-sztuka-0t93/",
       "source": "bywa.my"
     },
     {
@@ -2126,6 +2030,18 @@
       "source": "kultour.pl"
     },
     {
+      "title": "Młoda Sztuka",
+      "venue": "DESA Unicum",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-12",
+      "date_end": "2026-12-14",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://desa.pl/pl/aukcje-dziel-sztuki/mloda-sztuka-0t93/",
+      "source": "bywa.my"
+    },
+    {
       "title": "Martyna Kielesińska, Cyryl Polaczek Raz, dwa, trzy, pięć, cztery",
       "venue": "Galeria Monopol",
       "city": "Warszawa",
@@ -2138,16 +2054,52 @@
       "source": "bywa.my"
     },
     {
-      "title": "Janek Simon POWRÓT CZERWONEGO ROBOTA",
-      "venue": "Raster",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-12-12",
-      "date_end": "2027-02-13",
+      "title": "Wystawa stała",
+      "venue": "Europejskie Centrum Solidarności",
+      "city": "Gdańsk",
+      "city_id": "trojmiasto",
+      "date_start": "2026-12-13",
+      "date_end": "2026-12-23",
       "type": "czasowa",
-      "free": true,
-      "url": "https://rastergallery.com/wystawy/janek-simon-powrot-czerwonego-robota/",
-      "source": "bywa.my"
+      "free": null,
+      "url": "https://ecs.gda.pl/wystawa-stala/",
+      "source": "ECS"
+    },
+    {
+      "title": "26. Festiwal Polskiego Malarstwa Współczesnego – Szczecin 2026",
+      "venue": "Zamek Książąt Pomorskich w Szczecinie",
+      "city": "Szczecin",
+      "city_id": "szczecin",
+      "date_start": "2026-12-13",
+      "date_end": "2026-12-27",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/26-festiwal-polskiego-malarstwa-wspolczesnego-szczecin-2026/",
+      "source": "Zamek Książąt Pomorskich"
+    },
+    {
+      "title": "Krople radości – rzeźby Małgorzaty Chodakowskiej",
+      "venue": "Zamek Książąt Pomorskich w Szczecinie",
+      "city": "Szczecin",
+      "city_id": "szczecin",
+      "date_start": "2026-12-13",
+      "date_end": "2026-12-31",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/wystawa-plenerowa-krople-radosci-rzezby-malgorzaty-chodakowskiej/",
+      "source": "Zamek Książąt Pomorskich"
+    },
+    {
+      "title": "Dzieje Księstwa Pomorskiego",
+      "venue": "Zamek Książąt Pomorskich w Szczecinie",
+      "city": "Szczecin",
+      "city_id": "szczecin",
+      "date_start": "2026-12-13",
+      "date_end": "",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/dzieje-ksiestwa-pomorskiego/",
+      "source": "Zamek Książąt Pomorskich"
     },
     {
       "title": "Literatura od kuchni – wystawa",
@@ -2162,15 +2114,15 @@
       "source": "bywa.my"
     },
     {
-      "title": "POWSTANIE WARSZAWSKIE 1944. SPRAGNIENI WOLNOŚCI | Wystawa w Związku Powstańców Warszawskich",
-      "venue": "Dom Spotkań z Historią",
+      "title": "stART! Sztuka Współczesna",
+      "venue": "DESA Unicum",
       "city": "Warszawa",
       "city_id": "warszawa",
       "date_start": "2026-12-15",
-      "date_end": "2027-05-31",
+      "date_end": "2026-12-21",
       "type": "czasowa",
       "free": true,
-      "url": "https://dsh.waw.pl/program/spragnieni-wolnosci-wystawa-stala-w-zwiazku-powstancow-warszawskich/",
+      "url": "https://desa.pl/pl/aukcje-dziel-sztuki/start-sztuka-wspolczesna-2awe/",
       "source": "bywa.my"
     },
     {
@@ -2181,7 +2133,7 @@
       "date_start": "2026-12-16",
       "date_end": "2026-12-16",
       "type": "czasowa",
-      "free": false,
+      "free": true,
       "url": "https://terminalkultury.pl/wydarzenie/blisko-natury-30-lat-okregu-mazowieckiego-zpfp/",
       "source": "bywa.my"
     },
@@ -2210,18 +2162,6 @@
       "source": "Muzeum Narodowe w Warszawie"
     },
     {
-      "title": "„Bawimy się” – wystawa Klubu Fotograficznego CKW",
-      "venue": "Centrum Kultury Wilanów",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-12-18",
-      "date_end": "2026-12-18",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://kulturawilanow.pl/events/bawimy-sie-wystawa-klubu-fotograficznego-ckw/",
-      "source": "bywa.my"
-    },
-    {
       "title": "Najpiękniejsza szopka betlejemska 2026 [zapowiedź wystawy czasowej]",
       "venue": "Muzeum Narodowe we Wrocławiu",
       "city": "Wrocław",
@@ -2232,6 +2172,18 @@
       "free": null,
       "url": "https://mnwr.pl/najpiekniejsza-szopka-betlejemska-2026/",
       "source": "Muzeum Narodowe we Wrocławiu"
+    },
+    {
+      "title": "GÓRNA/KOZYRA – Katarzyna Górna, Katarzyna Kozyra",
+      "venue": "Lisowski Gallery",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-18",
+      "date_end": "2027-01-30",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://www.facebook.com/events/1932282101460178/",
+      "source": "bywa.my"
     },
     {
       "title": "Początki. Dawna fotografia w kolekcji MNK",
@@ -2246,6 +2198,42 @@
       "source": "kultour.pl"
     },
     {
+      "title": "POWSTANIE WARSZAWSKIE 1944. SPRAGNIENI WOLNOŚCI | Wystawa w Związku Powstańców Warszawskich",
+      "venue": "Dom Spotkań z Historią",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-18",
+      "date_end": "2027-05-31",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://dsh.waw.pl/program/spragnieni-wolnosci-wystawa-stala-w-zwiazku-powstancow-warszawskich/",
+      "source": "bywa.my"
+    },
+    {
+      "title": "Wystawa „Szepty” / Weronika Sidor",
+      "venue": "Centrum Promocji Kultury",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-19",
+      "date_end": "2027-01-18",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://cpk.art.pl/imprezy/wystawa-szepty-weronika-sidor",
+      "source": "bywa.my"
+    },
+    {
+      "title": "Janek Simon POWRÓT CZERWONEGO ROBOTA",
+      "venue": "Raster",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-19",
+      "date_end": "2027-02-13",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://rastergallery.com/wystawy/janek-simon-powrot-czerwonego-robota/",
+      "source": "bywa.my"
+    },
+    {
       "title": "Wystawa malarstwa Zbyszka Dąbrowskiego w WCK Filia Anin",
       "venue": "Dzielnica Wawer",
       "city": "Warszawa",
@@ -2255,6 +2243,18 @@
       "type": "czasowa",
       "free": true,
       "url": "https://wawer.um.warszawa.pl/-/wystawa-malarstwa-zbyszka-dabrowskiego-w-wck-filia-anin",
+      "source": "bywa.my"
+    },
+    {
+      "title": "Wystawa „Odbitki Niepowtarzalne” / Ela Owczarek",
+      "venue": "Centrum Promocji Kultury",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2027-01-09",
+      "date_end": "2027-01-25",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://cpk.art.pl/imprezy/wystawa-odbitki-niepowtarzalne-ela-owczarek",
       "source": "bywa.my"
     },
     {
@@ -2318,6 +2318,18 @@
       "source": "bywa.my"
     },
     {
+      "title": "Pionier. Stanisław Ostoja-Kotkowski",
+      "venue": "Muzeum Narodowe w Warszawie",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2027-04-23",
+      "date_end": "2027-08-14",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://mnw.pl/pl/wystawy-czasowe/pionier-stanislaw-ostoja-kotkowski/",
+      "source": "Muzeum Narodowe w Warszawie"
+    },
+    {
       "title": "Poruszenie. Motyw tańca w sztuce od połowy XIX w. do współczesności",
       "venue": "Muzeum Narodowe w Krakowie, Gmach Główny, al. 3 Maja 1",
       "city": "Kraków",
@@ -2334,7 +2346,7 @@
       "venue": "Muzeum Narodowe w Warszawie",
       "city": "Warszawa",
       "city_id": "warszawa",
-      "date_start": "2027-09-19",
+      "date_start": "2027-09-17",
       "date_end": "2028-01-15",
       "type": "czasowa",
       "free": null,
@@ -2342,7 +2354,19 @@
       "source": "Muzeum Narodowe w Warszawie"
     },
     {
-      "title": "XIX edycja konkursu „ArtStacja – przystanek najmłodszej sztuki” [zapowiedź wystawy czasowej]",
+      "title": "Chwistek. Wielość rzeczywistości",
+      "venue": "Muzeum Narodowe w Warszawie",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2027-10-22",
+      "date_end": "2028-02-27",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://mnw.pl/pl/wystawy-czasowe/chwistek-wielosc-rzeczywistosci/",
+      "source": "Muzeum Narodowe w Warszawie"
+    },
+    {
+      "title": "XIX edycja konkursu „ArtStacja – przystanek najmłodszej sztuki” [wystawa czasowa]",
       "venue": "Muzeum Narodowe we Wrocławiu",
       "city": "Wrocław",
       "city_id": "wroclaw",
