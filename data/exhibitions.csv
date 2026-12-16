@@ -1,6 +1,6 @@
 title,venue,city,city_id,date_start,date_end,type,free,url,source
 "Arnaldo Pomodoro ""Sfera con sfera""",Łazienki Królewskie,Warszawa,warszawa,2022-07-09,2027-07-09,czasowa,1,https://www.lazienki-krolewskie.pl/pl/wydarzenia/arnaldo-pomodoro-sfera-con-sfera,bywa.my
-Wystawa Stocznia,Europejskie Centrum Solidarności,Gdańsk,trojmiasto,2022-07-15,2026-12-13,czasowa,,https://ecs.gda.pl/wystawy-czasowe/stocznia/,ECS
+Wystawa Stocznia,Europejskie Centrum Solidarności,Gdańsk,trojmiasto,2022-07-15,2026-12-16,czasowa,,https://ecs.gda.pl/wystawy-czasowe/stocznia/,ECS
 Olga Boznańska – pokaz w Galerii Sztuki XIX Wieku,"Muzeum Narodowe w Warszawie, Gmach Główny",Warszawa,warszawa,2025-09-10,2027-01-03,czasowa,,https://kultour.pl/kalendarz/,kultour.pl
 Heliogramy w Sali Salomona. W poszukiwaniu światła,Łazienki Królewskie,Warszawa,warszawa,2025-09-12,2027-01-31,czasowa,0,https://www.lazienki-krolewskie.pl/pl/wydarzenia/heliogramy-w-sali-salomona-w-poszukiwaniu-swiatla,bywa.my
 {Monolit},U-jazdowski,Warszawa,warszawa,2026-01-01,2027-01-31,czasowa,0,https://u-jazdowski.pl/program/wystawy/-monolit-,bywa.my
@@ -27,16 +27,13 @@ Jesteś w sercu zmian. Surrealizm i antyfaszyzm,"Muzeum Sztuki Nowoczesnej w War
 LIOS labs „Laboratorium Pustynnej Wyobraźni”,BWA Katowice,Katowice,katowice,2026-07-26,2026-12-31,czasowa,,https://bwa.katowice.pl/wystawy/lios-labs-laboratorium-pustynnej-wyobrazni/,BWA Katowice
 Anna Bujak. Sub rosa [wystawa czasowa],Muzeum Narodowe we Wrocławiu,Wrocław,wroclaw,2026-07-31,2026-12-30,czasowa,,https://mnwr.pl/anna-bujak-sub-rosa/,Muzeum Narodowe we Wrocławiu
 Stulecie. W rocznicę wielkiej wystawy śląskiej sztuki średniowiecznej,"Pawilon Czterech Kopuł, ul. Wystawowa 1",Wrocław,wroclaw,2026-07-31,2026-12-30,czasowa,,https://www.rp.pl/kultura/art45557821-wystawy-2027-od-picassa-do-niki-de-saint-phalle,kultour.pl
+Stulecie. W rocznicę wielkiej wystawy śląskiej sztuki średniowiecznej,"Pawilon Czterech Kopuł, Muzeum Narodowe we Wrocławiu",Wrocław,wroclaw,2026-07-31,2026-12-30,czasowa,,https://www.rp.pl/kultura/art45557821-wystawy-2027-od-picassa-do-niki-de-saint-phalle,kultour.pl
 Stulecie [wystawa czasowa],Muzeum Narodowe we Wrocławiu,Wrocław,wroclaw,2026-07-31,2026-12-30,czasowa,,https://mnwr.pl/stulecie-sztuka-sredniowieczna/,Muzeum Narodowe we Wrocławiu
 Edward Dwurnik. Duma i Wstyd,"Muzeum Sztuki Nowoczesnej w Warszawie, ul. Marszałkowska 103",Warszawa,warszawa,2026-07-31,2027-03-14,czasowa,0,https://artmuseum.pl/wystawy/edward-dwurnik-duma-i-wstyd,kultour.pl
 Patryk Różycki. Transformacja,"Muzeum Sztuki Nowoczesnej w Warszawie, ul. Marszałkowska 103",Warszawa,warszawa,2026-07-31,2027-03-14,czasowa,0,https://artmuseum.pl/wystawy/patryk-rozycki-transformacja,kultour.pl
 "Pod żaglami i gwiazdami – morza, porty i żeglarze","Muzeum Narodowe w Krakowie, Czapscy, ul. Piłsudskiego 12",Kraków,krakow,2026-09-08,2027-02-07,czasowa,,https://mnk.pl/wystawy/pod-zaglami-i-gwiazdami-morza-porty-i-zeglarze/,Muzeum Narodowe w Krakowie
-Adolph Menzel (1815–1905). Niestrudzony obserwator,"Muzeum Narodowe w Warszawie, Gmach Główny, Aleje Jerozolimskie 3",Warszawa,warszawa,2026-09-11,2026-12-13,czasowa,0,https://mnw.pl/pl/wystawy-czasowe/adolph-menzel-18151905-niestrudzony-obserwator/,Muzeum Narodowe w Warszawie
-Gisleni. Rzymski architekt w Polsce,Zamek Królewski,Warszawa,warszawa,2026-09-11,2026-12-13,czasowa,0,https://www.zamek-krolewski.pl/gisleni,bywa.my
 Picasso i pikasiaki. Nowoczesna ceramika,"Muzeum Narodowe w Krakowie, Kamienica Szołayskich, pl. Szczepański 9",Kraków,krakow,2026-09-11,2027-02-07,czasowa,,https://mnk.pl/wystawy/picasso-i-pikasiaki-nowoczesna-ceramika/,Muzeum Narodowe w Krakowie
 Adam Kozicki. Wojna wszystkich ze wszystkimi,"Muzeum Sztuki Nowoczesnej w Warszawie, ul. Marszałkowska 103",Warszawa,warszawa,2026-09-12,2027-01-10,czasowa,1,https://artmuseum.pl/wystawy/adam-kozicki-wojna-wszystkich-ze-wszystkimi,kultour.pl
-XVII odsłona Gabinetu Fotografii / Józef Czechowicz (1818–1888) – fotograf Wilna,"Muzeum Narodowe w Warszawie, Gabinet Fotografii",Warszawa,warszawa,2026-09-15,2026-12-13,czasowa,0,https://mnw.pl/pl/wystawy-czasowe/xvii-odslona-gabinetu-fotografii-jozef-czechowicz-18181888-fotograf-wilna/,Muzeum Narodowe w Warszawie
-Szyk i konwenanse. Kostiumy z filmu „Lalka”,"Muzeum Łazienki Królewskie: Pałac na Wyspie, Pałac Myślewicki, Stara Oranżeria",Warszawa,warszawa,2026-09-16,2026-12-13,czasowa,0,https://www.lazienki-krolewskie.pl/pl/wydarzenia/szyk-i-konwenanse-kostiumy-z-filmu-lalka,kultour.pl
 Praskie wnętrza,"Muzeum Warszawskiej Pragi, ul. Targowa 50/52",Warszawa,warszawa,2026-09-16,2027-02-21,czasowa,,https://kultour.pl/kalendarz/,kultour.pl
 "Maria Anto, Odważna leniwa",lokal_30,Warszawa,warszawa,2026-09-18,2026-12-18,czasowa,1,https://lokal30.pl/wystawy-aktualna/,bywa.my
 Oblicza Czapskiego,"Muzeum Narodowe w Krakowie, Gmach Główny, al. 3 Maja 1",Kraków,krakow,2026-09-18,2027-01-31,czasowa,,https://mnk.pl/wystawy/oblicza-czapskiego/,Muzeum Narodowe w Krakowie
@@ -49,7 +46,7 @@ Anna Krzymańska. Medale i plakiety,"Muzeum Sztuk Użytkowych w Zamku Królewski
 Ciała ziemi. Ciała nasze,"NOMUS – Nowe Muzeum Sztuki, ul. Jaracza 14",Gdańsk,trojmiasto,2026-09-25,2027-02-28,czasowa,,https://www.mng.gda.pl/wystawy/ciala-ziemi-ciala-nasze/,kultour.pl
 Nowożytne złotnictwo śląskich kościołów pokoju [wystawa czasowa],Muzeum Narodowe we Wrocławiu,Wrocław,wroclaw,2026-10-01,2026-12-30,czasowa,,https://mnwr.pl/nowozytne-zlotnictwo-slaskich-kosciolow-pokoju/,Muzeum Narodowe we Wrocławiu
 POVERELLO. Święty Franciszek z Asyżu,Muzeum Archidiecezji Warszawskiej,Warszawa,warszawa,2026-10-02,2027-01-10,czasowa,0,https://muzea.waw.pl/wystawy/,kultour.pl
-Sekretne komnaty władzy ludowej,Zamek Królewski,Warszawa,warszawa,2026-10-02,2027-01-17,czasowa,0,https://www.zamek-krolewski.pl/sekretne-komnaty,bywa.my
+Sekretne komnaty władzy ludowej,Zamek Królewski w Warszawie,Warszawa,warszawa,2026-10-02,2027-01-17,czasowa,0,https://www.zamek-krolewski.pl/sekretne-komnaty,kultour.pl
 """Świat na głowie"" – miniwystawa dla rodzin z dziećmi",POLIN,Warszawa,warszawa,2026-10-03,2026-12-31,czasowa,1,https://polin.pl/pl/wydarzenie/swiat-na-glowie-miniwystawa-dla-rodzin-z-dziecmi,bywa.my
 „Lata 80. patrzą na nas”,Dom Spotkań z Historią,Warszawa,warszawa,2026-10-08,2027-02-21,czasowa,1,https://dsh.waw.pl/program/lata-80-patrza-na-nas/,bywa.my
 „Meluzyny z wielkiej płyty”,Dom Spotkań z Historią,Warszawa,warszawa,2026-10-08,2027-02-21,czasowa,1,https://dsh.waw.pl/program/meluzyny-z-wielkiej-plyty/,bywa.my
@@ -58,7 +55,7 @@ Obywatelka Cepelia,"Muzeum Narodowe w Krakowie, Gmach Główny, al. 3 Maja 1",Kr
 Pałac Kryształowy,BWA Wrocław Główny (ul. Piłsudskiego 105) i SIC! BWA Wrocław (pl. Kościuszki 9–10),Wrocław,wroclaw,2026-10-09,2027-02-28,czasowa,,https://bwa.wroc.pl/wydarzenie/palac-krysztalowy/,BWA Wrocław
 Suzanne Treister: Prorocze śnienie,"Muzeum Sztuki w Łodzi, ms1, ul. Gdańska 43",Łódź,lodz,2026-10-09,2027-03-14,czasowa,,https://msl.org.pl/en/suzanne-treister-prophetic-dreaming,kultour.pl
 Plakat polski. Kolekcja / odsłona 3.,Muzeum Plakatu w Wilanowie,Warszawa,warszawa,2026-10-13,2027-01-10,czasowa,0,https://muzeumplakatu.mnw.pl/pl/wystawy-czasowe/plakat-polski-kolekcja-odslona-3/,kultour.pl
-Simone Rueß „Pamięć przestrzeni – BWA Katowice” – podsumowanie rezydencji,BWA Katowice,Katowice,katowice,2026-10-16,2026-12-31,czasowa,,https://bwa.katowice.pl/wystawy/simone-rues-pamiec-przestrzeni-bwa-katowice-otwarcie-wystawy/,BWA Katowice
+Simone Rueß „Pamięć przestrzeni – BWA Katowice”,BWA Katowice,Katowice,katowice,2026-10-16,2026-12-31,czasowa,,https://bwa.katowice.pl/wystawy/simone-rues-pamiec-przestrzeni-bwa-katowice-otwarcie-wystawy/,BWA Katowice
 Karolina Grzywnowicz. Odwrażliwianie,"Zachęta – Narodowa Galeria Sztuki, pl. Małachowskiego 3",Warszawa,warszawa,2026-10-16,2027-01-10,czasowa,0,https://zacheta.art.pl/pl/wystawy/odwrazliwianie,Zachęta
 Alina Szapocznikow / Nairy Baghramian,"Zachęta – Narodowa Galeria Sztuki, pl. Małachowskiego 3",Warszawa,warszawa,2026-10-16,2027-01-31,czasowa,0,https://zacheta.art.pl/pl/wystawy/alina-szapocznikow-nairy-baghramian,Zachęta
 Rzeźba po stabilności,"Muzeum Sztuki Nowoczesnej w Warszawie, ul. Marszałkowska 103",Warszawa,warszawa,2026-10-16,2027-03-14,czasowa,0,https://artmuseum.pl/wystawy/rzezba-po-stabilnosci,kultour.pl
@@ -68,7 +65,6 @@ Relacje 5: Praktyki postrelacyjne?,Galeria XX1,Warszawa,warszawa,2026-10-23,2026
 Czy można zaufać czerwieni,CSW Zamek Ujazdowski,Warszawa,warszawa,2026-10-23,2027-02-28,czasowa,0,https://u-jazdowski.pl/program/wystawy/czy-mozna-zaufac-czerwieni,CSW Zamek Ujazdowski
 HEM,CSW Zamek Ujazdowski,Warszawa,warszawa,2026-10-23,2027-02-28,czasowa,0,https://u-jazdowski.pl/program/wystawy/hem,CSW Zamek Ujazdowski
 "Rewolucja, postęp, imperializm… Pieniądz papierowy XIX wieku","Muzeum Narodowe w Krakowie, Czapscy, ul. Piłsudskiego 12",Kraków,krakow,2026-10-23,2027-04-11,czasowa,,https://mnk.pl/wystawy/rewolucja-postep-imperializm-pieniadz-papierowy-xix-wieku/,Muzeum Narodowe w Krakowie
-Void of Matter. Daniel Kaliński / Chazme,BD (Brain Damage),Warszawa,warszawa,2026-10-24,2026-12-14,czasowa,1,https://www.facebook.com/events/1676934463868142,bywa.my
 Informacja niejawna – Tomasz Akusz,Galeria Po Prawej Stronie Wisły,Warszawa,warszawa,2026-10-24,2026-12-22,czasowa,1,http://poprawejstroniewisly.pl/informacja-niejawna-tomasz-akusz/,bywa.my
 Anna Orbaczewska i Luīze Rukšāne. Czasorozmycie – rozważania nad obrazem niegdyś zapisanym,Miejsce Projektów Zachęty MPZ,Warszawa,warszawa,2026-10-24,2027-01-10,czasowa,1,https://zacheta.art.pl/pl/wystawy/anna-orbaczewska-i-luze-ruksne-czasorozmycie-rozwazania-nad,Zachęta
 Spirits (Agata Kus),"Bunkier Sztuki w Pałacu, ul. Piłsudskiego 4",Kraków,krakow,2026-10-24,2027-02-28,czasowa,,"https://krakow.pl/aktualnosci/342334,33,komunikat,_spirits__agaty_kus__nowa_przestrzen_wystawiennicza_bunkra_sztuki.html",kultour.pl
@@ -80,12 +76,11 @@ Henryk Guterman (1913–1938) – zabity talent,Muzeum X Pawilonu Cytadeli Warsz
 Ciało pamięta drogę do natury,Galeria Test,Warszawa,warszawa,2026-11-04,2026-12-18,czasowa,1,https://www.galeriatest.pl/wystawy/__trashed/,bywa.my
 Ukryte piękno chat – wystawa Anny Szcześniak,Dobre Miejsce,Warszawa,warszawa,2026-11-04,2027-01-01,czasowa,0,https://dobremiejsce.org/ukryte-piekno-chat-wystawa-anny-szczesniak/,bywa.my
 Krajobraz z chorobą. Justyna Stasiowska,U-jazdowski,Warszawa,warszawa,2026-11-04,2027-05-09,czasowa,0,https://u-jazdowski.pl/program/koncerty/krajobraz-z-choroba-,bywa.my
-Wiktoria Staszak Tension is a presence,Spectra Art Space,Warszawa,warszawa,2026-11-05,2026-12-13,czasowa,1,https://starakfoundation.org/pl/spectra/soon/soon_90,bywa.my
 Zwierzęta wszystkich światów,Pałac Rzeczypospolitej,Warszawa,warszawa,2026-11-05,2027-01-22,czasowa,1,https://www.bn.org.pl/aktualnosci/6289-wernisaz-wystawy-czasowej-zwierzeta-wszystkich-swiatow-w-palacu-rzeczypospolitej.html,bywa.my
+Państwo na Zamku. Rezydencja 1926–1939,Zamek Królewski w Warszawie,Warszawa,warszawa,2026-11-05,2027-02-07,czasowa,0,https://www.zamek-krolewski.pl/panstwo-na-zamku,kultour.pl
 Fotografie Kasimira Zgoreckiego / Bird Haunts Leny Achtelik,Galeria Sztuki Współczesnej „Elektrownia”,Czeladź,katowice,2026-11-06,2027-01-03,czasowa,,"https://kultura.gazeta.pl/kultura/7,187510,33118013,jazz-kino-elektronika-i-wiklina-co-zrobic-z-tym-listopadem.html",kultour.pl
 Ekstazy. Bernini na Wawelu,"Zamek Królewski na Wawelu (Zamek, piętro 2.)",Kraków,krakow,2026-11-06,2027-01-06,czasowa,,https://wawel.krakow.pl/wystawa-czasowa/ekstazy-bernini-na-wawelu,kultour.pl
 Kocham Cię Życie – wystawa Agnieszki Chojnackiej,"BWA Wrocław Główny, galeria G3, ul. Piłsudskiego 105",Wrocław,wroclaw,2026-11-06,2027-01-31,czasowa,,https://bwa.wroc.pl/wydarzenie/kocham-cie-zycie/,BWA Wrocław
-Państwo na Zamku. Rezydencja 1926–1939,Zamek Królewski,Warszawa,warszawa,2026-11-06,2027-02-28,czasowa,0,https://www.zamek-krolewski.pl/panstwo-na-zamku,bywa.my
 "Magdalena Abakanowicz, „Bambini”","Muzeum Narodowe w Gdańsku, Zielona Brama",Gdańsk,trojmiasto,2026-11-06,2027-04-04,czasowa,,"https://www.gdansk.pl/wiadomosci/Bambini-Magdaleny-Abakanowicz-przyjechaly-do-Gdanska,a,322019",kultour.pl
 "Horacy Muszyński, Artium Milites. Historia wykuta na nowo",Krupa Art Foundation,Wrocław,wroclaw,2026-11-07,2027-01-31,czasowa,,https://culture.pl/pl/artykul/10-wystaw-ktore-warto-zobaczyc-przed-koncem-2026-roku,kultour.pl
 Eiko Ishioka. Kim jestem?,"Muzeum Sztuki i Techniki Japońskiej Manggha, ul. Konopnickiej 26",Kraków,krakow,2026-11-11,2027-01-17,czasowa,,https://manggha.pl/wystawa/eiko-ishioka-kim-jestem,kultour.pl
@@ -98,7 +93,6 @@ Herself gone throwing,Galeria Wschód,Warszawa,warszawa,2026-11-14,2027-01-23,cz
 Oratorium na konstytucję Ziemi,"Centrum Sztuki Współczesnej Zamek Ujazdowski, ul. Jazdów 2",Warszawa,warszawa,2026-11-14,2027-03-28,czasowa,0,https://u-jazdowski.pl/program/wystawy/oratorium-na-konstytucje-ziemi,kultour.pl
 Barbara Jonscher MALARKA,Muzeum Archidiecezji Warszawskiej,Warszawa,warszawa,2026-11-19,2027-02-21,czasowa,0,https://maw.art.pl/exhibition/barbara-jonscher-malarka/,bywa.my
 Duchy i pejzaże – Philippe Quesne,"Cricoteka, ul. Nadwiślańska 2–4",Kraków,krakow,2026-11-19,2027-02-28,czasowa,,https://krakow.tvp.pl/96335018/wystawa-duchy-i-pejzaze,kultour.pl
-„ISO126P” Dominik Stanisławski,BWA Katowice,Katowice,katowice,2026-11-20,2026-12-13,czasowa,,https://bwa.katowice.pl/wystawy/iso126p-dominik-stanislawski/,BWA Katowice
 KLINIKA HYDROSEKSUALNA III: romans z nie-rzeką,BWA Katowice,Katowice,katowice,2026-11-20,2026-12-31,czasowa,,https://bwa.katowice.pl/wystawy/klinika-hydroseksualna-iii-romans-z-nie-rzeka-2/,BWA Katowice
 „Miłość i Medycyna” Patrycja Orzechowska,BWA Katowice,Katowice,katowice,2026-11-20,2026-12-31,czasowa,,https://bwa.katowice.pl/wystawy/milosc-i-medycyna-patrycja-orzechowska/,BWA Katowice
 Świetlicowanie,BWA Katowice,Katowice,katowice,2026-11-20,2026-12-31,czasowa,,https://bwa.katowice.pl/wystawy/swietlicowanie/,BWA Katowice
@@ -108,9 +102,8 @@ Honza Zamojski | Early Greys. Selected Drawing Works 16–26,"Galeria Foksal, ul
 Theorema (Antoine d’Agata),"Pałac Schoena, Muzeum w Sosnowcu",Sosnowiec,katowice,2026-11-20,2027-01-24,czasowa,,"https://kultura.gazeta.pl/kultura/7,187510,33118013,jazz-kino-elektronika-i-wiklina-co-zrobic-z-tym-listopadem.html",kultour.pl
 Bogate y jedwabne. Pasy kontuszowe w zbiorach Zamku Królewskiego na Wawelu,Zamek Królewski na Wawelu,Kraków,krakow,2026-11-20,2027-02-14,czasowa,,https://wawel.krakow.pl/wystawa-czasowa/bogate-y-jedwabne-pasy-kontuszowe,kultour.pl
 Oświecone. Sztuka światła,Zamek Królewski na Wawelu,Kraków,krakow,2026-11-20,2027-02-14,czasowa,,https://wawel.krakow.pl/wystawa-czasowa/oswiecone-sztuka-swiatla,kultour.pl
-Bestiariusz,"Muzeum Narodowe w Warszawie, Gmach Główny, Aleje Jerozolimskie 3",Warszawa,warszawa,2026-11-20,2027-03-14,czasowa,0,https://mnw.pl/pl/wystawy-czasowe/bestiariusz/,Muzeum Narodowe w Warszawie
+Bal osobliwości (Bestiariusz),"Muzeum Narodowe w Warszawie, Gmach Główny, Aleje Jerozolimskie 3",Warszawa,warszawa,2026-11-20,2027-03-14,czasowa,0,https://mnw.pl/pl/wystawy-czasowe/bestiariusz/,Muzeum Narodowe w Warszawie
 Matej Vakula „Jasny Dom”,BWA Katowice,Katowice,katowice,2026-11-20,,czasowa,,https://bwa.katowice.pl/wystawy/jasny-dom/,BWA Katowice
-Wystawa zbiorowa „STED. ŻYCIE TO NIE TEATR” / Towarzystwo Historyczne im. Szembeków,Centrum Promocji Kultury,Warszawa,warszawa,2026-11-21,2026-12-14,czasowa,1,https://cpk.art.pl/imprezy/wystawa-zbiorowa-sted-zycie-to-nie-teatr-towarzystwo-historyczne-im-szembekow,bywa.my
 "Landschaft, Landschaft",Galeria Rewizje,Warszawa,warszawa,2026-11-21,2026-12-20,czasowa,1,https://rewizje.art/wystawa/landschaft-landschaft,bywa.my
 MOUNTS ON MOUNTS | Olga Truszkowska,Staromiejski Dom Kultury,Warszawa,warszawa,2026-11-21,2027-02-13,czasowa,1,https://sdk.pl/galeria/mounts-on-mounts-olga-truszkowska/,bywa.my
 Pryzmat (9 relacji z obrazami Stefana Gierowskiego),Fundacja Gierowskiego,Warszawa,warszawa,2026-11-21,2027-04-25,czasowa,1,https://fundacjagierowskiego.pl/stefan-gierowski/wystawa/pryzmat-9-relacji-z-obrazami-stefana-gierowskiego/,bywa.my
@@ -119,7 +112,6 @@ Zasoby,Muzeum Etnograficzne,Warszawa,warszawa,2026-11-21,2027-05-30,czasowa,0,ht
 Nabytki 2026 [prezentacja],Muzeum Narodowe we Wrocławiu,Wrocław,wroclaw,2026-11-22,2027-01-31,czasowa,,https://mnwr.pl/nabytki-2026/,Muzeum Narodowe we Wrocławiu
 WSTYD,HOS Gallery,Warszawa,warszawa,2026-11-24,2027-01-16,czasowa,1,https://www.hosgallery.pl/wstyd,bywa.my
 Znane a nieznane – polskie prawosławie. Fotografie Tomasza Mościckiego i artefakty ze zbiorów Muzeum Niepodległości,Muzeum Niepodległości,Warszawa,warszawa,2026-11-25,2027-02-28,czasowa,0,https://muzn.pl/wp-content/uploads/2026/10/Listopadowy-program-wydarzen-w-Muzeum-Niepodleglosci-1.pdf,bywa.my
-Wystawa przedaukcyjna: Aukcja Sztuki Dawnej,Galeria Agra-Art,Warszawa,warszawa,2026-11-26,2026-12-13,czasowa,1,https://www.agraart.pl/aukcja-sztuki-dawnej-13-grudnia-2026/,bywa.my
 SIMPLE STORIES [BETWEEN FLOORS] – PRAKTIS,PONAD PIONEM,Warszawa,warszawa,2026-11-26,2027-01-07,czasowa,1,https://www.facebook.com/events/1137467615432640/,bywa.my
 Not So Far from Yokohama,U-jazdowski,Warszawa,warszawa,2026-11-26,2027-01-10,czasowa,0,https://u-jazdowski.pl/program/project-room/otwarty-nabor-dla-artystek-i-artystow/not-so-far-from-yokohama-,bywa.my
 Damian Wis: Remedium,Pracownia Duży Pokój,Warszawa,warszawa,2026-11-26,2027-01-24,czasowa,1,https://www.facebook.com/events/1517803297121085,bywa.my
@@ -136,10 +128,7 @@ W lustrze Dantego. Kuszenie i ostrzeżenie,"Muzeum Narodowe w Krakowie, Gmach G�
 Wernisaż wystawy ”Początki” Nikoli Boguckiej,Ośrodek Kultury Wesoła,Warszawa,warszawa,2026-11-28,2026-12-18,czasowa,1,https://domkulturywesola.net/wydarzenie/wernisaz-wystawy-poczatki-nikoli-boguckiej/,bywa.my
 "Walery Przyborowski. Historia, która intryguje. Od badań dziejów po narodziny polskiego kryminału",Muzeum Niepodległości,Warszawa,warszawa,2026-11-28,2027-04-25,czasowa,0,https://muzn.pl/wp-content/uploads/2026/10/Listopadowy-program-wydarzen-w-Muzeum-Niepodleglosci-1.pdf,bywa.my
 "Szepty deszczu, cisza śniegu. Kawase Hasui","Muzeum Sztuki i Techniki Japońskiej Manggha, ul. Konopnickiej 26 (gmach główny)",Kraków,krakow,2026-11-29,2027-02-28,czasowa,,https://manggha.pl/wystawa/szepty-deszczu-cisza-sniegu-kawase-hasui,kultour.pl
-"Tadeusz Kantor. Szkice scenograficzne do ""Alkada z Zalamei""",DESA Unicum,Warszawa,warszawa,2026-11-30,2026-12-15,czasowa,1,https://desa.pl/pl/aukcje-dziel-sztuki/tadeusz-kantor-szkice-scenograficzne-do-alkada-z-zalamei/,bywa.my
-10 lat W Kratkę,Komuna Warszawa,Warszawa,warszawa,2026-12-01,2026-12-14,czasowa,0,https://komuna.warszawa.pl/wydarzenia/10-lat-w-kratke/,bywa.my
 Gabinet Numizmatyczny. Kolekcje niepoznane.,Zamek Królewski,Warszawa,warszawa,2026-12-01,2027-01-10,czasowa,0,https://www.zamek-krolewski.pl/aktualnosc/2953-gabinet-numizmatyczny-kolekcje-niepoznane,bywa.my
-RE:DESIGN. Aleksandra Pogassi-Kudlička,DESA Unicum,Warszawa,warszawa,2026-12-01,2027-01-14,czasowa,1,https://desa.pl/pl/wystawy-dziel-sztuki/redesign-aleksandra-pogassi-kudlicka/,bywa.my
 Bóg się rodzi… w starych drukach Biblioteki Książąt Czartoryskich,Muzeum Narodowe w Krakowie – Ciołek,Kraków,krakow,2026-12-01,2027-01-31,czasowa,,https://mnk.pl/wystawy/bog-sie-rodzi-w-starych-drukach-biblioteki-ksiazat-czartoryskich/,Muzeum Narodowe w Krakowie
 Eden,Instytut Fotografii Fort,Warszawa,warszawa,2026-12-02,2027-02-14,czasowa,1,https://fiff.org.pl/wystawy/eden/,bywa.my
 Powściągliwość i pożądanie,Instytut Fotografii Fort,Warszawa,warszawa,2026-12-02,2027-02-14,czasowa,1,https://fiff.org.pl/wystawy/powsciagliwosc-i-pozadanie/,bywa.my
@@ -148,7 +137,7 @@ Haiti - królestwo malarstwa naiwnego,Galeria Stalowa,Warszawa,warszawa,2026-12-
 4 x Fangor – 4 x kolekcja Muzeum ASP w Warszawie,Salon Akademii ASP,Warszawa,warszawa,2026-12-03,2027-02-14,czasowa,1,https://asp.waw.pl/4-x-fangor-4-x-kolekcja-muzeum-asp-w-warszawie/,bywa.my
 "Glina, woda i las Doroty Grześkiewicz",Dom Artysty Plastyka (ZPAP),Warszawa,warszawa,2026-12-04,2027-01-03,czasowa,1,https://owzpap.pl/wystawy/glina-woda-i-las-doroty-grzeskiewicz/,bywa.my
 Grafiteka 2026,Dom Artysty Plastyka (ZPAP),Warszawa,warszawa,2026-12-04,2027-01-03,czasowa,1,https://owzpap.pl/wystawy/grafiteka-2026/,bywa.my
-Ciechanowiecki. Kolekcja dla Zamku.,Zamek Królewski,Warszawa,warszawa,2026-12-04,2027-01-31,czasowa,0,https://www.zamek-krolewski.pl/aktualnosc/2945-ciechanowiecki-kolekcja-dla-zamku,bywa.my
+Ciechanowiecki. Kolekcja dla Zamku,Zamek Królewski w Warszawie,Warszawa,warszawa,2026-12-04,2027-01-31,czasowa,0,https://www.zamek-krolewski.pl/aktualnosc/2945-ciechanowiecki-kolekcja-dla-zamku,kultour.pl
 NEW MASTERS. TENEBRAE,Piękna Gallery,Warszawa,warszawa,2026-12-04,2027-01-31,czasowa,1,https://pieknagallery.pl/wystawy/new-masters-tenebrae/,bywa.my
 "31 SCENEK Z ŻYCIA czyli Tomasz Broda w „The New York Times""",Muzeum Karykatury,Warszawa,warszawa,2026-12-04,2027-02-14,czasowa,0,https://muzeumkarykatury.pl/pl/pl-wystawy?view=article&id=899:31-scenek-z-zycia-czyli-tomasz-broda&catid=41,bywa.my
 SATYRYKON SZKIC MA MOC,Muzeum Karykatury,Warszawa,warszawa,2026-12-04,2027-02-14,czasowa,0,https://muzeumkarykatury.pl/pl/pl-wystawy?view=article&id=900:satyrykon-szkic-ma-moc-2026&catid=41,bywa.my
@@ -158,23 +147,17 @@ Wystawa MiniTextileArt: Zapis obecności,Centrum Promocji Kultury,Warszawa,warsz
 Igor Kubik – Shape of Time,Galeria Leto,Warszawa,warszawa,2026-12-05,2027-02-27,czasowa,1,https://leto.pl/pl/wystawy/803-igor-kubik-shape-of-time?offset=1,bywa.my
 Eleanor Antin. Retrospektywa,"MOCAK, ul. Lipowa 4",Kraków,krakow,2026-12-05,2027-03-21,czasowa,,https://www.mocak.pl/wystawy,kultour.pl
 Morze pod naszymi stopami. Żyjnia: wystawa sytuacja. Sezon zimowy,BWA Wrocław,Wrocław,wroclaw,2026-12-05,2027-03-21,czasowa,,https://bwa.wroc.pl/wydarzenie/morze-pod-naszymi-stopami-zyjnia-wystawa-sytuacja-sezon-zimowy/,BWA Wrocław
-Sztuka Fantastyczna. Surrealizm i Realizm Magiczny,DESA Unicum,Warszawa,warszawa,2026-12-08,2026-12-17,czasowa,1,https://desa.pl/pl/aukcje-dziel-sztuki/sztuka-fantastyczna-surrealizm-i-realizm-magiczny-3483/,bywa.my
-"Sztuka Dawna. XIX wiek, Modernizm, Międzywojnie • Sesja II",DESA Unicum,Warszawa,warszawa,2026-12-10,2026-12-15,czasowa,1,https://desa.pl/pl/aukcje-dziel-sztuki/sztuka-dawna-xix-wiek-modernizm-miedzywojnie-sesja-ii-f2jj/,bywa.my
 Aukcja,OLSZEWSKI,Warszawa,warszawa,2026-12-10,2026-12-16,czasowa,1,https://olszewskigallery.com/pl/wystawy-sztuki-w-warszawie-artysci-awangardowi-co-zobaczy/12156-aukcja,bywa.my
 Interstellar,Gunia Nowik Gallery,Warszawa,warszawa,2026-12-10,2027-01-30,czasowa,1,https://gunianowikgallery.com/shows/interstellar/,bywa.my
 Nona Inescu x Anna Pakosz,IMPORT EXPORT,Warszawa,warszawa,2026-12-10,2027-01-30,czasowa,1,https://importexport.art/exhibitions/57-nona-inescu-x-anna-pakosz,bywa.my
 Hihoppe: Sadowska x Stolarek,Fundacja Archeologia Fotografii,Warszawa,warszawa,2026-12-11,2027-03-04,czasowa,1,https://faf.org.pl/news/hihoppe-sadowska-x-stolarek-nowa-wystawa-w-faf/,bywa.my
 …z cyklu Wspomnienie. W 45. rocznicę pacyfikacji kopalni Wujek,"Muzeum Górnośląskie w Bytomiu, pl. Jana III Sobieskiego 2",Bytom,katowice,2026-12-11,2027-03-14,czasowa,,https://www.slazag.pl/45-rocznica-pacyfikacji-kopalni-wujek-wystawy-koncerty-i-centralne-uroczystosci-w-katowicach-tak-slask-odda-hold-gornikom,kultour.pl
-Młoda Sztuka,DESA Unicum,Warszawa,warszawa,2026-12-12,2026-12-14,czasowa,1,https://desa.pl/pl/aukcje-dziel-sztuki/mloda-sztuka-0t93/,bywa.my
 "Martyna Kielesińska, Cyryl Polaczek Raz, dwa, trzy, pięć, cztery",Galeria Monopol,Warszawa,warszawa,2026-12-12,2027-02-06,czasowa,1,https://galeriamonopol.pl/pl/raz-dwa-trzy-piec-cztery/,bywa.my
-Wystawa stała,Europejskie Centrum Solidarności,Gdańsk,trojmiasto,2026-12-13,2026-12-23,czasowa,,https://ecs.gda.pl/wystawa-stala/,ECS
 26. Festiwal Polskiego Malarstwa Współczesnego – Szczecin 2026,Zamek Książąt Pomorskich w Szczecinie,Szczecin,szczecin,2026-12-13,2026-12-27,czasowa,,https://zamek.szczecin.pl/wydarzenie/wystawy/26-festiwal-polskiego-malarstwa-wspolczesnego-szczecin-2026/,Zamek Książąt Pomorskich
 Krople radości – rzeźby Małgorzaty Chodakowskiej,Zamek Książąt Pomorskich w Szczecinie,Szczecin,szczecin,2026-12-13,2026-12-31,czasowa,,https://zamek.szczecin.pl/wydarzenie/wystawy/wystawa-plenerowa-krople-radosci-rzezby-malgorzaty-chodakowskiej/,Zamek Książąt Pomorskich
 Dzieje Księstwa Pomorskiego,Zamek Książąt Pomorskich w Szczecinie,Szczecin,szczecin,2026-12-13,,czasowa,,https://zamek.szczecin.pl/wydarzenie/wystawy/dzieje-ksiestwa-pomorskiego/,Zamek Książąt Pomorskich
-Literatura od kuchni – wystawa,Biblioteka Publiczna Włochy,Warszawa,warszawa,2026-12-15,2026-12-15,czasowa,1,https://bpwlochy.waw.pl/wydarzenie/literatura-od-kuchni-wystawa/,bywa.my
-stART! Sztuka Współczesna,DESA Unicum,Warszawa,warszawa,2026-12-15,2026-12-21,czasowa,1,https://desa.pl/pl/aukcje-dziel-sztuki/start-sztuka-wspolczesna-2awe/,bywa.my
 Blisko Natury. Wystawa jubileuszowa Okręgu Mazowieckiego ZPFP,Terminal Kultury Gocław,Warszawa,warszawa,2026-12-16,2026-12-16,czasowa,1,https://terminalkultury.pl/wydarzenie/blisko-natury-30-lat-okregu-mazowieckiego-zpfp/,bywa.my
-stART! Sztuka Dawna,DESA Unicum,Warszawa,warszawa,2026-12-16,2026-12-21,czasowa,1,https://desa.pl/pl/aukcje-dziel-sztuki/start-sztuka-dawna-4ugv/,bywa.my
+Wystawa stała,Europejskie Centrum Solidarności,Gdańsk,trojmiasto,2026-12-16,2026-12-23,czasowa,,https://ecs.gda.pl/wystawa-stala/,ECS
 XVIII odsłona Gabinetu Fotografii / Konrad Brandel. Wizjoner i dokumentalista,"Muzeum Narodowe w Warszawie, Gabinet Fotografii",Warszawa,warszawa,2026-12-16,2027-03-21,czasowa,0,https://mnw.pl/pl/wystawy-czasowe/xviii-odslona-gabinetu-fotografii-konrad-brandel-wizjoner-i-dokumentalista/,Muzeum Narodowe w Warszawie
 Najpiękniejsza szopka betlejemska 2026 [zapowiedź wystawy czasowej],Muzeum Narodowe we Wrocławiu,Wrocław,wroclaw,2026-12-18,2027-01-17,czasowa,,https://mnwr.pl/najpiekniejsza-szopka-betlejemska-2026/,Muzeum Narodowe we Wrocławiu
 "GÓRNA/KOZYRA – Katarzyna Górna, Katarzyna Kozyra",Lisowski Gallery,Warszawa,warszawa,2026-12-18,2027-01-30,czasowa,1,https://www.facebook.com/events/1932282101460178/,bywa.my
@@ -183,11 +166,19 @@ POWSTANIE WARSZAWSKIE 1944. SPRAGNIENI WOLNOŚCI | Wystawa w Związku Powstańc�
 Wystawa „Szepty” / Weronika Sidor,Centrum Promocji Kultury,Warszawa,warszawa,2026-12-19,2027-01-18,czasowa,1,https://cpk.art.pl/imprezy/wystawa-szepty-weronika-sidor,bywa.my
 Janek Simon POWRÓT CZERWONEGO ROBOTA,Raster,Warszawa,warszawa,2026-12-19,2027-02-13,czasowa,1,https://rastergallery.com/wystawy/janek-simon-powrot-czerwonego-robota/,bywa.my
 Wystawa malarstwa Zbyszka Dąbrowskiego w WCK Filia Anin,Dzielnica Wawer,Warszawa,warszawa,2026-12-21,2026-12-21,czasowa,1,https://wawer.um.warszawa.pl/-/wystawa-malarstwa-zbyszka-dabrowskiego-w-wck-filia-anin,bywa.my
+"Wystawa w ""Galerii na płocie""- ""Portret zimy""",Dzielnica Wawer,Warszawa,warszawa,2027-01-01,2027-01-01,czasowa,1,https://wawer.um.warszawa.pl/-/wystawa-zdjecia-zima-galeria-na-plocie,bywa.my
 Wystawa „Odbitki Niepowtarzalne” / Ela Owczarek,Centrum Promocji Kultury,Warszawa,warszawa,2027-01-09,2027-01-25,czasowa,1,https://cpk.art.pl/imprezy/wystawa-odbitki-niepowtarzalne-ela-owczarek,bywa.my
+"Stanisław Olesiejuk, „Triada” (100. wystawa indywidualna)","Galeria PUNKT, Gdańskie Towarzystwo Przyjaciół Sztuki, ul. Chlebnicka 2",Gdańsk,trojmiasto,2027-01-15,2027-01-15,czasowa,,https://gtps.art.pl/events/stanislaw-olesiejuk-triada-wystawa/,kultour.pl
+„Fotomalarstwo 3D” – wystawa Marka Sutkowskiego,Centrum Kultury Wilanów,Warszawa,warszawa,2027-01-23,2027-01-23,czasowa,1,https://kulturawilanow.pl/events/fotomalarstwo-3d-wystawa-marka-sutkowskiego/,bywa.my
+Chigiri-e. Między niebem a papierem,Muzeum Azji i Pacyfiku,Warszawa,warszawa,2027-01-28,2027-03-07,czasowa,0,https://muzeumazji.pl/wystawy-czasowe/chigiri-e-miedzy-niebem-a-papierem/,bywa.my
 "Zuza Golińska, Paweł Olszewski, Iwo Panasiewicz, Piotr Skiba, Jan Eustachy Wolski: Nie zbaczaj z drogi",Piktogram,Warszawa,warszawa,2027-02-06,2027-03-20,czasowa,1,https://piktogram.org/pl/wystawy/12180-zuza-golinska-pawel-olszewski-iwo-panasiewicz-piotr-skiba-jan-eustachy-wolski-nie-zbaczaj-z-drogi,bywa.my
+W poszukiwaniu przodków,"Muzeum Narodowe w Krakowie, Czapscy, ul. Piłsudskiego 12",Kraków,krakow,2027-02-09,2027-06-20,czasowa,,https://mnk.pl/wystawy/w-poszukiwaniu-przodkow/,kultour.pl
 Barnett Newman. Od zera,"Muzeum Historii Żydów Polskich POLIN, ul. Mordechaja Anielewicza 6",Warszawa,warszawa,2027-02-19,2027-07-26,czasowa,0,https://polin.pl/pl/wystawa-barnett-newman,kultour.pl
+Oprowadzanie kuratorskie po wystawie Bestiariusz,Muzeum Narodowe w Warszawie,Warszawa,warszawa,2027-02-21,2027-02-21,czasowa,,https://mnw.pl/bilety?tab=wydarzenia,kultour.pl
 O perłach i bliznach. Między kolekcjami,"Muzeum Sztuki Nowoczesnej w Warszawie, ul. Marszałkowska 103",Warszawa,warszawa,2027-02-26,2027-09-05,czasowa,,https://www.rp.pl/kultura/art45557821-wystawy-2027-od-picassa-do-niki-de-saint-phalle,kultour.pl
+Oprowadzanie kuratorskie po wystawie Bestiariusz,Muzeum Narodowe w Warszawie,Warszawa,warszawa,2027-03-14,2027-03-14,czasowa,,https://mnw.pl/bilety?tab=wydarzenia,kultour.pl
 Niki de Saint Phalle. Dream Machine,"Pawilon Czterech Kopuł (Muzeum Sztuki Współczesnej), ul. Wystawowa 1",Wrocław,wroclaw,2027-03-20,2027-08-09,czasowa,,https://www.rp.pl/kultura/art45557821-wystawy-2027-od-picassa-do-niki-de-saint-phalle,kultour.pl
+Niki de Saint Phalle. Dream Machine,"Pawilon Czterech Kopuł, Muzeum Narodowe we Wrocławiu",Wrocław,wroclaw,2027-03-20,2027-08-09,czasowa,,https://www.rp.pl/kultura/art45557821-wystawy-2027-od-picassa-do-niki-de-saint-phalle,kultour.pl
 "WYBÓR. ŻYDOWSKA AWANGARDA XX WIEKU. Gina i Marek Szwarcowie, Jankiel Adler, Henryk Gotlib",Żydowski Instytut Historyczny,Warszawa,warszawa,2027-04-02,2027-08-22,czasowa,0,"https://www.jhi.pl/wystawy/wybor-zydowska-awangarda-xx-wieku-gina-i-marek-szwarcowie-jankiel-adler-henryk-gotlib,701",bywa.my
 Pionier. Stanisław Ostoja-Kotkowski,Muzeum Narodowe w Warszawie,Warszawa,warszawa,2027-04-23,2027-08-14,czasowa,,https://mnw.pl/pl/wystawy-czasowe/pionier-stanislaw-ostoja-kotkowski/,Muzeum Narodowe w Warszawie
 Poruszenie. Motyw tańca w sztuce od połowy XIX w. do współczesności,"Muzeum Narodowe w Krakowie, Gmach Główny, al. 3 Maja 1",Kraków,krakow,2027-05-21,2027-09-19,czasowa,,https://mnk.pl/wszystkie-wystawy/zapowiedzi/,kultour.pl
@@ -219,5 +210,4 @@ Gabinet Lubinusa,Zamek Książąt Pomorskich w Szczecinie,Szczecin,szczecin,,,st
 Historia Zamku,Zamek Książąt Pomorskich w Szczecinie,Szczecin,szczecin,,,stala,,https://zamek.szczecin.pl/wydarzenie/wystawy/historia-zamku/,Zamek Książąt Pomorskich
 Komnata Książęca,Zamek Książąt Pomorskich w Szczecinie,Szczecin,szczecin,,,stala,,https://zamek.szczecin.pl/wydarzenie/wystawy/komnata-ksiazeca/,Zamek Książąt Pomorskich
 Krypta Książęca,Zamek Książąt Pomorskich w Szczecinie,Szczecin,szczecin,,,stala,,https://zamek.szczecin.pl/wydarzenie/wystawy/krypta-ksiazeca/,Zamek Książąt Pomorskich
-Richard Hess. Kreacje intymności,Zamek Książąt Pomorskich w Szczecinie,Szczecin,szczecin,,,czasowa,,https://zamek.szczecin.pl/wydarzenie/wystawy/richard-hess-kreacje-intymnosci/,Zamek Książąt Pomorskich
 Zbrojownia,Zamek Książąt Pomorskich w Szczecinie,Szczecin,szczecin,,,stala,,https://zamek.szczecin.pl/wydarzenie/wystawy/otwarcie-zbrojowni/,Zamek Książąt Pomorskich

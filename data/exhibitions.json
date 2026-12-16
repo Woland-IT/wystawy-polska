@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T07:09:49+01:00",
-  "date_from": "2026-12-13",
+  "updated_at": "2026-12-16T07:07:26+01:00",
+  "date_from": "2026-12-16",
   "date_to": "2028-06-30",
   "cities": [
     {
@@ -55,7 +55,7 @@
       "city": "Gdańsk",
       "city_id": "trojmiasto",
       "date_start": "2022-07-15",
-      "date_end": "2026-12-13",
+      "date_end": "2026-12-16",
       "type": "czasowa",
       "free": null,
       "url": "https://ecs.gda.pl/wystawy-czasowe/stocznia/",
@@ -374,6 +374,18 @@
       "source": "kultour.pl"
     },
     {
+      "title": "Stulecie. W rocznicę wielkiej wystawy śląskiej sztuki średniowiecznej",
+      "venue": "Pawilon Czterech Kopuł, Muzeum Narodowe we Wrocławiu",
+      "city": "Wrocław",
+      "city_id": "wroclaw",
+      "date_start": "2026-07-31",
+      "date_end": "2026-12-30",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://www.rp.pl/kultura/art45557821-wystawy-2027-od-picassa-do-niki-de-saint-phalle",
+      "source": "kultour.pl"
+    },
+    {
       "title": "Stulecie [wystawa czasowa]",
       "venue": "Muzeum Narodowe we Wrocławiu",
       "city": "Wrocław",
@@ -422,30 +434,6 @@
       "source": "Muzeum Narodowe w Krakowie"
     },
     {
-      "title": "Adolph Menzel (1815–1905). Niestrudzony obserwator",
-      "venue": "Muzeum Narodowe w Warszawie, Gmach Główny, Aleje Jerozolimskie 3",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-09-11",
-      "date_end": "2026-12-13",
-      "type": "czasowa",
-      "free": false,
-      "url": "https://mnw.pl/pl/wystawy-czasowe/adolph-menzel-18151905-niestrudzony-obserwator/",
-      "source": "Muzeum Narodowe w Warszawie"
-    },
-    {
-      "title": "Gisleni. Rzymski architekt w Polsce",
-      "venue": "Zamek Królewski",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-09-11",
-      "date_end": "2026-12-13",
-      "type": "czasowa",
-      "free": false,
-      "url": "https://www.zamek-krolewski.pl/gisleni",
-      "source": "bywa.my"
-    },
-    {
       "title": "Picasso i pikasiaki. Nowoczesna ceramika",
       "venue": "Muzeum Narodowe w Krakowie, Kamienica Szołayskich, pl. Szczepański 9",
       "city": "Kraków",
@@ -467,30 +455,6 @@
       "type": "czasowa",
       "free": true,
       "url": "https://artmuseum.pl/wystawy/adam-kozicki-wojna-wszystkich-ze-wszystkimi",
-      "source": "kultour.pl"
-    },
-    {
-      "title": "XVII odsłona Gabinetu Fotografii / Józef Czechowicz (1818–1888) – fotograf Wilna",
-      "venue": "Muzeum Narodowe w Warszawie, Gabinet Fotografii",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-09-15",
-      "date_end": "2026-12-13",
-      "type": "czasowa",
-      "free": false,
-      "url": "https://mnw.pl/pl/wystawy-czasowe/xvii-odslona-gabinetu-fotografii-jozef-czechowicz-18181888-fotograf-wilna/",
-      "source": "Muzeum Narodowe w Warszawie"
-    },
-    {
-      "title": "Szyk i konwenanse. Kostiumy z filmu „Lalka”",
-      "venue": "Muzeum Łazienki Królewskie: Pałac na Wyspie, Pałac Myślewicki, Stara Oranżeria",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-09-16",
-      "date_end": "2026-12-13",
-      "type": "czasowa",
-      "free": false,
-      "url": "https://www.lazienki-krolewskie.pl/pl/wydarzenia/szyk-i-konwenanse-kostiumy-z-filmu-lalka",
       "source": "kultour.pl"
     },
     {
@@ -639,7 +603,7 @@
     },
     {
       "title": "Sekretne komnaty władzy ludowej",
-      "venue": "Zamek Królewski",
+      "venue": "Zamek Królewski w Warszawie",
       "city": "Warszawa",
       "city_id": "warszawa",
       "date_start": "2026-10-02",
@@ -647,7 +611,7 @@
       "type": "czasowa",
       "free": false,
       "url": "https://www.zamek-krolewski.pl/sekretne-komnaty",
-      "source": "bywa.my"
+      "source": "kultour.pl"
     },
     {
       "title": "\"Świat na głowie\" – miniwystawa dla rodzin z dziećmi",
@@ -746,7 +710,7 @@
       "source": "kultour.pl"
     },
     {
-      "title": "Simone Rueß „Pamięć przestrzeni – BWA Katowice” – podsumowanie rezydencji",
+      "title": "Simone Rueß „Pamięć przestrzeni – BWA Katowice”",
       "venue": "BWA Katowice",
       "city": "Katowice",
       "city_id": "katowice",
@@ -864,18 +828,6 @@
       "free": null,
       "url": "https://mnk.pl/wystawy/rewolucja-postep-imperializm-pieniadz-papierowy-xix-wieku/",
       "source": "Muzeum Narodowe w Krakowie"
-    },
-    {
-      "title": "Void of Matter. Daniel Kaliński / Chazme",
-      "venue": "BD (Brain Damage)",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-10-24",
-      "date_end": "2026-12-14",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://www.facebook.com/events/1676934463868142",
-      "source": "bywa.my"
     },
     {
       "title": "Informacja niejawna – Tomasz Akusz",
@@ -1010,18 +962,6 @@
       "source": "bywa.my"
     },
     {
-      "title": "Wiktoria Staszak Tension is a presence",
-      "venue": "Spectra Art Space",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-05",
-      "date_end": "2026-12-13",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://starakfoundation.org/pl/spectra/soon/soon_90",
-      "source": "bywa.my"
-    },
-    {
       "title": "Zwierzęta wszystkich światów",
       "venue": "Pałac Rzeczypospolitej",
       "city": "Warszawa",
@@ -1032,6 +972,18 @@
       "free": true,
       "url": "https://www.bn.org.pl/aktualnosci/6289-wernisaz-wystawy-czasowej-zwierzeta-wszystkich-swiatow-w-palacu-rzeczypospolitej.html",
       "source": "bywa.my"
+    },
+    {
+      "title": "Państwo na Zamku. Rezydencja 1926–1939",
+      "venue": "Zamek Królewski w Warszawie",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-11-05",
+      "date_end": "2027-02-07",
+      "type": "czasowa",
+      "free": false,
+      "url": "https://www.zamek-krolewski.pl/panstwo-na-zamku",
+      "source": "kultour.pl"
     },
     {
       "title": "Fotografie Kasimira Zgoreckiego / Bird Haunts Leny Achtelik",
@@ -1068,18 +1020,6 @@
       "free": null,
       "url": "https://bwa.wroc.pl/wydarzenie/kocham-cie-zycie/",
       "source": "BWA Wrocław"
-    },
-    {
-      "title": "Państwo na Zamku. Rezydencja 1926–1939",
-      "venue": "Zamek Królewski",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-06",
-      "date_end": "2027-02-28",
-      "type": "czasowa",
-      "free": false,
-      "url": "https://www.zamek-krolewski.pl/panstwo-na-zamku",
-      "source": "bywa.my"
     },
     {
       "title": "Magdalena Abakanowicz, „Bambini”",
@@ -1226,18 +1166,6 @@
       "source": "kultour.pl"
     },
     {
-      "title": "„ISO126P” Dominik Stanisławski",
-      "venue": "BWA Katowice",
-      "city": "Katowice",
-      "city_id": "katowice",
-      "date_start": "2026-11-20",
-      "date_end": "2026-12-13",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://bwa.katowice.pl/wystawy/iso126p-dominik-stanislawski/",
-      "source": "BWA Katowice"
-    },
-    {
       "title": "KLINIKA HYDROSEKSUALNA III: romans z nie-rzeką",
       "venue": "BWA Katowice",
       "city": "Katowice",
@@ -1346,7 +1274,7 @@
       "source": "kultour.pl"
     },
     {
-      "title": "Bestiariusz",
+      "title": "Bal osobliwości (Bestiariusz)",
       "venue": "Muzeum Narodowe w Warszawie, Gmach Główny, Aleje Jerozolimskie 3",
       "city": "Warszawa",
       "city_id": "warszawa",
@@ -1368,18 +1296,6 @@
       "free": null,
       "url": "https://bwa.katowice.pl/wystawy/jasny-dom/",
       "source": "BWA Katowice"
-    },
-    {
-      "title": "Wystawa zbiorowa „STED. ŻYCIE TO NIE TEATR” / Towarzystwo Historyczne im. Szembeków",
-      "venue": "Centrum Promocji Kultury",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-21",
-      "date_end": "2026-12-14",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://cpk.art.pl/imprezy/wystawa-zbiorowa-sted-zycie-to-nie-teatr-towarzystwo-historyczne-im-szembekow",
-      "source": "bywa.my"
     },
     {
       "title": "Landschaft, Landschaft",
@@ -1475,18 +1391,6 @@
       "type": "czasowa",
       "free": false,
       "url": "https://muzn.pl/wp-content/uploads/2026/10/Listopadowy-program-wydarzen-w-Muzeum-Niepodleglosci-1.pdf",
-      "source": "bywa.my"
-    },
-    {
-      "title": "Wystawa przedaukcyjna: Aukcja Sztuki Dawnej",
-      "venue": "Galeria Agra-Art",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-26",
-      "date_end": "2026-12-13",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://www.agraart.pl/aukcja-sztuki-dawnej-13-grudnia-2026/",
       "source": "bywa.my"
     },
     {
@@ -1682,30 +1586,6 @@
       "source": "kultour.pl"
     },
     {
-      "title": "Tadeusz Kantor. Szkice scenograficzne do \"Alkada z Zalamei\"",
-      "venue": "DESA Unicum",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-30",
-      "date_end": "2026-12-15",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://desa.pl/pl/aukcje-dziel-sztuki/tadeusz-kantor-szkice-scenograficzne-do-alkada-z-zalamei/",
-      "source": "bywa.my"
-    },
-    {
-      "title": "10 lat W Kratkę",
-      "venue": "Komuna Warszawa",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-12-01",
-      "date_end": "2026-12-14",
-      "type": "czasowa",
-      "free": false,
-      "url": "https://komuna.warszawa.pl/wydarzenia/10-lat-w-kratke/",
-      "source": "bywa.my"
-    },
-    {
       "title": "Gabinet Numizmatyczny. Kolekcje niepoznane.",
       "venue": "Zamek Królewski",
       "city": "Warszawa",
@@ -1715,18 +1595,6 @@
       "type": "czasowa",
       "free": false,
       "url": "https://www.zamek-krolewski.pl/aktualnosc/2953-gabinet-numizmatyczny-kolekcje-niepoznane",
-      "source": "bywa.my"
-    },
-    {
-      "title": "RE:DESIGN. Aleksandra Pogassi-Kudlička",
-      "venue": "DESA Unicum",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-12-01",
-      "date_end": "2027-01-14",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://desa.pl/pl/wystawy-dziel-sztuki/redesign-aleksandra-pogassi-kudlicka/",
       "source": "bywa.my"
     },
     {
@@ -1826,8 +1694,8 @@
       "source": "bywa.my"
     },
     {
-      "title": "Ciechanowiecki. Kolekcja dla Zamku.",
-      "venue": "Zamek Królewski",
+      "title": "Ciechanowiecki. Kolekcja dla Zamku",
+      "venue": "Zamek Królewski w Warszawie",
       "city": "Warszawa",
       "city_id": "warszawa",
       "date_start": "2026-12-04",
@@ -1835,7 +1703,7 @@
       "type": "czasowa",
       "free": false,
       "url": "https://www.zamek-krolewski.pl/aktualnosc/2945-ciechanowiecki-kolekcja-dla-zamku",
-      "source": "bywa.my"
+      "source": "kultour.pl"
     },
     {
       "title": "NEW MASTERS. TENEBRAE",
@@ -1946,30 +1814,6 @@
       "source": "BWA Wrocław"
     },
     {
-      "title": "Sztuka Fantastyczna. Surrealizm i Realizm Magiczny",
-      "venue": "DESA Unicum",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-12-08",
-      "date_end": "2026-12-17",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://desa.pl/pl/aukcje-dziel-sztuki/sztuka-fantastyczna-surrealizm-i-realizm-magiczny-3483/",
-      "source": "bywa.my"
-    },
-    {
-      "title": "Sztuka Dawna. XIX wiek, Modernizm, Międzywojnie • Sesja II",
-      "venue": "DESA Unicum",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-12-10",
-      "date_end": "2026-12-15",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://desa.pl/pl/aukcje-dziel-sztuki/sztuka-dawna-xix-wiek-modernizm-miedzywojnie-sesja-ii-f2jj/",
-      "source": "bywa.my"
-    },
-    {
       "title": "Aukcja",
       "venue": "OLSZEWSKI",
       "city": "Warszawa",
@@ -2030,18 +1874,6 @@
       "source": "kultour.pl"
     },
     {
-      "title": "Młoda Sztuka",
-      "venue": "DESA Unicum",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-12-12",
-      "date_end": "2026-12-14",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://desa.pl/pl/aukcje-dziel-sztuki/mloda-sztuka-0t93/",
-      "source": "bywa.my"
-    },
-    {
       "title": "Martyna Kielesińska, Cyryl Polaczek Raz, dwa, trzy, pięć, cztery",
       "venue": "Galeria Monopol",
       "city": "Warszawa",
@@ -2052,18 +1884,6 @@
       "free": true,
       "url": "https://galeriamonopol.pl/pl/raz-dwa-trzy-piec-cztery/",
       "source": "bywa.my"
-    },
-    {
-      "title": "Wystawa stała",
-      "venue": "Europejskie Centrum Solidarności",
-      "city": "Gdańsk",
-      "city_id": "trojmiasto",
-      "date_start": "2026-12-13",
-      "date_end": "2026-12-23",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://ecs.gda.pl/wystawa-stala/",
-      "source": "ECS"
     },
     {
       "title": "26. Festiwal Polskiego Malarstwa Współczesnego – Szczecin 2026",
@@ -2102,30 +1922,6 @@
       "source": "Zamek Książąt Pomorskich"
     },
     {
-      "title": "Literatura od kuchni – wystawa",
-      "venue": "Biblioteka Publiczna Włochy",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-12-15",
-      "date_end": "2026-12-15",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://bpwlochy.waw.pl/wydarzenie/literatura-od-kuchni-wystawa/",
-      "source": "bywa.my"
-    },
-    {
-      "title": "stART! Sztuka Współczesna",
-      "venue": "DESA Unicum",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-12-15",
-      "date_end": "2026-12-21",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://desa.pl/pl/aukcje-dziel-sztuki/start-sztuka-wspolczesna-2awe/",
-      "source": "bywa.my"
-    },
-    {
       "title": "Blisko Natury. Wystawa jubileuszowa Okręgu Mazowieckiego ZPFP",
       "venue": "Terminal Kultury Gocław",
       "city": "Warszawa",
@@ -2138,16 +1934,16 @@
       "source": "bywa.my"
     },
     {
-      "title": "stART! Sztuka Dawna",
-      "venue": "DESA Unicum",
-      "city": "Warszawa",
-      "city_id": "warszawa",
+      "title": "Wystawa stała",
+      "venue": "Europejskie Centrum Solidarności",
+      "city": "Gdańsk",
+      "city_id": "trojmiasto",
       "date_start": "2026-12-16",
-      "date_end": "2026-12-21",
+      "date_end": "2026-12-23",
       "type": "czasowa",
-      "free": true,
-      "url": "https://desa.pl/pl/aukcje-dziel-sztuki/start-sztuka-dawna-4ugv/",
-      "source": "bywa.my"
+      "free": null,
+      "url": "https://ecs.gda.pl/wystawa-stala/",
+      "source": "ECS"
     },
     {
       "title": "XVIII odsłona Gabinetu Fotografii / Konrad Brandel. Wizjoner i dokumentalista",
@@ -2246,6 +2042,18 @@
       "source": "bywa.my"
     },
     {
+      "title": "Wystawa w \"Galerii na płocie\"- \"Portret zimy\"",
+      "venue": "Dzielnica Wawer",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2027-01-01",
+      "date_end": "2027-01-01",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://wawer.um.warszawa.pl/-/wystawa-zdjecia-zima-galeria-na-plocie",
+      "source": "bywa.my"
+    },
+    {
       "title": "Wystawa „Odbitki Niepowtarzalne” / Ela Owczarek",
       "venue": "Centrum Promocji Kultury",
       "city": "Warszawa",
@@ -2255,6 +2063,42 @@
       "type": "czasowa",
       "free": true,
       "url": "https://cpk.art.pl/imprezy/wystawa-odbitki-niepowtarzalne-ela-owczarek",
+      "source": "bywa.my"
+    },
+    {
+      "title": "Stanisław Olesiejuk, „Triada” (100. wystawa indywidualna)",
+      "venue": "Galeria PUNKT, Gdańskie Towarzystwo Przyjaciół Sztuki, ul. Chlebnicka 2",
+      "city": "Gdańsk",
+      "city_id": "trojmiasto",
+      "date_start": "2027-01-15",
+      "date_end": "2027-01-15",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://gtps.art.pl/events/stanislaw-olesiejuk-triada-wystawa/",
+      "source": "kultour.pl"
+    },
+    {
+      "title": "„Fotomalarstwo 3D” – wystawa Marka Sutkowskiego",
+      "venue": "Centrum Kultury Wilanów",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2027-01-23",
+      "date_end": "2027-01-23",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://kulturawilanow.pl/events/fotomalarstwo-3d-wystawa-marka-sutkowskiego/",
+      "source": "bywa.my"
+    },
+    {
+      "title": "Chigiri-e. Między niebem a papierem",
+      "venue": "Muzeum Azji i Pacyfiku",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2027-01-28",
+      "date_end": "2027-03-07",
+      "type": "czasowa",
+      "free": false,
+      "url": "https://muzeumazji.pl/wystawy-czasowe/chigiri-e-miedzy-niebem-a-papierem/",
       "source": "bywa.my"
     },
     {
@@ -2270,6 +2114,18 @@
       "source": "bywa.my"
     },
     {
+      "title": "W poszukiwaniu przodków",
+      "venue": "Muzeum Narodowe w Krakowie, Czapscy, ul. Piłsudskiego 12",
+      "city": "Kraków",
+      "city_id": "krakow",
+      "date_start": "2027-02-09",
+      "date_end": "2027-06-20",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://mnk.pl/wystawy/w-poszukiwaniu-przodkow/",
+      "source": "kultour.pl"
+    },
+    {
       "title": "Barnett Newman. Od zera",
       "venue": "Muzeum Historii Żydów Polskich POLIN, ul. Mordechaja Anielewicza 6",
       "city": "Warszawa",
@@ -2279,6 +2135,18 @@
       "type": "czasowa",
       "free": false,
       "url": "https://polin.pl/pl/wystawa-barnett-newman",
+      "source": "kultour.pl"
+    },
+    {
+      "title": "Oprowadzanie kuratorskie po wystawie Bestiariusz",
+      "venue": "Muzeum Narodowe w Warszawie",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2027-02-21",
+      "date_end": "2027-02-21",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://mnw.pl/bilety?tab=wydarzenia",
       "source": "kultour.pl"
     },
     {
@@ -2294,8 +2162,32 @@
       "source": "kultour.pl"
     },
     {
+      "title": "Oprowadzanie kuratorskie po wystawie Bestiariusz",
+      "venue": "Muzeum Narodowe w Warszawie",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2027-03-14",
+      "date_end": "2027-03-14",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://mnw.pl/bilety?tab=wydarzenia",
+      "source": "kultour.pl"
+    },
+    {
       "title": "Niki de Saint Phalle. Dream Machine",
       "venue": "Pawilon Czterech Kopuł (Muzeum Sztuki Współczesnej), ul. Wystawowa 1",
+      "city": "Wrocław",
+      "city_id": "wroclaw",
+      "date_start": "2027-03-20",
+      "date_end": "2027-08-09",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://www.rp.pl/kultura/art45557821-wystawy-2027-od-picassa-do-niki-de-saint-phalle",
+      "source": "kultour.pl"
+    },
+    {
+      "title": "Niki de Saint Phalle. Dream Machine",
+      "venue": "Pawilon Czterech Kopuł, Muzeum Narodowe we Wrocławiu",
       "city": "Wrocław",
       "city_id": "wroclaw",
       "date_start": "2027-03-20",
@@ -2678,18 +2570,6 @@
       "source": "Zamek Książąt Pomorskich"
     },
     {
-      "title": "Richard Hess. Kreacje intymności",
-      "venue": "Zamek Książąt Pomorskich w Szczecinie",
-      "city": "Szczecin",
-      "city_id": "szczecin",
-      "date_start": "",
-      "date_end": "",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/richard-hess-kreacje-intymnosci/",
-      "source": "Zamek Książąt Pomorskich"
-    },
-    {
       "title": "Zbrojownia",
       "venue": "Zamek Książąt Pomorskich w Szczecinie",
       "city": "Szczecin",
@@ -2712,12 +2592,14 @@
     "BWA Wrocław",
     "BWA Katowice",
     "Muzeum Narodowe we Wrocławiu",
-    "ECS",
-    "Zamek Książąt Pomorskich"
+    "ECS"
   ],
   "sources_failed": [
     "CSW Łaźnia",
-    "Muzeum II Wojny Światowej"
+    "Muzeum II Wojny Światowej",
+    "Zamek Książąt Pomorskich"
   ],
-  "stale_sources": []
+  "stale_sources": [
+    "Zamek Książąt Pomorskich"
+  ]
 }
