@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T07:07:26+01:00",
-  "date_from": "2026-12-16",
+  "updated_at": "2026-12-19T12:30:57+01:00",
+  "date_from": "2026-12-19",
   "date_to": "2028-06-30",
   "cities": [
     {
@@ -48,18 +48,6 @@
       "free": true,
       "url": "https://www.lazienki-krolewskie.pl/pl/wydarzenia/arnaldo-pomodoro-sfera-con-sfera",
       "source": "bywa.my"
-    },
-    {
-      "title": "Wystawa Stocznia",
-      "venue": "Europejskie Centrum Solidarności",
-      "city": "Gdańsk",
-      "city_id": "trojmiasto",
-      "date_start": "2022-07-15",
-      "date_end": "2026-12-16",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://ecs.gda.pl/wystawy-czasowe/stocznia/",
-      "source": "ECS"
     },
     {
       "title": "Olga Boznańska – pokaz w Galerii Sztuki XIX Wieku",
@@ -470,18 +458,6 @@
       "source": "kultour.pl"
     },
     {
-      "title": "Maria Anto, Odważna leniwa",
-      "venue": "lokal_30",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-09-18",
-      "date_end": "2026-12-18",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://lokal30.pl/wystawy-aktualna/",
-      "source": "bywa.my"
-    },
-    {
       "title": "Oblicza Czapskiego",
       "venue": "Muzeum Narodowe w Krakowie, Gmach Główny, al. 3 Maja 1",
       "city": "Kraków",
@@ -782,18 +758,6 @@
       "source": "kultour.pl"
     },
     {
-      "title": "Relacje 5: Praktyki postrelacyjne?",
-      "venue": "Galeria XX1",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-10-23",
-      "date_end": "2026-12-18",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://www.galeriaxx1.pl/relacje-5-praktyki-postrelacyjne/",
-      "source": "bywa.my"
-    },
-    {
       "title": "Czy można zaufać czerwieni",
       "venue": "CSW Zamek Ujazdowski",
       "city": "Warszawa",
@@ -926,18 +890,6 @@
       "source": "Zachęta"
     },
     {
-      "title": "Ciało pamięta drogę do natury",
-      "venue": "Galeria Test",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-04",
-      "date_end": "2026-12-18",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://www.galeriatest.pl/wystawy/__trashed/",
-      "source": "bywa.my"
-    },
-    {
       "title": "Ukryte piękno chat – wystawa Anny Szcześniak",
       "venue": "Dobre Miejsce",
       "city": "Warszawa",
@@ -1068,30 +1020,6 @@
       "free": null,
       "url": "https://u-jazdowski.pl/program/wystawy/oratorium-na-konstytucje-ziemi",
       "source": "CSW Zamek Ujazdowski"
-    },
-    {
-      "title": "Interior 03. Autumn edition - Group Show",
-      "venue": "Galeria R2OT",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-14",
-      "date_end": "2026-12-17",
-      "type": "czasowa",
-      "free": false,
-      "url": "https://www.r2ot.com/blogs/aktualnosci/interior-03-autumn-edition",
-      "source": "bywa.my"
-    },
-    {
-      "title": "Próby Szczelności",
-      "venue": "Mise en gallery",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-14",
-      "date_end": "2026-12-18",
-      "type": "czasowa",
-      "free": false,
-      "url": "https://facebook.com/events/s/oprowadzanie-kuratorskie-po-wy/1073074852441881/",
-      "source": "bywa.my"
     },
     {
       "title": "Death by Landscape",
@@ -1550,18 +1478,6 @@
       "source": "Muzeum Narodowe w Krakowie"
     },
     {
-      "title": "Wernisaż wystawy ”Początki” Nikoli Boguckiej",
-      "venue": "Ośrodek Kultury Wesoła",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-28",
-      "date_end": "2026-12-18",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://domkulturywesola.net/wydarzenie/wernisaz-wystawy-poczatki-nikoli-boguckiej/",
-      "source": "bywa.my"
-    },
-    {
       "title": "Walery Przyborowski. Historia, która intryguje. Od badań dziejów po narodziny polskiego kryminału",
       "venue": "Muzeum Niepodległości",
       "city": "Warszawa",
@@ -1814,18 +1730,6 @@
       "source": "BWA Wrocław"
     },
     {
-      "title": "Aukcja",
-      "venue": "OLSZEWSKI",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-12-10",
-      "date_end": "2026-12-16",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://olszewskigallery.com/pl/wystawy-sztuki-w-warszawie-artysci-awangardowi-co-zobaczy/12156-aukcja",
-      "source": "bywa.my"
-    },
-    {
       "title": "Interstellar",
       "venue": "Gunia Nowik Gallery",
       "city": "Warszawa",
@@ -1922,18 +1826,6 @@
       "source": "Zamek Książąt Pomorskich"
     },
     {
-      "title": "Blisko Natury. Wystawa jubileuszowa Okręgu Mazowieckiego ZPFP",
-      "venue": "Terminal Kultury Gocław",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-12-16",
-      "date_end": "2026-12-16",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://terminalkultury.pl/wydarzenie/blisko-natury-30-lat-okregu-mazowieckiego-zpfp/",
-      "source": "bywa.my"
-    },
-    {
       "title": "Wystawa stała",
       "venue": "Europejskie Centrum Solidarności",
       "city": "Gdańsk",
@@ -1958,7 +1850,7 @@
       "source": "Muzeum Narodowe w Warszawie"
     },
     {
-      "title": "Najpiękniejsza szopka betlejemska 2026 [zapowiedź wystawy czasowej]",
+      "title": "Najpiękniejsza szopka betlejemska 2026 [wystawa czasowa]",
       "venue": "Muzeum Narodowe we Wrocławiu",
       "city": "Wrocław",
       "city_id": "wroclaw",
@@ -1983,18 +1875,18 @@
     },
     {
       "title": "Początki. Dawna fotografia w kolekcji MNK",
-      "venue": "Muzeum Narodowe w Krakowie, Sukiennice",
+      "venue": "Muzeum Narodowe w Krakowie – Sukiennice",
       "city": "Kraków",
       "city_id": "krakow",
       "date_start": "2026-12-18",
       "date_end": "2027-04-04",
       "type": "czasowa",
       "free": null,
-      "url": "https://mnk.pl/wszystkie-wystawy/zapowiedzi/",
-      "source": "kultour.pl"
+      "url": "https://mnk.pl/wystawy/poczatki-dawna-fotografia-w-kolekcji-mnk/",
+      "source": "Muzeum Narodowe w Krakowie"
     },
     {
-      "title": "POWSTANIE WARSZAWSKIE 1944. SPRAGNIENI WOLNOŚCI | Wystawa w Związku Powstańców Warszawskich",
+      "title": "Tadeusz Rolke. Fotografie warszawskie",
       "venue": "Dom Spotkań z Historią",
       "city": "Warszawa",
       "city_id": "warszawa",
@@ -2002,7 +1894,7 @@
       "date_end": "2027-05-31",
       "type": "czasowa",
       "free": true,
-      "url": "https://dsh.waw.pl/program/spragnieni-wolnosci-wystawa-stala-w-zwiazku-powstancow-warszawskich/",
+      "url": "https://dsh.waw.pl/program/tadeusz-rolke-fotografie-warszawskie/",
       "source": "bywa.my"
     },
     {
@@ -2042,6 +1934,18 @@
       "source": "bywa.my"
     },
     {
+      "title": "Tadeusz Kantor. Rah-ciah",
+      "venue": "Spectra Art Space",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-30",
+      "date_end": "2027-04-04",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://www.facebook.com/events/1445476283984619/",
+      "source": "bywa.my"
+    },
+    {
       "title": "Wystawa w \"Galerii na płocie\"- \"Portret zimy\"",
       "venue": "Dzielnica Wawer",
       "city": "Warszawa",
@@ -2051,6 +1955,18 @@
       "type": "czasowa",
       "free": true,
       "url": "https://wawer.um.warszawa.pl/-/wystawa-zdjecia-zima-galeria-na-plocie",
+      "source": "bywa.my"
+    },
+    {
+      "title": "79 i 80 Międzynarodowa Wystawa Kotów Rasowych",
+      "venue": "Dzielnica Bielany",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2027-01-09",
+      "date_end": "2027-01-09",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://bielany.um.warszawa.pl/-/79-i-80-miedzynarodowa-wystawa-kotow-rasowych",
       "source": "bywa.my"
     },
     {
@@ -2066,6 +1982,18 @@
       "source": "bywa.my"
     },
     {
+      "title": "Symbolika i kanon tybetańskiej thanki. Tenjen Angdak Gurung [zapowiedź wystawy czasowej]",
+      "venue": "Muzeum Narodowe we Wrocławiu",
+      "city": "Wrocław",
+      "city_id": "wroclaw",
+      "date_start": "2027-01-09",
+      "date_end": "2027-02-28",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://mnwr.pl/symbolika-i-kanon-tybetanskiej-thanki-tenjen-angdak-gurung-zapowiedz-wystawy-czasowej/",
+      "source": "Muzeum Narodowe we Wrocławiu"
+    },
+    {
       "title": "Stanisław Olesiejuk, „Triada” (100. wystawa indywidualna)",
       "venue": "Galeria PUNKT, Gdańskie Towarzystwo Przyjaciół Sztuki, ul. Chlebnicka 2",
       "city": "Gdańsk",
@@ -2076,6 +2004,18 @@
       "free": null,
       "url": "https://gtps.art.pl/events/stanislaw-olesiejuk-triada-wystawa/",
       "source": "kultour.pl"
+    },
+    {
+      "title": "Wernisaż wystawy „Piękno w różnorodności” Grupy Twórczej Jak w Korcu Maku",
+      "venue": "Ośrodek Kultury Wesoła",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2027-01-17",
+      "date_end": "2027-02-12",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://domkulturywesola.net/wydarzenie/wernisaz-wystawy-piekno-w-roznorodnosci-grupy-tworczej-jak-w-korcu-maku/",
+      "source": "bywa.my"
     },
     {
       "title": "„Fotomalarstwo 3D” – wystawa Marka Sutkowskiego",
@@ -2588,18 +2528,21 @@
     "Muzeum Narodowe w Warszawie",
     "Muzeum Narodowe w Krakowie",
     "Zachęta",
-    "CSW Zamek Ujazdowski",
     "BWA Wrocław",
-    "BWA Katowice",
-    "Muzeum Narodowe we Wrocławiu",
-    "ECS"
+    "Muzeum Narodowe we Wrocławiu"
   ],
   "sources_failed": [
+    "CSW Zamek Ujazdowski",
+    "BWA Katowice",
+    "ECS",
     "CSW Łaźnia",
     "Muzeum II Wojny Światowej",
     "Zamek Książąt Pomorskich"
   ],
   "stale_sources": [
+    "CSW Zamek Ujazdowski",
+    "BWA Katowice",
+    "ECS",
     "Zamek Książąt Pomorskich"
   ]
 }
