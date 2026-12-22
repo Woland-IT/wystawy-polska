@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T12:30:57+01:00",
-  "date_from": "2026-12-19",
+  "updated_at": "2026-12-22T14:18:40+01:00",
+  "date_from": "2026-12-22",
   "date_to": "2028-06-30",
   "cities": [
     {
@@ -48,6 +48,18 @@
       "free": true,
       "url": "https://www.lazienki-krolewskie.pl/pl/wydarzenia/arnaldo-pomodoro-sfera-con-sfera",
       "source": "bywa.my"
+    },
+    {
+      "title": "Wystawa Stocznia",
+      "venue": "Europejskie Centrum Solidarności",
+      "city": "Gdańsk",
+      "city_id": "trojmiasto",
+      "date_start": "2022-07-15",
+      "date_end": "2026-12-22",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://ecs.gda.pl/wystawy-czasowe/stocznia/",
+      "source": "ECS"
     },
     {
       "title": "Olga Boznańska – pokaz w Galerii Sztuki XIX Wieku",
@@ -1135,7 +1147,7 @@
       "city": "Warszawa",
       "city_id": "warszawa",
       "date_start": "2026-11-20",
-      "date_end": "2027-01-06",
+      "date_end": "2027-01-10",
       "type": "czasowa",
       "free": true,
       "url": "https://www.sdk.waw.pl/wydarzenia/rodzaj-wydarzenia/galeria-przy-kozach/w-polu-widzenia-wystawa-bartka-sabeli",
@@ -1224,18 +1236,6 @@
       "free": null,
       "url": "https://bwa.katowice.pl/wystawy/jasny-dom/",
       "source": "BWA Katowice"
-    },
-    {
-      "title": "Landschaft, Landschaft",
-      "venue": "Galeria Rewizje",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-21",
-      "date_end": "2026-12-20",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://rewizje.art/wystawa/landschaft-landschaft",
-      "source": "bywa.my"
     },
     {
       "title": "MOUNTS ON MOUNTS | Olga Truszkowska",
@@ -1778,6 +1778,18 @@
       "source": "kultour.pl"
     },
     {
+      "title": "„Tuż obok”",
+      "venue": "Galeria Apteka Sztuki",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-12",
+      "date_end": "2027-01-23",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://aptekasztuki.eu/tuz-obok-1/",
+      "source": "bywa.my"
+    },
+    {
       "title": "Martyna Kielesińska, Cyryl Polaczek Raz, dwa, trzy, pięć, cztery",
       "venue": "Galeria Monopol",
       "city": "Warszawa",
@@ -1790,54 +1802,6 @@
       "source": "bywa.my"
     },
     {
-      "title": "26. Festiwal Polskiego Malarstwa Współczesnego – Szczecin 2026",
-      "venue": "Zamek Książąt Pomorskich w Szczecinie",
-      "city": "Szczecin",
-      "city_id": "szczecin",
-      "date_start": "2026-12-13",
-      "date_end": "2026-12-27",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/26-festiwal-polskiego-malarstwa-wspolczesnego-szczecin-2026/",
-      "source": "Zamek Książąt Pomorskich"
-    },
-    {
-      "title": "Krople radości – rzeźby Małgorzaty Chodakowskiej",
-      "venue": "Zamek Książąt Pomorskich w Szczecinie",
-      "city": "Szczecin",
-      "city_id": "szczecin",
-      "date_start": "2026-12-13",
-      "date_end": "2026-12-31",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/wystawa-plenerowa-krople-radosci-rzezby-malgorzaty-chodakowskiej/",
-      "source": "Zamek Książąt Pomorskich"
-    },
-    {
-      "title": "Dzieje Księstwa Pomorskiego",
-      "venue": "Zamek Książąt Pomorskich w Szczecinie",
-      "city": "Szczecin",
-      "city_id": "szczecin",
-      "date_start": "2026-12-13",
-      "date_end": "",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/dzieje-ksiestwa-pomorskiego/",
-      "source": "Zamek Książąt Pomorskich"
-    },
-    {
-      "title": "Wystawa stała",
-      "venue": "Europejskie Centrum Solidarności",
-      "city": "Gdańsk",
-      "city_id": "trojmiasto",
-      "date_start": "2026-12-16",
-      "date_end": "2026-12-23",
-      "type": "czasowa",
-      "free": null,
-      "url": "https://ecs.gda.pl/wystawa-stala/",
-      "source": "ECS"
-    },
-    {
       "title": "XVIII odsłona Gabinetu Fotografii / Konrad Brandel. Wizjoner i dokumentalista",
       "venue": "Muzeum Narodowe w Warszawie, Gabinet Fotografii",
       "city": "Warszawa",
@@ -1848,6 +1812,18 @@
       "free": false,
       "url": "https://mnw.pl/pl/wystawy-czasowe/xviii-odslona-gabinetu-fotografii-konrad-brandel-wizjoner-i-dokumentalista/",
       "source": "Muzeum Narodowe w Warszawie"
+    },
+    {
+      "title": "Święto Przemienienia",
+      "venue": "BWA Katowice",
+      "city": "Katowice",
+      "city_id": "katowice",
+      "date_start": "2026-12-17",
+      "date_end": "2026-12-31",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://bwa.katowice.pl/wystawy/swieto-przemienienia/",
+      "source": "BWA Katowice"
     },
     {
       "title": "Najpiękniejsza szopka betlejemska 2026 [wystawa czasowa]",
@@ -1922,19 +1898,43 @@
       "source": "bywa.my"
     },
     {
-      "title": "Wystawa malarstwa Zbyszka Dąbrowskiego w WCK Filia Anin",
-      "venue": "Dzielnica Wawer",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-12-21",
-      "date_end": "2026-12-21",
+      "title": "Wystawa stała",
+      "venue": "Europejskie Centrum Solidarności",
+      "city": "Gdańsk",
+      "city_id": "trojmiasto",
+      "date_start": "2026-12-22",
+      "date_end": "2026-12-23",
       "type": "czasowa",
-      "free": true,
-      "url": "https://wawer.um.warszawa.pl/-/wystawa-malarstwa-zbyszka-dabrowskiego-w-wck-filia-anin",
-      "source": "bywa.my"
+      "free": null,
+      "url": "https://ecs.gda.pl/wystawa-stala/",
+      "source": "ECS"
     },
     {
-      "title": "Tadeusz Kantor. Rah-ciah",
+      "title": "26. Festiwal Polskiego Malarstwa Współczesnego – Szczecin 2026",
+      "venue": "Zamek Książąt Pomorskich w Szczecinie",
+      "city": "Szczecin",
+      "city_id": "szczecin",
+      "date_start": "2026-12-22",
+      "date_end": "2026-12-27",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/26-festiwal-polskiego-malarstwa-wspolczesnego-szczecin-2026/",
+      "source": "Zamek Książąt Pomorskich"
+    },
+    {
+      "title": "Krople radości – rzeźby Małgorzaty Chodakowskiej",
+      "venue": "Zamek Książąt Pomorskich w Szczecinie",
+      "city": "Szczecin",
+      "city_id": "szczecin",
+      "date_start": "2026-12-22",
+      "date_end": "2026-12-31",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/wystawa-plenerowa-krople-radosci-rzezby-malgorzaty-chodakowskiej/",
+      "source": "Zamek Książąt Pomorskich"
+    },
+    {
+      "title": "TADEUSZ KANTOR | Rah-ciah",
       "venue": "Spectra Art Space",
       "city": "Warszawa",
       "city_id": "warszawa",
@@ -1942,7 +1942,7 @@
       "date_end": "2027-04-04",
       "type": "czasowa",
       "free": true,
-      "url": "https://www.facebook.com/events/1445476283984619/",
+      "url": "https://starakfoundation.org/pl/spectra/news/tadeusz_kantor_rah_ciah_",
       "source": "bywa.my"
     },
     {
@@ -2018,6 +2018,18 @@
       "source": "bywa.my"
     },
     {
+      "title": "Tajemnica kąta prostego – Jacek Dyrzyński",
+      "venue": "Galeria Test",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2027-01-20",
+      "date_end": "2027-02-24",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://www.galeriatest.pl/wystawy/portret-artysty-joanna-lohn-zajac/",
+      "source": "bywa.my"
+    },
+    {
       "title": "„Fotomalarstwo 3D” – wystawa Marka Sutkowskiego",
       "venue": "Centrum Kultury Wilanów",
       "city": "Warszawa",
@@ -2027,6 +2039,18 @@
       "type": "czasowa",
       "free": true,
       "url": "https://kulturawilanow.pl/events/fotomalarstwo-3d-wystawa-marka-sutkowskiego/",
+      "source": "bywa.my"
+    },
+    {
+      "title": "Wystawa „Różnorodność” / Małgorzata Suchecka",
+      "venue": "Centrum Promocji Kultury",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2027-01-23",
+      "date_end": "2027-02-15",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://cpk.art.pl/imprezy/wystawa-roznorodnosc-malgorzata-suchecka",
       "source": "bywa.my"
     },
     {
@@ -2042,7 +2066,31 @@
       "source": "bywa.my"
     },
     {
-      "title": "Zuza Golińska, Paweł Olszewski, Iwo Panasiewicz, Piotr Skiba, Jan Eustachy Wolski: Nie zbaczaj z drogi",
+      "title": "Freak Fight Club – wystawa Jarka Słomskiego",
+      "venue": "BWA Wrocław",
+      "city": "Wrocław",
+      "city_id": "wroclaw",
+      "date_start": "2027-01-29",
+      "date_end": "2027-03-27",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://bwa.wroc.pl/wydarzenie/freak-fight-club/",
+      "source": "BWA Wrocław"
+    },
+    {
+      "title": "Wystawa „Warto dać sobie więcej czasu”",
+      "venue": "Centrum Promocji Kultury",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2027-02-01",
+      "date_end": "2027-02-22",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://cpk.art.pl/imprezy/wystawa-warto-dac-sobie-wiecej-czasu",
+      "source": "bywa.my"
+    },
+    {
+      "title": "Zuza Golińska, Paweł Olszewski, Iwo Panasiewicz, Piotr Skiba: Nie zbaczaj z drogi",
       "venue": "Piktogram",
       "city": "Warszawa",
       "city_id": "warszawa",
@@ -2050,7 +2098,7 @@
       "date_end": "2027-03-20",
       "type": "czasowa",
       "free": true,
-      "url": "https://piktogram.org/pl/wystawy/12180-zuza-golinska-pawel-olszewski-iwo-panasiewicz-piotr-skiba-jan-eustachy-wolski-nie-zbaczaj-z-drogi",
+      "url": "https://piktogram.org/pl/wystawy/12180-zuza-golinska-pawel-olszewski-iwo-panasiewicz-piotr-skiba-nie-zbaczaj-z-drogi",
       "source": "bywa.my"
     },
     {
@@ -2160,6 +2208,18 @@
       "free": null,
       "url": "https://mnw.pl/pl/wystawy-czasowe/pionier-stanislaw-ostoja-kotkowski/",
       "source": "Muzeum Narodowe w Warszawie"
+    },
+    {
+      "title": "20 Międzynarodowa Wystawa Architektury – La Biennale di Venezia",
+      "venue": "Pawilon Polski na Międzynarodowej Wystawie Architektury – La Biennale di Venezia Pawilon Polski na Międzynarodowej Wystawie Architektury – La Biennale di Venezia",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2027-05-08",
+      "date_end": "2027-11-21",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://zacheta.art.pl/pl/wystawy/20-miedzynarodowa-wystawa-architektury-la-biennale-di-venezi",
+      "source": "Zachęta"
     },
     {
       "title": "Poruszenie. Motyw tańca w sztuce od połowy XIX w. do współczesności",
@@ -2510,6 +2570,18 @@
       "source": "Zamek Książąt Pomorskich"
     },
     {
+      "title": "Richard Hess. Kreacje intymności",
+      "venue": "Zamek Książąt Pomorskich w Szczecinie",
+      "city": "Szczecin",
+      "city_id": "szczecin",
+      "date_start": "",
+      "date_end": "",
+      "type": "czasowa",
+      "free": null,
+      "url": "https://zamek.szczecin.pl/wydarzenie/wystawy/richard-hess-kreacje-intymnosci/",
+      "source": "Zamek Książąt Pomorskich"
+    },
+    {
       "title": "Zbrojownia",
       "venue": "Zamek Książąt Pomorskich w Szczecinie",
       "city": "Szczecin",
@@ -2528,21 +2600,16 @@
     "Muzeum Narodowe w Warszawie",
     "Muzeum Narodowe w Krakowie",
     "Zachęta",
+    "CSW Zamek Ujazdowski",
     "BWA Wrocław",
-    "Muzeum Narodowe we Wrocławiu"
+    "BWA Katowice",
+    "Muzeum Narodowe we Wrocławiu",
+    "ECS",
+    "Zamek Książąt Pomorskich"
   ],
   "sources_failed": [
-    "CSW Zamek Ujazdowski",
-    "BWA Katowice",
-    "ECS",
     "CSW Łaźnia",
-    "Muzeum II Wojny Światowej",
-    "Zamek Książąt Pomorskich"
+    "Muzeum II Wojny Światowej"
   ],
-  "stale_sources": [
-    "CSW Zamek Ujazdowski",
-    "BWA Katowice",
-    "ECS",
-    "Zamek Książąt Pomorskich"
-  ]
+  "stale_sources": []
 }
