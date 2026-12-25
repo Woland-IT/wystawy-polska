@@ -1,6 +1,6 @@
 title,venue,city,city_id,date_start,date_end,type,free,url,source
 "Arnaldo Pomodoro ""Sfera con sfera""",Łazienki Królewskie,Warszawa,warszawa,2022-07-09,2027-07-09,czasowa,1,https://www.lazienki-krolewskie.pl/pl/wydarzenia/arnaldo-pomodoro-sfera-con-sfera,bywa.my
-Wystawa Stocznia,Europejskie Centrum Solidarności,Gdańsk,trojmiasto,2022-07-15,2026-12-22,czasowa,,https://ecs.gda.pl/wystawy-czasowe/stocznia/,ECS
+Wystawa Stocznia,Europejskie Centrum Solidarności,Gdańsk,trojmiasto,2022-07-15,2026-12-25,czasowa,,https://ecs.gda.pl/wystawy-czasowe/stocznia/,ECS
 Olga Boznańska – pokaz w Galerii Sztuki XIX Wieku,"Muzeum Narodowe w Warszawie, Gmach Główny",Warszawa,warszawa,2025-09-10,2027-01-03,czasowa,,https://kultour.pl/kalendarz/,kultour.pl
 Heliogramy w Sali Salomona. W poszukiwaniu światła,Łazienki Królewskie,Warszawa,warszawa,2025-09-12,2027-01-31,czasowa,0,https://www.lazienki-krolewskie.pl/pl/wydarzenia/heliogramy-w-sali-salomona-w-poszukiwaniu-swiatla,bywa.my
 {Monolit},U-jazdowski,Warszawa,warszawa,2026-01-01,2027-01-31,czasowa,0,https://u-jazdowski.pl/program/wystawy/-monolit-,bywa.my
@@ -63,7 +63,6 @@ Dziewięć księżyców nad polem bawełny. Łódź i Azja Środkowa,Centralne M
 Czy można zaufać czerwieni,CSW Zamek Ujazdowski,Warszawa,warszawa,2026-10-23,2027-02-28,czasowa,0,https://u-jazdowski.pl/program/wystawy/czy-mozna-zaufac-czerwieni,CSW Zamek Ujazdowski
 HEM,CSW Zamek Ujazdowski,Warszawa,warszawa,2026-10-23,2027-02-28,czasowa,0,https://u-jazdowski.pl/program/wystawy/hem,CSW Zamek Ujazdowski
 "Rewolucja, postęp, imperializm… Pieniądz papierowy XIX wieku","Muzeum Narodowe w Krakowie, Czapscy, ul. Piłsudskiego 12",Kraków,krakow,2026-10-23,2027-04-11,czasowa,,https://mnk.pl/wystawy/rewolucja-postep-imperializm-pieniadz-papierowy-xix-wieku/,Muzeum Narodowe w Krakowie
-Informacja niejawna – Tomasz Akusz,Galeria Po Prawej Stronie Wisły,Warszawa,warszawa,2026-10-24,2026-12-22,czasowa,1,http://poprawejstroniewisly.pl/informacja-niejawna-tomasz-akusz/,bywa.my
 Anna Orbaczewska i Luīze Rukšāne. Czasorozmycie – rozważania nad obrazem niegdyś zapisanym,Miejsce Projektów Zachęty MPZ,Warszawa,warszawa,2026-10-24,2027-01-10,czasowa,1,https://zacheta.art.pl/pl/wystawy/anna-orbaczewska-i-luze-ruksne-czasorozmycie-rozwazania-nad,Zachęta
 Spirits (Agata Kus),"Bunkier Sztuki w Pałacu, ul. Piłsudskiego 4",Kraków,krakow,2026-10-24,2027-02-28,czasowa,,"https://krakow.pl/aktualnosci/342334,33,komunikat,_spirits__agaty_kus__nowa_przestrzen_wystawiennicza_bunkra_sztuki.html",kultour.pl
 Maestro i uczniowie [wystawa czasowa],Muzeum Narodowe we Wrocławiu,Wrocław,wroclaw,2026-10-27,2027-02-21,czasowa,,https://mnwr.pl/category/wystawy/,Muzeum Narodowe we Wrocławiu
@@ -109,7 +108,6 @@ Znane a nieznane – polskie prawosławie. Fotografie Tomasza Mościckiego i art
 SIMPLE STORIES [BETWEEN FLOORS] – PRAKTIS,PONAD PIONEM,Warszawa,warszawa,2026-11-26,2027-01-07,czasowa,1,https://www.facebook.com/events/1137467615432640/,bywa.my
 Not So Far from Yokohama,U-jazdowski,Warszawa,warszawa,2026-11-26,2027-01-10,czasowa,0,https://u-jazdowski.pl/program/project-room/otwarty-nabor-dla-artystek-i-artystow/not-so-far-from-yokohama-,bywa.my
 Damian Wis: Remedium,Pracownia Duży Pokój,Warszawa,warszawa,2026-11-26,2027-01-24,czasowa,1,https://www.facebook.com/events/1517803297121085,bywa.my
-Trolley problem,Galeria Przeciąg,Warszawa,warszawa,2026-11-27,2026-12-23,czasowa,1,https://galeriaprzeciag.pl/pl/wystawy/12034-trolley-problem,bywa.my
 "Pilot, Painting and Filmmaking Every Day",Bliss Gallery,Warszawa,warszawa,2026-11-27,2027-01-08,czasowa,1,https://blissgallery.pl/wystawy/pilot-painting-and-filmmaking-every-day/,bywa.my
 Roman Artymowski,Galeria Aspekty,Warszawa,warszawa,2026-11-27,2027-01-15,czasowa,1,https://www.aspektygallery.pl/wystawa/roman-artymowski,bywa.my
 Tobias Zielony. Jak widzieć w ciemności?,Zachęta – Narodowa Galeria Sztuki,Warszawa,warszawa,2026-11-27,2027-02-14,czasowa,0,https://zacheta.art.pl/pl/wystawy/tobias-zielony-jak-widziec-w-ciemnosci,Zachęta
@@ -154,9 +152,10 @@ Początki. Dawna fotografia w kolekcji MNK,Muzeum Narodowe w Krakowie – Sukien
 Tadeusz Rolke. Fotografie warszawskie,Dom Spotkań z Historią,Warszawa,warszawa,2026-12-18,2027-05-31,czasowa,1,https://dsh.waw.pl/program/tadeusz-rolke-fotografie-warszawskie/,bywa.my
 Wystawa „Szepty” / Weronika Sidor,Centrum Promocji Kultury,Warszawa,warszawa,2026-12-19,2027-01-18,czasowa,1,https://cpk.art.pl/imprezy/wystawa-szepty-weronika-sidor,bywa.my
 Janek Simon POWRÓT CZERWONEGO ROBOTA,Raster,Warszawa,warszawa,2026-12-19,2027-02-13,czasowa,1,https://rastergallery.com/wystawy/janek-simon-powrot-czerwonego-robota/,bywa.my
-Wystawa stała,Europejskie Centrum Solidarności,Gdańsk,trojmiasto,2026-12-22,2026-12-23,czasowa,,https://ecs.gda.pl/wystawa-stala/,ECS
-26. Festiwal Polskiego Malarstwa Współczesnego – Szczecin 2026,Zamek Książąt Pomorskich w Szczecinie,Szczecin,szczecin,2026-12-22,2026-12-27,czasowa,,https://zamek.szczecin.pl/wydarzenie/wystawy/26-festiwal-polskiego-malarstwa-wspolczesnego-szczecin-2026/,Zamek Książąt Pomorskich
-Krople radości – rzeźby Małgorzaty Chodakowskiej,Zamek Książąt Pomorskich w Szczecinie,Szczecin,szczecin,2026-12-22,2026-12-31,czasowa,,https://zamek.szczecin.pl/wydarzenie/wystawy/wystawa-plenerowa-krople-radosci-rzezby-malgorzaty-chodakowskiej/,Zamek Książąt Pomorskich
+Wystawa stała,Europejskie Centrum Solidarności,Gdańsk,trojmiasto,2026-12-23,2026-12-25,czasowa,,https://ecs.gda.pl/wystawa-stala/,ECS
+Michał Kowalczys Komunikat zawiera zdjęcie identyfikacyjne,Spectra Art Space,Warszawa,warszawa,2026-12-23,2027-01-31,czasowa,1,https://starakfoundation.org/pl/spectra/soon/soon_91,bywa.my
+26. Festiwal Polskiego Malarstwa Współczesnego – Szczecin 2026,Zamek Książąt Pomorskich w Szczecinie,Szczecin,szczecin,2026-12-25,2026-12-27,czasowa,,https://zamek.szczecin.pl/wydarzenie/wystawy/26-festiwal-polskiego-malarstwa-wspolczesnego-szczecin-2026/,Zamek Książąt Pomorskich
+Krople radości – rzeźby Małgorzaty Chodakowskiej,Zamek Książąt Pomorskich w Szczecinie,Szczecin,szczecin,2026-12-25,2026-12-31,czasowa,,https://zamek.szczecin.pl/wydarzenie/wystawy/wystawa-plenerowa-krople-radosci-rzezby-malgorzaty-chodakowskiej/,Zamek Książąt Pomorskich
 TADEUSZ KANTOR | Rah-ciah,Spectra Art Space,Warszawa,warszawa,2026-12-30,2027-04-04,czasowa,1,https://starakfoundation.org/pl/spectra/news/tadeusz_kantor_rah_ciah_,bywa.my
 "Wystawa w ""Galerii na płocie""- ""Portret zimy""",Dzielnica Wawer,Warszawa,warszawa,2027-01-01,2027-01-01,czasowa,1,https://wawer.um.warszawa.pl/-/wystawa-zdjecia-zima-galeria-na-plocie,bywa.my
 79 i 80 Międzynarodowa Wystawa Kotów Rasowych,Dzielnica Bielany,Warszawa,warszawa,2027-01-09,2027-01-09,czasowa,1,https://bielany.um.warszawa.pl/-/79-i-80-miedzynarodowa-wystawa-kotow-rasowych,bywa.my
@@ -164,6 +163,8 @@ Wystawa „Odbitki Niepowtarzalne” / Ela Owczarek,Centrum Promocji Kultury,War
 Symbolika i kanon tybetańskiej thanki. Tenjen Angdak Gurung [zapowiedź wystawy czasowej],Muzeum Narodowe we Wrocławiu,Wrocław,wroclaw,2027-01-09,2027-02-28,czasowa,,https://mnwr.pl/symbolika-i-kanon-tybetanskiej-thanki-tenjen-angdak-gurung-zapowiedz-wystawy-czasowej/,Muzeum Narodowe we Wrocławiu
 "Stanisław Olesiejuk, „Triada” (100. wystawa indywidualna)","Galeria PUNKT, Gdańskie Towarzystwo Przyjaciół Sztuki, ul. Chlebnicka 2",Gdańsk,trojmiasto,2027-01-15,2027-01-15,czasowa,,https://gtps.art.pl/events/stanislaw-olesiejuk-triada-wystawa/,kultour.pl
 Wernisaż wystawy „Piękno w różnorodności” Grupy Twórczej Jak w Korcu Maku,Ośrodek Kultury Wesoła,Warszawa,warszawa,2027-01-17,2027-02-12,czasowa,1,https://domkulturywesola.net/wydarzenie/wernisaz-wystawy-piekno-w-roznorodnosci-grupy-tworczej-jak-w-korcu-maku/,bywa.my
+Papierowy księżyc – wystawa prac Agnieszki Metko,Biblioteka Publiczna Bielany,Warszawa,warszawa,2027-01-18,2027-01-18,czasowa,0,https://www.bibliotekabielany.waw.pl/events/papierowy-ksiezyc-wystawa-prac-agnieszki-metko/?occurrence=2027-01-18,bywa.my
+"Koronka, gobelin, haft i inne formy artystycznego wyrazu – wystawa",Biblioteka Publiczna Włochy,Warszawa,warszawa,2027-01-19,2027-01-19,czasowa,1,https://bpwlochy.waw.pl/wydarzenie/koronka-gobelin-haft-i-inne-formy-artystycznego-wyrazu-wystawa/,bywa.my
 Tajemnica kąta prostego – Jacek Dyrzyński,Galeria Test,Warszawa,warszawa,2027-01-20,2027-02-24,czasowa,1,https://www.galeriatest.pl/wystawy/portret-artysty-joanna-lohn-zajac/,bywa.my
 „Fotomalarstwo 3D” – wystawa Marka Sutkowskiego,Centrum Kultury Wilanów,Warszawa,warszawa,2027-01-23,2027-01-23,czasowa,1,https://kulturawilanow.pl/events/fotomalarstwo-3d-wystawa-marka-sutkowskiego/,bywa.my
 Wystawa „Różnorodność” / Małgorzata Suchecka,Centrum Promocji Kultury,Warszawa,warszawa,2027-01-23,2027-02-15,czasowa,1,https://cpk.art.pl/imprezy/wystawa-roznorodnosc-malgorzata-suchecka,bywa.my
@@ -179,7 +180,7 @@ Oprowadzanie kuratorskie po wystawie Bestiariusz,Muzeum Narodowe w Warszawie,War
 Niki de Saint Phalle. Dream Machine,"Pawilon Czterech Kopuł (Muzeum Sztuki Współczesnej), ul. Wystawowa 1",Wrocław,wroclaw,2027-03-20,2027-08-09,czasowa,,https://www.rp.pl/kultura/art45557821-wystawy-2027-od-picassa-do-niki-de-saint-phalle,kultour.pl
 Niki de Saint Phalle. Dream Machine,"Pawilon Czterech Kopuł, Muzeum Narodowe we Wrocławiu",Wrocław,wroclaw,2027-03-20,2027-08-09,czasowa,,https://www.rp.pl/kultura/art45557821-wystawy-2027-od-picassa-do-niki-de-saint-phalle,kultour.pl
 "WYBÓR. ŻYDOWSKA AWANGARDA XX WIEKU. Gina i Marek Szwarcowie, Jankiel Adler, Henryk Gotlib",Żydowski Instytut Historyczny,Warszawa,warszawa,2027-04-02,2027-08-22,czasowa,0,"https://www.jhi.pl/wystawy/wybor-zydowska-awangarda-xx-wieku-gina-i-marek-szwarcowie-jankiel-adler-henryk-gotlib,701",bywa.my
-Pionier. Stanisław Ostoja-Kotkowski,Muzeum Narodowe w Warszawie,Warszawa,warszawa,2027-04-23,2027-08-14,czasowa,,https://mnw.pl/pl/wystawy-czasowe/pionier-stanislaw-ostoja-kotkowski/,Muzeum Narodowe w Warszawie
+Pionier. Stanisław Ostoja-Kotkowski,Muzeum Narodowe w Warszawie,Warszawa,warszawa,2027-04-23,2027-08-14,czasowa,0,https://mnw.pl/pl/wystawy-czasowe/pionier-stanislaw-ostoja-kotkowski/,Muzeum Narodowe w Warszawie
 20 Międzynarodowa Wystawa Architektury – La Biennale di Venezia,Pawilon Polski na Międzynarodowej Wystawie Architektury – La Biennale di Venezia Pawilon Polski na Międzynarodowej Wystawie Architektury – La Biennale di Venezia,Warszawa,warszawa,2027-05-08,2027-11-21,czasowa,,https://zacheta.art.pl/pl/wystawy/20-miedzynarodowa-wystawa-architektury-la-biennale-di-venezi,Zachęta
 Poruszenie. Motyw tańca w sztuce od połowy XIX w. do współczesności,"Muzeum Narodowe w Krakowie, Gmach Główny, al. 3 Maja 1",Kraków,krakow,2027-05-21,2027-09-19,czasowa,,https://mnk.pl/wszystkie-wystawy/zapowiedzi/,kultour.pl
 Józef Czapski (1896 – 1993),Muzeum Narodowe w Warszawie,Warszawa,warszawa,2027-09-17,2028-01-15,czasowa,,https://mnw.pl/pl/wystawy-czasowe/jozef-czapski-1896-1993/,Muzeum Narodowe w Warszawie

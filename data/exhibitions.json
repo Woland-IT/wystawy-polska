@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T14:18:40+01:00",
-  "date_from": "2026-12-22",
+  "updated_at": "2026-12-25T13:55:20+01:00",
+  "date_from": "2026-12-25",
   "date_to": "2028-06-30",
   "cities": [
     {
@@ -55,7 +55,7 @@
       "city": "Gdańsk",
       "city_id": "trojmiasto",
       "date_start": "2022-07-15",
-      "date_end": "2026-12-22",
+      "date_end": "2026-12-25",
       "type": "czasowa",
       "free": null,
       "url": "https://ecs.gda.pl/wystawy-czasowe/stocznia/",
@@ -806,18 +806,6 @@
       "source": "Muzeum Narodowe w Krakowie"
     },
     {
-      "title": "Informacja niejawna – Tomasz Akusz",
-      "venue": "Galeria Po Prawej Stronie Wisły",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-10-24",
-      "date_end": "2026-12-22",
-      "type": "czasowa",
-      "free": true,
-      "url": "http://poprawejstroniewisly.pl/informacja-niejawna-tomasz-akusz/",
-      "source": "bywa.my"
-    },
-    {
       "title": "Anna Orbaczewska i Luīze Rukšāne. Czasorozmycie – rozważania nad obrazem niegdyś zapisanym",
       "venue": "Miejsce Projektów Zachęty MPZ",
       "city": "Warszawa",
@@ -1358,18 +1346,6 @@
       "source": "bywa.my"
     },
     {
-      "title": "Trolley problem",
-      "venue": "Galeria Przeciąg",
-      "city": "Warszawa",
-      "city_id": "warszawa",
-      "date_start": "2026-11-27",
-      "date_end": "2026-12-23",
-      "type": "czasowa",
-      "free": true,
-      "url": "https://galeriaprzeciag.pl/pl/wystawy/12034-trolley-problem",
-      "source": "bywa.my"
-    },
-    {
       "title": "Pilot, Painting and Filmmaking Every Day",
       "venue": "Bliss Gallery",
       "city": "Warszawa",
@@ -1902,19 +1878,31 @@
       "venue": "Europejskie Centrum Solidarności",
       "city": "Gdańsk",
       "city_id": "trojmiasto",
-      "date_start": "2026-12-22",
-      "date_end": "2026-12-23",
+      "date_start": "2026-12-23",
+      "date_end": "2026-12-25",
       "type": "czasowa",
       "free": null,
       "url": "https://ecs.gda.pl/wystawa-stala/",
       "source": "ECS"
     },
     {
+      "title": "Michał Kowalczys Komunikat zawiera zdjęcie identyfikacyjne",
+      "venue": "Spectra Art Space",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2026-12-23",
+      "date_end": "2027-01-31",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://starakfoundation.org/pl/spectra/soon/soon_91",
+      "source": "bywa.my"
+    },
+    {
       "title": "26. Festiwal Polskiego Malarstwa Współczesnego – Szczecin 2026",
       "venue": "Zamek Książąt Pomorskich w Szczecinie",
       "city": "Szczecin",
       "city_id": "szczecin",
-      "date_start": "2026-12-22",
+      "date_start": "2026-12-25",
       "date_end": "2026-12-27",
       "type": "czasowa",
       "free": null,
@@ -1926,7 +1914,7 @@
       "venue": "Zamek Książąt Pomorskich w Szczecinie",
       "city": "Szczecin",
       "city_id": "szczecin",
-      "date_start": "2026-12-22",
+      "date_start": "2026-12-25",
       "date_end": "2026-12-31",
       "type": "czasowa",
       "free": null,
@@ -2015,6 +2003,30 @@
       "type": "czasowa",
       "free": true,
       "url": "https://domkulturywesola.net/wydarzenie/wernisaz-wystawy-piekno-w-roznorodnosci-grupy-tworczej-jak-w-korcu-maku/",
+      "source": "bywa.my"
+    },
+    {
+      "title": "Papierowy księżyc – wystawa prac Agnieszki Metko",
+      "venue": "Biblioteka Publiczna Bielany",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2027-01-18",
+      "date_end": "2027-01-18",
+      "type": "czasowa",
+      "free": false,
+      "url": "https://www.bibliotekabielany.waw.pl/events/papierowy-ksiezyc-wystawa-prac-agnieszki-metko/?occurrence=2027-01-18",
+      "source": "bywa.my"
+    },
+    {
+      "title": "Koronka, gobelin, haft i inne formy artystycznego wyrazu – wystawa",
+      "venue": "Biblioteka Publiczna Włochy",
+      "city": "Warszawa",
+      "city_id": "warszawa",
+      "date_start": "2027-01-19",
+      "date_end": "2027-01-19",
+      "type": "czasowa",
+      "free": true,
+      "url": "https://bpwlochy.waw.pl/wydarzenie/koronka-gobelin-haft-i-inne-formy-artystycznego-wyrazu-wystawa/",
       "source": "bywa.my"
     },
     {
@@ -2205,7 +2217,7 @@
       "date_start": "2027-04-23",
       "date_end": "2027-08-14",
       "type": "czasowa",
-      "free": null,
+      "free": false,
       "url": "https://mnw.pl/pl/wystawy-czasowe/pionier-stanislaw-ostoja-kotkowski/",
       "source": "Muzeum Narodowe w Warszawie"
     },
